@@ -1,0 +1,222 @@
+u35068	Algo muuuito poderoso... um quebrador de ICE. Muito útil para droide como você. Ele dar a você acesso aos computadores desta nave. Você usar para anular programas de segurança Sith.
+u35069	Você querer quebrador de ICE, sim? Se você tirar eu da cela, eu dar para você. Rápido, droidezinho. Eu querer sair daqui antes de Sith torturar eu e eu enlouquecer como outros Rodian.
+u35070	Haha! Eu sempre saber boa oportunidade quando eu ver. Tome, você ajudar eu, agora eu ajudar você.
+u35071	Tome - pegar quebrador de ICE. Ele deixar você invadir computadores da nave. Eu ter ajustado quebrador para funcionar nos computadores da prisão, então você usar no nível da prisão. Ele não funcionar em outro lugar.
+u35072	Lembrar, quebrador só servir para um uso, então você não desperdiçar. Você ir lutar contra guardas, eu ir esconder agora, esperar chance de chegar à nave.
+u35073	Como você pode me ajudar?
+u35074	Acho que vou deixar você trancado aí mesmo.
+u35075	Por que os Sith capturaram você?
+u35076	Você parece meio suspeito, talvez os Sith tivessem bons motivos para capturar sua nave!
+u35077	Usar? Do que você está falando.
+u35078	Como você trouxe isso para cá?
+u35079	Não precisa dizer mais nada, já entendi.
+u35080	Por que você não fugiu sozinho?
+u35081	E o resto da sua tripulação?
+u35082	Que nojo!
+u35083	Por que os Sith não confiscaram algo assim?
+u35084	O que você quer dizer com mercadorias "raras"?
+u35085	Você é um contrabandista!
+u35086	Bip. Bup. Bip.
+u35087	Uup. Bip. Bip.
+u35088	APAGAMENTO DE MEMÓRIA INICIADO...
+u35089	NÚCLEO DE MEMÓRIA SUPERIOR ACESSADO
+u35090	34 21 13 8 5
+u35091	[O outro droide emite uma rajada brusca de estática enquanto seus programas de comunicação começam a se degenerar.]
+u35092	NÚCLEO 1 APAG@DO COM SUC35SO, PASSANDO AO NÚCLEO 2
+u35093	00 11 01
+u35094	[A programação de comunicação do outro droide continua a colapsar.]
+u35095	NÚ(L30 2 4P*&^ C0M 5UC3550, 4SS4ND0 4O NÚCLEO 3
+u35096	2  3  5  7
+u35097	!@#$ 3 %&$* ((((***&@ ~~~))))
+u35098	NÚCLEO APAGADO COM SUCESSO, AGORA APAGANDO TODA A MEMÓRIA
+u35099	[Você percebe o outro droide tentando acessar suas áreas de memória superior. Você precisará aproveitar oportunidades-chave para interferir no processo e invadir o droide inimigo por sua vez.]
+u35100	[Uma sequência de números está sendo carregada nos seus sistemas de memória central. Completando a série, você pode corromper o fluxo de dados e atrapalhar a programação do outro droide.]
+u35101	[Uma nova série de números está chegando. Completando a série, você pode corromper o fluxo de dados e atrapalhar a programação do outro droide.]
+u35102	10
+u35103	[Atrapalhar mais um fluxo de dados completando a série deve eliminar todos os sistemas de processamento de comunicação e forçar o droide inimigo a um desligamento permanente.]
+u35104	13
+u35105	11
+u35106	01
+u35107	00
+u35108	COMANDOS DA BASE ACESSADOS\nDIGITE O COMANDO
+u35109	[SUCESSO] TRAVAS DAS PORTAS DE SEGURANÇA ANULADAS\nACESSO CONCEDIDO
+u35110	SUBMENU CAM-10F
+u35111	SUBMENU CAM-10E
+u35112	[SUCESSO] TORRETAS DO ELEVADOR DESATIVADAS\nMUDANDO PARA A CÂMERA
+u35113	SUBMENU CAM-10D
+u35114	SUBMENU CAM-10C
+u35115	SUBMENU CAM-10B
+u35116	[SUCESSO] SOBRECARGA DO CONDUTO DE ENERGIA\nMUDANDO PARA A CÂMERA
+u35117	SUBMENU CAM-10A
+u35118	[Computador] CAM-10F Sala de Controle
+u35119	[Computador] CAM-10E Elevador da Garagem
+u35120	[Computador] Desligar o sistema de segurança do elevador da garagem. (<CUSTOM33> spike(s))
+u35121	[Computador] CAM-10D Piscina
+u35122	[Computador] CAM-10C Sala de Recreação
+u35123	[Computador] CAM-10B Alojamentos
+u35124	[Computador] CAM-10A Arsenal
+u35125	Rodian Insano
+u35126	Chave das Celas de Bombordo
+u35127	Este cartão-chave destranca as celas do bloco de detenção de bombordo da Leviathan.
+u35128	Chave das Celas de Estibordo
+u35129	Este cartão-chave destranca as celas do bloco de detenção de estibordo da Leviathan.
+u35130	lev40_supergun
+u35131	Quebrador de ICE
+u35132	Este dispositivo é usado por elementos criminosos e agentes secretos para invadir computadores de segurança. Este quebrador em particular está configurado para os computadores do convés da prisão da Leviathan. Não funcionará em nenhum outro lugar.
+u35133	ship noises
+u35134	brig comp beeps
+u35135	shield gen
+u35136	fac gen bed
+u35137	large empty room
+u35138	lev40_tortsnd
+u35139	placeholder
+u35140	shield gen2
+u35141	Área de Detenção
+u35142	spawner_placeholder
+u35143	zonecon01
+u35144	zonecon02
+u35145	zonecon03
+u35146	zonecon04
+u35147	zonecon05
+u35148	zonecon06
+u35149	zonecon07
+u35150	Contrabando
+u35151	Terminal da Prisão
+u35152	Terminal de Detenção
+u35153	lev40_candtalker
+u35154	lev40_groundzero
+u35155	zonecat01
+u35156	zonecat02
+u35157	zonecat03
+u35158	zonecat04
+u35159	zonecat05
+u35160	zonecat06
+u35161	zonecat07
+u35162	lev40_jeditrigger
+u35163	lev40_wpportslave
+u35164	lev40_wpportguard
+u35165	lev40_wpstarslave
+u35166	lev40_wpstarguard
+u35167	stargas1
+u35168	stargas2
+u35169	stargas3
+u35170	stargas4
+u35171	Manutenção de Droides
+u35172	Setor Médico
+u35173	Detenção
+u35174	SUBMENU CAM-S10
+u35175	SUBMENU CAM-S09
+u35176	SUBMENU CAM-S08
+u35177	[SUCESSO] DROIDE DE ASSALTO ATIVADO
+u35178	[Computador] CAM-S10 Corredor da Ponte
+u35179	[Computador] CAM-S09 Corredor Central 2
+u35180	[Computador] CAM-S08 Corredor Central 1
+u35181	[Computador] CAM-S07 Corredor do Elevador 2
+u35182	[Computador] CAM-S06 Corredor do Elevador 1
+u35183	[Computador] CAM-S05 Arsenal
+u35184	[Computador] CAM-S04 Manutenção de Droides
+u35185	[Computador] PERIGO! Ativar o droide de assalto experimental. (<CUSTOM34> spike(s))\n
+u35186	[Computador] CAM-S03 Alojamentos 3
+u35187	[Computador] CAM-S02 Alojamentos 2
+u35188	[Computador] CAM-S01 Alojamentos 1
+u35189	[O droide não responde a você.]
+u35190	Este é um cartão-chave Sith padrão.
+u35191	Este é um traje espacial de modelo padrão, usado para proteger quem o veste do vácuo frio do espaço.\nPor causa do projeto, quem vestir o traje terá de desequipar as armas.
+u35192	comp sounds
+u35193	droid rnd area
+u35194	lev40_alarm
+u35195	rumbles
+u35196	zonecontroller01
+u35197	zonecontroller02
+u35198	zonecontroller03
+u35199	zonecontroller04
+u35200	zonecontroller05
+u35201	zonecontroller06
+u35202	zonecontroller07
+u35203	zonecontroller08
+u35204	zonecontroller09
+u35205	zonecontroller10
+u35206	zonecontroller11
+u35207	zonecatalogue01
+u35208	zonecatalogue02
+u35209	zonecatalogue03
+u35210	zonecatalogue04
+u35211	zonecatalogue05
+u35212	zonecatalogue06
+u35213	zonecatalogue07
+u35214	lev40_sithspwtrgb
+u35215	lev40_sithspwtrga
+u35216	lev40_wpdarkspawn
+u35217	lev40_wpsithspawna
+u35218	lev40_wpsithspawnb
+u35219	Corredor do Elevador
+u35220	Corredor Central
+u35221	Corredor da Ponte
+u35222	Ha-ha-ha!
+u35223	cmd ctr
+u35224	comp room
+u35225	lev_invis_conv_target1
+u35226	lev_invis_conv_target2
+u35227	lev_invis_malak_conv
+u35228	carth_attack_target
+u35229	malak_attack_target
+u35230	malak_attack_target2
+u35231	lev_invis_conv_target3
+u35232	invis_sword_holder
+u35233	invis_malakbast_target
+u35234	lev40_barrier
+u35235	lev40_hangartalk
+u35236	lev40_malak2
+u35237	spawn_malak_lev
+u35238	lev40_wpbarrier
+u35239	Surgimento de Malak
+u35240	Seja lá do que se trate, Carth merece uma resposta. Então comece a falar, Bastila!
+u35241	Ela tem razão, Carth. Não é a hora. Podemos tratar disso depois que escaparmos.
+u35242	Do que vocês dois estão falando? O que está acontecendo?
+u35243	cold nrg
+u35244	computer
+u35245	console rnd positional
+u35246	droid noises
+u35247	steam room airlock room
+u35248	traffic distant
+u35249	invis_target
+u35250	invis_target2
+u35251	Painel de Computador Quebrado
+u35252	Alarm01
+u35253	Pode me explicar as regras do Pazaak?
+u35254	Pensando bem, não quero conversar com você.
+u35255	A República tem contratado mercenários - muito mais que o normal. Com o incidente na base Sith tão recente, não dá para deixar de se perguntar...
+u35256	Como autoridade do povo Selkath, isso me preocupa muito. Só busco a razão dessa mudança na política da República.
+u35257	As relações entre a República e meu povo andam tensas ultimamente... Só posso me perguntar se isso tem alguma ligação com os mercenários que a República contratou...
+u35258	Sua espécie não é mais bem-vinda aqui, humano! Embora não falemos disso, sabemos o que você fez! Fora daqui!
+u35259	Por seus crimes contra Manaan e os Selkath, você está banido para sempre deste mundo, sob pena de morte!
+u35260	Você é um estrangeiro, como qualquer outro. Só mais problemático que a maioria...
+u35261	Não zombe de nós, humano!
+u35262	Você foi declarado culpado, o que prova que realmente é.
+u35263	Guarda! Expulse o prisioneiro do tribunal!
+u35264	Podemos e vamos. Sua República não vai arriscar nos ofender. Não com os Sith tão poderosos como são.
+u35265	É nosso dever punir quem transgride nossas leis. Podemos fazer isso... e faremos!
+u35266	Isto, creio, exigirá mais reflexão... tanto sobre suas ações quanto sobre o que devemos fazer em resposta.
+u35267	Este tribunal será suspenso enquanto deliberamos.
+u35268	Revisamos suas ações e a situação, humano.
+u35269	Agradecemos por você ter destruído o maquinário e salvado o firaxan gigante que, acreditamos, é a fonte do nosso kolto... ou pelo menos seu guardião.
+u35270	Não vamos mais prender você. Embora não possamos demonstrar nossa gratidão abertamente, saiba que conquistou o nosso respeito.
+u35271	Este julgamento está encerrado.
+u35272	Mas, se eles podem fazer isso, o sistema inteiro poderia...
+u35273	Silêncio! Isto não é para forasteiros ouvirem!
+u35274	Bem, humano, você se encontra numa situação dificílima. O Hrakert Rift é o recurso mais precioso de Manaan, e tudo que o ameaça, ou ao kolto que ele produz, ameaça toda a nossa espécie.
+u35275	Não toleraremos ameaças à nossa neutralidade, à nossa existência e ao nosso modo de vida!
+u35276	Por mais que admiremos sua República e, em particular, sua Ordem, creio que você terá dificuldade em explicar adequadamente seu papel neste incidente.
+u35277	O fluxo de kolto puro parou de subir do fundo do oceano. Seu submersível emergiu mais ou menos na mesma hora em que isso ocorreu. Consideramos você responsável!
+u35278	Se a República quebrou seu tratado de neutralidade conosco, as repercussões serão gravíssimas!
+u35279	O que você fez com o suprimento de kolto? Avisamos, humano - se mentir para nós, saberemos!
+u35280	Maquinário de colheita?? Do que você está falando?
+u35281	Sabemos disso.
+u35282	Isso será discutido depois.
+u35283	Isto não pode ser mantido em silêncio! O Conselho vai...
+u35284	O Conselho não ouvirá nada disto! E você manterá silêncio, ou será expulso do tribunal!
+u35285	Mas não podemos...
+u35286	O que aconteceu com a estação de pesquisa? Por que essa toxina foi liberada? Se você for o responsável, será banido de Manaan!
+u35287	Falhou?
+u35288	Impossível! Aquele maquinário foi construído por nós para durar mil anos!
+u35289	Mesmo que tenha falhado, o combustível de Hydrolium não teria contaminado o suprimento de kolto. A pressão no fundo do mar é insuficiente para mantê-lo líquido.

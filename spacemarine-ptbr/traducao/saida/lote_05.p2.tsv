@@ -1,0 +1,250 @@
+u02916	%ABILITY_MELEE% %ABILITY_MELEE%
+u02917	O segundo slot de Vantagem só será desbloqueado no nível %1LEVEL%.
+u02918	Roda do Mouse p/ Cima
+u02919	Roda do Mouse p/ Baixo
+u02920	%ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE%
+u02921	%ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE%
+u02922	Arma Principal 3
+u02923	Arma Principal 4
+u02924	%ABILITY_MELEE_HEAVY%
+u02925	Placar Multijogador
+u02926	Capítulo %1NUM% Concluído
+u02927	Capítulo %1NUM% - %2Name%
+u02928	%ABILITY_MELEE% %ABILITY_MELEE_HEAVY%
+u02929	%ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE_HEAVY%
+u02930	Reveja os Registros de áudio no Menu de Pausa.
+u02931	Bandos de Guerra
+u02932	ESCOLHA O BANDO
+u02933	Seu perfil de jogador foi desconectado. Você será levado de volta à tela de título.
+u02934	GAMERTAG
+u02935	%ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE_HEAVY%
+u02936	Clique duas vezes para editar as teclas
+u02937	PRIMÁRIA
+u02938	SECUNDÁRIA
+u02939	Tiro Longo
+u02940	Vitória na Morte
+u02941	Reforço
+u02942	Assistência
+u02943	Nível 6
+u02944	Insira o código do Elite Pass para passar do nível 5 no Multijogador
+u02945	[dev] S24: Start
+u02946	Armaduras de Capítulo
+u02947	Armaduras de Bando de Guerra
+u02948	Amarelo Deserto
+u02949	Mk4 Power Armor
+u02950	Conclua a Campanha de Space Marine
+u02951	Veterano de Graia
+u02952	Armadura Chosen of Nemeroth
+u02953	Simple Test
+u02954	Vermelho Crosta
+u02955	Retorne ao Manufactorum
+u02956	Volte ao Manufactorum Ajakis para colocar o Titan Invictus em serviço.
+u02957	Derrote o Warboss
+u02958	Destrua o Warboss Grimskull de uma vez por todas.
+u02959	Aniquilação: seja a primeira equipe a chegar a %1NUMKILLS% abates
+u02960	Tomar Terreno: capture os pontos de controle e seja a primeira equipe a chegar a %1NUMPOINTS% pontos
+u02961	Obra-prima do ofício do Techmarine, este Bolter reluzente é um dos itens mais valiosos da armaria do Capítulo. Disparando projéteis autopropulsados de ponta explosiva, diz-se que é a vontade do Imperador tornada manifesta.
+u02962	Bolter antigo produzido pelos artífices do Capítulo há milênios.
+u02963	Relic Bolter
+u02964	Esta Chainsword reluzente, de fabricação magistral, combina poder aterrorizante e grande velocidade. Tradicionalmente, ela é confiada aos campeões do Capítulo ou aos membros da guarda de honra do próprio Mestre do Capítulo.
+u02965	Relic Chainsword
+u02966	Chainsword antiga, saída das forjas do Capítulo há séculos.
+u02967	Feroz arma de combate corpo a corpo que abriga Daemons sedentos de sangue.
+u02968	Daemons de derramamento de sangue e terror foram aprisionados no próprio coração desta temível lâmina serrilhada. Esses ritos sombrios não reduziram a velocidade nem a precisão da arma no campo de batalha.
+u02969	Possessed Chainsword
+u02970	Bolter vinculado a Daemons de guerra e destruição.
+u02971	Alvo de rituais temíveis, este boltgun contém os espíritos aprisionados de antigos Daemons da guerra. Cada projétil explosivo autopropulsado é marcado com os sigilos desses mesmos Daemons.
+u02972	Possessed Bolter
+u02973	Limite de Abates
+u02974	INFO DO JOGADOR
+u02975	Seu NAT não está configurado como “Aberto”.  Isso pode impedir você de entrar em algumas sessões de jogo ou de hospedá-las.
+u02976	Carregando...
+u02977	Aviso de NAT
+u02978	Toque para coletar o Registro de áudio / Segure para ouvir
+u02979	AVISO!
+u02980	Os dados salvos que estão sendo carregados pertencem a outro usuário. Seu progresso não será salvo e você não poderá ganhar troféus.
+u02981	E3
+u02982	Mapa de Teste de Torreta
+u02983	LOCAIS DE REAPARIÇÃO
+u02984	INSERÇÃO TÁTICA
+u02985	Celestial Lions
+u02986	Scythes of the Emperor
+u02987	Praetors of Orpheus
+u02988	Doom Eagles
+u02989	Praetors of Orpheus - Monocromático
+u02990	Doom Eagles - Invertido
+u02991	Celestial Lions - Preto
+u02992	Celestial Lions - Branco
+u02993	Scythes of the Emperor - Preto
+u02994	Scythes of the Emperor - Branco
+u02995	XP BÔNUS NA PARTIDA
+u02996	[dev] s24 Encounter 2
+u02997	DESBLOQUEADO:
+u02998	XP ATUAL
+u02999	PRÓXIMO NÍVEL
+u03000	DESBLOQUEADO NA ÚLTIMA RODADA:
+u03001	PRÓXIMO DESBLOQUEIO:
+u03002	QUANTIDADE DE XP:
+u03003	Reaparição Padrão
+u03004	Ponto de Captura %1POINTNUMBER%
+u03005	ATIVAR
+u03006	DESATIVAR
+u03007	Jogar novamente a partir deste ponto de controle substituirá o ponto de controle salvo atualmente. No entanto, os capítulos da campanha desbloqueados, o progresso nos desafios e os colecionáveis serão preservados. Deseja continuar?
+u03008	[?]
+u03009	A sessão está cheia
+u03010	Para editar uma aparência, clique no nome dela na lista acima
+u03011	Selecione uma aparência ativa para usar no jogo clicando no botão de ativar ao lado do nome dela
+u03012	Quase Invisível
+u03013	Pouco Visível
+u03014	Visível
+u03015	Ajuste o controle de Brilho até que as três caveiras abaixo fiquem visíveis.
+u03016	Ajuste os controles de Gama e Brilho até que as três linhas de texto abaixo fiquem visíveis.
+u03017	Description for tactical class, both races
+u03018	Description for assault class, both races
+u03019	Description for devastator class, both races
+u03020	Modo Fúria
+u03021	Tem certeza de que deseja sair do Lobby?
+u03022	Alarme Prioritário
+u03023	Força de Invasão Xenos Detectada
+u03024	Alvo da Invasão: Graia
+u03025	Designação: Forge World
+u03026	Manufactorum Ajakis
+u03027	Produção Industrial
+u03028	Titan Classe Warlord
+u03029	Valor Estratégico: Absoluto
+u03030	Invasão xenos em andamento
+u03031	Curso de ação recomendado?
+u03032	Exterminatus?
+u03033	Negativo, valor estratégico Absoluto.
+u03034	Empregar armamento capital?
+u03035	Negativo, redução estimada na produção de manufatura inaceitável.
+u03036	Frota de Libertação?
+u03037	Afirmativo. Elementos menores no sistema. Tempo estimado de chegada = 5-37 dias.
+u03038	Atraso
+u03039	Inaceitável.
+u03040	Perda de ativos estratégicos em GRAIA inaceitável. Valor estratégico ABSOLUTO.
+u03041	Intensificar negação de área?
+u03042	Afirmativo.
+u03043	Executar ordem de requisição ADEPTUS ASTARTES ULTRA.
+u03044	Resposta recebida.
+u03045	Mobilizando os Ultramarines.
+u03046	Frota dos Ultramarines -- Strike Cruiser Fury of Descent
+u03047	ALVO: Forge World Graia
+u03048	STATUS: Invasão planetária em andamento, +9 dias terranos
+u03049	OBJETIVO: Assegurar os Titans
+u03050	Invasão Planetária - CONTIDA
+u03051	Ativos Estratégicos - ASSEGURADOS
+u03052	Situação Atual - EM QUARENTENA POR ORDEM DO INQUISIDOR THRAX
+u03053	Curso de Ação Recomendado?
+u03054	Investigar o Capitão Titus dos Ultramarines em busca de evidências de heresia
+u03055	Migração de Host
+u03056	Migrando para um novo host.  Aguarde.
+u03057	SALVAMENTO EXISTENTE
+u03058	O dispositivo de armazenamento selecionado já contém dados salvos de Space Marine. Deseja sobrescrever o seu salvamento (todo o progresso anterior do jogo será perdido)?
+u03059	Próxima Arma
+u03060	Arma Anterior
+u03061	DESBLOQUEAR
+u03062	RESGATAR
+u03063	COMPRAR
+u03064	Ativação de Conteúdo
+u03065	Um token de ativação de conteúdo acompanha a compra original de Warhammer 40,000: Space Marine. RESGATE esse token para desbloquear a progressão além do nível 5 ou COMPRE-o pelo Xbox LIVE Marketplace.
+u03066	Compre o jogo Kill Team e conclua a primeira fase para desbloquear este equipamento.
+u03067	POUCA MUNIÇÃO
+u03068	A Chainsword Mk XI Hell's Teeth é a arma de combate corpo a corpo preferida dos Space Marines, combinando poder aterrorizante e grande velocidade.\n%ABILITY_MELEE% para Golpear  -  %ABILITY_MELEE_HEAVY% para Atordoamento Leve (alvo único)\nCOMBOS:\n%ABILITY_MELEE% %ABILITY_MELEE_HEAVY% - Atordoamento Leve (cunha)\n%ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE_HEAVY% - Atordoamento Pesado (cunha)\n%ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE_HEAVY% - Atordoamento Pesado (esfera)\n%ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE_HEAVY% - Mega Dano (alvo único)
+u03069	A Chainsword Mk XI Hell's Teeth é a arma de combate corpo a corpo preferida dos Space Marines, combinando poder aterrorizante e grande velocidade.\n\n%ABILITY_MELEE% para Golpear - %ABILITY_MELEE_HEAVY% para Atordoar\nVeja a tela de Controles de Combate no Menu de Pausa para a lista completa de ataques.
+u03070	\n%ABILITY_MELEE% %ABILITY_MELEE_HEAVY% - Atordoamento Leve\n%ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE_HEAVY% - Atordoamento Pesado\n%ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE_HEAVY% - Atordoamento Radial\n%ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE_HEAVY% - Mega Golpe
+u03071	Combos da Chainsword
+u03072	Oclusão de Ambiente
+u03073	Pós-processamento
+u03074	Abata um oponente que matou um companheiro de equipe recentemente.
+u03075	Abata um Assault Marine ou Raptor adversário enquanto ele está no ar ou acabou de saltar para longe.
+u03076	Abata o mesmo oponente pelo menos cinco vezes em uma única rodada.
+u03077	Abata três oponentes seguidos sem morrer.
+u03078	Abata dois oponentes em um curto intervalo de tempo.
+u03079	Abata o oponente que matou você por último, sem que ele morra nesse meio-tempo.
+u03080	Abata um oponente que está ferindo ou feriu recentemente um companheiro de equipe.
+u03081	Abata um oponente usando pelo menos duas armas ou habilidades diferentes.
+u03082	Abata um oponente a uma distância extrema.
+u03083	Abata um oponente depois de ser morto e antes de voltar ao jogo.
+u03084	Faça um companheiro de equipe se teletransportar até você enquanto estiver com o 'Teleport Homer' equipado.
+u03085	Carregando auto-salvamento
+u03086	AGUARDANDO O HOST
+u03087	Combos da Power Axe
+u03088	%ABILITY_MELEE% %ABILITY_MELEE% - Golpe Médio\n%ABILITY_MELEE% %ABILITY_MELEE_HEAVY% - Atordoamento Pesado\n%ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE% - Golpe Pesado\n%ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE_HEAVY% - Atordoamento Radial\n%ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE_HEAVY% - Mega Golpe
+u03089	%1XP% XP
+u03090	Abates
+u03091	Número de oponentes em que você deu o golpe fatal.
+u03092	Assistências
+u03093	Número de oponentes que você feriu e que depois foram mortos por outra pessoa.
+u03094	%1Servo% coletados
+u03095	Death From Above Desc
+u03096	Quando o medidor de Fúria estiver cheio, ative o Modo Fúria pressionando os dois analógicos ao mesmo tempo.
+u03097	Abata um oponente com a pancada no solo do Jump Pack.
+u03098	Mega Kill Desc
+u03099	Quad Kill Desc
+u03100	Triple Kill Desc
+u03101	A Armadura se regenera fora de combate - a Vida não.
+u03102	Use %ABILITY_MELEE% para golpear - encadeie vários golpes para aumentar o dano.
+u03103	Encadeie %ABILITY_MELEE% %ABILITY_MELEE_HEAVY% para chutar.
+u03104	Use %ABILITY_CONTEXTINTERACT% para executar oponentes atordoados e recuperar Vida.
+u03105	Execute oponentes para recuperar Vida.
+u03106	Atordoe os Ork Boyz para poder executá-los.
+u03107	PENSAMENTO DO DIA:\nCarregue a vontade do Imperador como sua tocha; com ela, destrua as sombras.
+u03108	PENSAMENTO DO DIA:\nAdmitir a derrota é blasfemar contra o Imperador.
+u03109	PENSAMENTO DO DIA:\nExiste apenas o Imperador, e ele é o nosso escudo e protetor.
+u03110	PENSAMENTO DO DIA:\nMelhor aleijado no corpo do que corrompido na mente.
+u03111	PENSAMENTO DO DIA:\nSe um trabalho vale a pena ser feito, vale a pena morrer por ele.
+u03112	PENSAMENTO DO DIA:\nA dor é uma ilusão dos sentidos, o desespero uma ilusão da mente.
+u03113	PENSAMENTO DO DIA:\nSomente na morte o dever termina.
+u03114	PENSAMENTO DO DIA:\nUma mente sem propósito vagará por lugares sombrios.
+u03115	PENSAMENTO DO DIA:\nO sucesso é medido em sangue; o seu ou o de seu inimigo.
+u03116	PENSAMENTO DO DIA:\nO sangue dos mártires é a semente do Imperium.
+u03117	PENSAMENTO DO DIA:\nExamine os seus pensamentos.
+u03118	PENSAMENTO DO DIA:\nSirva o Imperador hoje; amanhã você poderá estar morto.
+u03119	PENSAMENTO DO DIA:\nÉ melhor morrer pelo Imperador do que viver para si mesmo.
+u03120	Kraken Bolter Desbloqueado
+u03121	Este Bolter modificado dispara munição Kraken de núcleo adamantino. Causa dano pesado à armadura inimiga e pode atravessar coberturas.\nEsta arma substitui permanentemente o seu Bolter padrão.\n\n%ABILITY_RANGE% para disparar - %ABILITY_RELOAD% para recarregar\n%AIM_MODE% para mirar
+u03122	PENSAMENTO DO DIA:\nA heresia cresce da ociosidade.
+u03123	PENSAMENTO DO DIA:\nA vida é a moeda do Imperador, gaste-a bem.
+u03124	Sequência de abates
+u03125	Abata pelo menos três oponentes seguidos sem morrer.
+u03126	Múltiplos Abates
+u03127	Multi-Kill description
+u03128	Vitória na Rodada
+u03129	Derrote a equipe adversária em uma partida multijogador.
+u03130	Capture com sucesso um ponto inimigo em Tomar Terreno.
+u03131	Neutralize com sucesso um ponto inimigo em Tomar Terreno.
+u03132	%THUMBLY_UP% %THUMBLX_LEFT% %THUMBLY_DOWN% %THUMBLX_RIGHT% para navegar; Mouse para olhar (padrão)
+u03133	Use %ABILITY_SET_RANGED_SECOND% para trocar de arma.
+u03134	Proporção de Tela
+u03135	1373788
+u03136	Deseja manter esta resolução?
+u03137	Baixa
+u03138	Média
+u03139	Alta
+u03140	%1PLAYER% entrou
+u03141	%1PLAYER% saiu
+u03142	Thunderhawk 'Lance of Jove'
+u03143	Menu Xbox LIVE
+u03144	Lobby Xbox LIVE
+u03145	Abata quatro oponentes seguidos sem morrer.
+u03146	Abata cinco oponentes seguidos sem morrer.
+u03147	Abata seis oponentes seguidos sem morrer.
+u03148	Abata sete oponentes seguidos sem morrer.
+u03149	Abata oito oponentes seguidos sem morrer.
+u03150	Abata nove oponentes seguidos sem morrer.
+u03151	Abata pelo menos dez oponentes seguidos sem morrer.
+u03152	Abata três oponentes em um curto intervalo de tempo.
+u03153	Abata quatro oponentes em um curto intervalo de tempo.
+u03154	Abata cinco ou mais oponentes em um curto intervalo de tempo.
+u03155	Segure %ABILITY_CONTEXTMOTION% para acionar o Jump Pack.
+u03156	Slot de Equipamento
+u03157	Slot de equipamento do multijogador.
+u03158	Slot de Vantagem Extra
+u03159	Slot adicional para equipar Vantagens.
+u03160	Personalize seu equipamento e sua armadura.
+u03161	ESCOLHER ARMADURA
+u03162	Selecione as cores do Capítulo %1CHAPTER%
+u03163	O portal abençoado ainda não é grande o bastante.
+u03164	Novo Objetivo:  %1OBJECTIVE%
+u03165	Sim, sair com a party.

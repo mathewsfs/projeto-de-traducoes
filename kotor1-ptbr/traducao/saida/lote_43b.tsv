@@ -1,0 +1,185 @@
+u31988	Ponto de Passagem do Jogador
+u31989	Tuk'ata Bruto
+u31990	Máscara de Tulak Hord
+u31991	Esta máscara antiga, escurecida pelo tempo, tem um brilho sinistro e parece desconfortavelmente claustrofóbica.
+u31992	tomb vox
+u31993	Ponto de Passagem de Gás do Jogador 1
+u31994	Ponto de Passagem de Gás do Jogador 2
+u31995	Ponto de Passagem de Gás do Jogador
+u31996	Você consegue por pouco apertar o botão 'reiniciar' a tempo de impedir uma explosão. Dá para perceber, porém, que o sistema não aguentará outra sobrecarga.
+u31997	Encontramos o Mapa Estelar, agora vamos sair daqui. Este lugar fede a morte e maldade.
+u31998	Declaração: Creio que haja pouca dúvida de que encontramos o Mapa Estelar que você procurava.
+u31999	Comentário: Agora que temos o Mapa Estelar, vejo pouca razão para permanecermos nesta tumba, Mestre.
+u32000	Os Sith adoram o poder antigo do Lado Sombrio. Faz sentido encontrarmos um desses Mapas Estelares num lugar como este.
+u32001	Então, agora que temos o Mapa Estelar, que tal sairmos daqui? A umidade dessas tumbas castiga meus velhos ossos.
+u32002	Os Sith há muito tempo veneram os antigos segredos do Lado Sombrio. Não é surpresa encontrar o Mapa Estelar num lugar como este.
+u32003	Sinto o poder do Lado Sombrio aqui. É... inquietante. Agora que temos o Mapa Estelar, devemos deixar este lugar maligno.
+u32004	Por que não me surpreende encontrar um dos Mapas Estelares num lugar como este?
+u32005	Acho que já podemos sair daqui. Não vou sentir falta deste lugar, isso é certo.
+u32006	Nossa - nunca imaginei ver um Mapa Estelar numa dessas tumbas mofadas.
+u32007	Olha, já temos o que viemos buscar. Podemos ir agora? Este lugar me dá arrepios.
+u32008	Aqui cheira a morte. Não a boa morte honesta de campo de batalha, mas uma morte mofada, que definha. Era de esperar que encontrássemos um desses Mapas Estelares num lugar assim.
+u32009	Já temos o que viemos buscar, então vamos sair daqui. Quanto antes deixarmos o fedor deste lugar para trás, melhor.
+u32010	Aceite o conselho de um velho, Yuthura. Sei que os Jedi não são tão perfeitos quanto pensam, mas o caminho deles é bem melhor que o caminho dos Sith.
+u32011	Lembre-se disto no futuro. Misericórdia, compaixão: são essas as coisas que dão ao Lado da Luz o poder de enfrentar o Lado Sombrio.
+u32012	Você registrou em um datapad as coordenadas do Mapa Estelar que encontrou em Korriban.
+u32013	acid room
+u32014	cold pillar loop
+u32015	cold room
+u32016	fire pillar loop
+u32017	old computer
+u32018	star map zzzzz
+u32019	tomb life
+u32020	wind gusts
+u32021	Cena do Mapa Estelar
+u32022	Cena da Armadilha
+u32023	Gatilho do Mapa Estelar
+u32024	Gatilho da Armadilha de Granada
+u32025	Para a Nota de Mapa do Mapa Estelar
+u32026	Ponto de Passagem do Computador do Jogador
+u32027	Ponto de Passagem do Jogador 0
+u32028	Ponto de Passagem de Movimento de Yuthura
+u32029	Bom. Vá até a sala de equipamentos, pegue o que precisar e vamos.
+u32030	Ainda temos de pegar nosso equipamento. Vamos.
+u32031	Bip. Uuup. Zzzott.
+u32032	Bip-bip. Bup. Fritz.
+u32033	Bip. Bip. Uuup.
+u32034	[Encerrar Conversa]
+u32035	Bup-bup. Uiip.
+u32036	Sith não achar faca no salto da bota quando revistar. Agora faca matar muitos Sith antes de nós morrer!
+u32037	Calma. Você nem tem uma arma!
+u32038	Acalme-se. Precisamos de um plano.
+u32039	[O droide ignora você, pois foi programado apenas para procedimentos simples de limpeza e manutenção.]
+u32040	[Este droide simples é programado apenas para localizar e consertar pequenas avarias dentro da nave. Ele ignora você por completo.]
+u32041	[Você precisa chegar à ponte e destravar as portas da baia de atracação antes de descer ao hangar.]
+u32042	Depósito de Equipamentos
+u32043	lev40_bodyslot
+u32044	lev40_freetalker
+u32045	lev40_headslot
+u32046	lev40_joleetalker
+u32047	lev40_lhandslot
+u32048	lev40_partyjunk
+u32049	Equipamento de Paciente
+u32050	lev40_rhandslot
+u32051	Equipamento Antimotim
+u32052	lev40_transformer
+u32053	Suprimentos Médicos
+u32054	Contêiner de Armazenamento
+u32055	lev40_partyarea
+u32056	ptar_stealthxp
+u32057	Prisão de Popa
+u32058	Baia Médica
+u32059	Baia de Droides
+u32060	Bloco de Celas A
+u32061	Bloco de Celas B
+u32062	Leviathan - Convés de Comando
+u32063	[O droide ignora você, pois foi programado apenas para procedimentos simples de limpeza e manutenção.]
+u32064	[Não há motivo para voltar ao bloco de celas. Você precisa descer ao hangar e partir no Ebon Hawk antes que Darth Malak chegue.]
+u32065	Para a Ponte
+u32066	Para o Depósito da Ponte
+u32067	Boneco de Teste de Colisão
+u32068	Baia do Hangar
+u32069	lev40_talker
+u32070	lev40_forcepush2
+u32071	lev40_forcepusher
+u32072	lev40_endfight1
+u32073	lev40_jumpebon
+u32074	lev40_pushplayer
+u32075	lev40_testpush
+u32076	lev40_tpebonhawk
+u32077	Controle do Hangar
+u32078	Para o Hangar
+u32079	Para o Convés de Comando
+u32080	Manaan - Ahto Oeste
+u32081	Aposto que estão envenenando a mente desses jovens Selkath, tentando enganá-los para que se juntem aos Sith!
+u32082	Parece que os Sith estão tentando conquistar este planeta corrompendo a juventude Selkath. Muito mais sutil do que os métodos de sempre.
+u32083	Para mim, isso parece uma campanha de recrutamento. Nós fazíamos isso nos planetas que conquistávamos. Pegue-os enquanto são jovens e impressionáveis.
+u32084	Então você enganou esses inocentes para irem à base Sith. E depois, o que fez com eles?
+u32085	Então você trouxe esses jovens para os Sith. E depois, o que fez com eles?
+u32086	Cuidado aqui, jovem. Se começar a meter o nariz onde não foi chamado, pode não gostar do que encontrar.
+u32087	Poderíamos investigar isto para acalmar os temores deste Selkath, embora eu duvide que a República se envolvesse em algo ilegal.
+u32088	Duvido que a República se envolvesse em algo ilegal. Mesmo assim, se este Selkath tem preocupações, podemos investigar por ele.
+u32089	Não sei se estou gostando disso. A República não devia ser a dos mocinhos?
+u32090	Acho que você conseguiu o resultado que queria, mas ainda acho que foi uma grande perda de tempo. Nós, Mandalorianos, preferimos resolver as coisas com um bom e rápido julgamento por combate.
+u32091	Muito bem. Você mostrou sabedoria digna de um Mestre Jedi durante este julgamento.
+u32092	Eu sabia que você não decepcionaria a República!
+u32093	Isso! Ponto para os mocinhos!
+u32094	É por isso que nós, Mandalorianos, não temos tribunais. Preferimos resolver as coisas com julgamento por combate.
+u32095	Esta é a vontade do tribunal, mas não me parece justiça.
+u32096	Eu... eu não acredito nisso. Sunry deveria ser lembrado como herói, não como assassino. Isso não está certo.
+u32097	Bem, isso não foi bem. Se um dia eu for julgado, me lembre de não pedir a sua ajuda.
+u32098	Objeto do Julgamento
+u32099	man26aa_bar
+u32100	trial_npc2
+u32101	trial_npc1
+u32102	wp_facing
+u32103	Objeto de retorno da corrida
+u32104	man_yortalk
+u32105	WP_man_litedrd03_02
+u32106	WP_man_litedrd03_01
+u32107	wp_return
+u32108	wp_return02
+u32109	Hã... Tá bom.
+u32110	Viajo pela galáxia atrás de jogadores de Pazaak para me desafiar. Estou tentando montar um baralho bom o bastante para os campeonatos.
+u32111	Meu nome é Jolan. Só um jogador de Pazaak viajante, sem nenhuma história especial para contar.
+u32112	Quer jogar uma partida?
+u32113	Bem, se tiver vontade, é para isso que estou aqui.
+u32114	Menos conversa, mais Pazaak.
+u32115	Bem, por acaso tenho um reserva comigo. Um dos meus baralhos antigos, na verdade. Pode ficar com ele, se quiser, por uns 200 créditos?
+u32116	Ótimo. Aqui está. Também vou lhe dar uma cópia das regras, para equilibrar um pouco o jogo.
+u32117	Bem, quando tiver o bastante, volte e talvez a gente jogue uma partida.
+u32118	Foi uma boa partida. Foi mais disputada do que eu esperava. Quer outra?
+u32119	Você é simplesmente melhor que eu. Tenho de me dar por vencido. Não dá para jogar contra você se sempre me vence assim.
+u32120	Mas vou melhorar, para os campeonatos. Mal posso esperar para ganhar de volta de você.
+u32121	Tome isto. Meu antigo mentor de Pazaak, Daoy, me deu essas cartas quando comecei a jogar. Talvez lhe façam mais bem do que me fizeram.
+u32122	Nunca vi ninguém jogar nem metade do que você joga, então você parece ser a pessoa certa.
+u32123	Claro, aqui está.
+u32124	Claro. Vamos jogar.
+u32125	Você ao menos tem permissão de trabalho para estrangeiros? Achei que não. Não há nada para você aqui.
+u32126	Você obviamente está no lugar errado, estrangeiro. Sugiro que se retire.
+u32127	Jolan Aphett
+u32128	Guia do Visitante de Manaan
+u32129	Bem-vindo, viajante, à emocionante e aventureira Manaan!\n\n  Manaan, a única fonte do kolto curativo em toda a galáxia, é um lugar maravilhoso e revigorante para visitar ou fazer negócios. A Autoridade Portuária de Manaan recebe seres de todas as espécies e afiliações para comerciar em paz dentro dos limites de Ahto City.\n\n  Todos os visitantes podem ficar tranquilos, sabendo que as Forças de Segurança Selkath estão sempre alertas e vigilantes, mesmo enquanto você dorme. Nossa vigilância constante mantém a paz nas ruas de Ahto City e evita a interrupção desnecessária do comércio pela violência.\n\n  Aproveite uma estadia divertida e próspera em Manaan e, por favor, fale de Manaan aos seus amigos!
+u32130	Baias de Atracação
+u32131	Manaan - Baia de Atracação
+u32132	Console de Atracação
+u32133	Transporte
+u32134	man26ad_rep02
+u32135	man26ad_rep01
+u32136	Manaan - Centro-Leste
+u32137	REPROGRAMANDO CARTÃO...\nFALHA\n[CONTINUAR]
+u32138	Tem certeza de que é uma boa ideia? Quer dizer, quero ajudar a absolver Sunry, mas e se os Selkath descobrirem isso?
+u32139	Parece que Manaan não é tão diferente de Taris: a justiça vai para quem der mais.
+u32140	Hmm... acho que é isso que chamam de dar um jeitinho no sistema. Não que eu esteja reclamando. Só espero que os Selkath não descubram.
+u32141	Vejo que o seu interesse é mais em vencer do que em resolver este caso. Não posso dizer que aprovo suas ações aqui.
+u32142	Sei que você quer ajudar Sunry, mas não deveríamos estar fabricando provas assim.
+u32143	Objeto Sith / República
+u32144	man_tyvarkk
+u32145	Para o Pátio Centro-Oeste
+u32146	Loja de Tyvark
+u32147	Para o Pátio Leste
+u32148	Enclave da República
+u32149	[SUCESSO] DESATIVANDO CAMPO DE FORÇA PRINCIPAL\nMUDANDO PARA CÂMERA DE SEGURANÇA
+u32150	[Computador] Desativar o campo de força principal. (<CUSTOM32> spike(s))
+u32151	*sussurro* Como promover os Sith ajuda a nossa causa? Pense no que está fazendo!
+u32152	*sussurro* Não sei que tipo de jogo você está jogando, jovem, mas não entendo. Por que você ajudaria a espalhar propaganda Sith assim está além da minha compreensão.
+u32153	*sussurro* Como pôde dizer uma coisa dessas? O que deu em você?
+u32154	*sussurro* Por que está ajudando a propagar as mentiras dos Sith neste mundo? Se isto é algum tipo de psicologia reversa, não compreendo o propósito.
+u32155	AVISO: Ativar o controle de fluxo pode inundar câmaras ocupadas. Certifique-se de que todas as câmaras receptoras estejam vazias.
+u32156	AVISO: Transferência de água em andamento.
+u32157	AVISO: Ativar o controle de fluxo vai inundar esta câmara.
+u32158	Abortando o controle de fluxo.
+u32159	[Abortar.]
+u32160	[Prosseguir.]
+u32161	Com relação ao sistema instalado para circular a água do oceano até os aquecedores térmicos:\n  Em que você estava pensando?!? O que o levou a pôr aquele mecanismo de eclusa no único outro caminho para o lado norte da base?? Agora todo mundo tem de saber como tirar a água de uma sala e levá-la para a seguinte, em cada uma das três salas em sequência, sem inundar sem querer a sala em que está. Perdemos sete soldados só esta semana!\n  Da próxima vez que eu for aí, é melhor você me mostrar como fazer isso direito! Não posso me dar ao luxo de perder mais nenhum dos meus ajudantes tentando chegar aos Selkath!
+u32162	Lembrança
+u32163	Parece uma pequena lembrança de natureza pessoal. Talvez alguém que conhecesse este Selkath a reconheça.
+u32164	Elevador para Ahto City
+u32165	Baú Militar
+u32166	Mostruário
+u32167	Prêmio de Furtividade
+u32168	Posto de Controle de Segurança
+u32169	Anexo de Treinamento
+u32170	Entrada Secundária
+u32171	Reparo de Droides
+u32172	[Você tem apenas um traje ambiental disponível.]\n[Se passar pela eclusa, todos os membros do grupo terão de ficar para trás até você voltar.]

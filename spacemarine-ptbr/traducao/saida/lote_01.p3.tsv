@@ -1,0 +1,250 @@
+u00500	Primária
+u00501	Secundária
+u00502	Pistola
+u00503	Exótica
+u00504	Mão Secundária
+u00505	Feitiços
+u00506	Habilidade Principal
+u00507	Vantagem Primária
+u00508	Vantagem Secundária
+u00509	Vantagem 3
+u00510	Equipamento Especial
+u00511	Equipamento 2
+u00512	Equipamento 3
+u00513	Equipamento 4
+u00514	Modifique seu elmo
+u00515	Descrição do cinto
+u00516	Modifique a ombreira esquerda
+u00517	Modifique a ombreira direita
+u00518	Modifique o braço esquerdo
+u00519	Modifique o braço direito
+u00520	Modifique o torso
+u00521	Modifique a perna esquerda
+u00522	Modifique a perna direita
+u00523	Modifique a mochila da armadura
+u00524	Selecione sua arma de combate corpo a corpo
+u00525	Selecione sua arma primária
+u00526	Selecione sua arma secundária
+u00527	Selecione sua pistola
+u00528	Descrição da arma exótica
+u00529	Descrição da mão secundária
+u00530	Descrição dos feitiços
+u00531	Descrição da habilidade principal
+u00532	Escolha uma Vantagem
+u00533	Descrição da vantagem 2
+u00534	Descrição da vantagem 3
+u00535	Selecione seu equipamento especial
+u00536	Descrição do equipamento 2
+u00537	Descrição do equipamento 3
+u00538	Descrição do equipamento 4
+u00539	Não conectado
+u00540	Jogador de IA
+u00541	Reviver Companheiro
+u00542	Revivendo
+u00543	Partida Rápida
+u00544	Partida Privada
+u00545	Partida em LAN
+u00546	%1GAMETYPE% %2MATCHTYPE%
+u00547	Partida de %1PLAYER%
+u00548	Campanha
+u00549	Co-op
+u00550	Versus
+u00551	%1TEAMSIZE% / %2MAXTEAMSIZE%
+u00552	PERSONALIZADO
+u00553	EQUIPAMENTO PERSONALIZADO %1NUM%
+u00554	VANTAGENS
+u00555	EDITAR EQUIPAMENTO
+u00556	ARMADURA
+u00557	CAPÍTULO
+u00558	HONRARIAS
+u00559	Descrição da vantagem
+u00560	Escolha armas, equipamentos e vantagens
+u00561	Descrição da armadura
+u00562	Descrição do Capítulo
+u00563	Descrição das honrarias
+u00564	KIT DE ARMADURA
+u00565	COR PRIMÁRIA
+u00566	COR DO PADRÃO
+u00567	COR DO DETALHE
+u00568	DECALQUE
+u00569	HONRARIA 1
+u00570	HONRARIA 2
+u00571	HONRARIA 3
+u00572	CONFIGURAÇÃO
+u00573	Selecione suas cores com base em um Capítulo de Space Marines existente.
+u00574	Selecione sua cor primária
+u00575	Selecione sua cor secundária
+u00576	Selecione sua cor de detalhe
+u00577	Selecione seu decalque
+u00578	Descrição da honraria 1
+u00579	Descrição da honraria 2
+u00580	Descrição da honraria 3
+u00581	HONRARIA %1NUM%
+u00582	Descrição da honraria %1NUM%
+u00583	%1WARGEAR_DESC%\nNível necessário: %2LEVEL%
+u00584	Vitória de %1TEAM%!
+u00585	Derrota de %1TEAM%!
+u00586	Pegar Munição
+u00587	Trocar Armas
+u00588	: %1PERCENT%%%
+u00589	Caixa
+u00590	27. Aproximação da Torre
+u00591	Krak Grenades
+u00592	Plasma Grenades
+u00593	Pegar Equipamento
+u00594	O Autocannon dispara projéteis de dano enorme, capazes de abater um inimigo rapidamente, mas esse potencial é contrabalançado pelo fato de que ele superaquece com facilidade.
+u00595	Heavy Bolter (rajada)
+u00596	Heavy Bolter (lento)
+u00597	Autocannon c/ Frags
+u00598	Storm Bolter c/ Frags
+u00599	Moeda:
+u00600	Experiência:
+u00601	Moeda insuficiente para comprar a melhoria.
+u00602	Nível 1
+u00603	Aumento de Dano
+u00604	Nível 2
+u00605	Reduz o tempo de recarga.
+u00606	Custo: %1COST%
+u00607	Moeda: %1CURRENCY%
+u00608	Você precisa ter a melhoria %1PREVUPGRADE% antes de comprar esta.
+u00609	Adquirida
+u00610	Você já possui esta melhoria!
+u00611	dono: %1OWNERNAME%
+u00612	Caos
+u00613	Orks
+u00614	XP: %1XP%
+u00615	NÍVEL: %1LEVEL%
+u00616	S06: Mid-way Transition
+u00617	2. Estação
+u00618	Detenha o Aríete
+u00619	Campanha - Correr
+u00620	Campanha - Investida
+u00621	Campanha - Esquivar
+u00622	Campanha - Reviver
+u00623	Dano em área
+u00624	Nível 3
+u00625	Mais granadas
+u00626	Reduz o atraso entre disparos.
+u00627	Aumenta o cone.
+u00628	Aumento de dano.
+u00629	Carregador Maior
+u00630	Aumenta a Cadência de Tiro
+u00631	Mais frascos.
+u00632	Tiro Alt. Melhorado
+u00633	A Plasma Gun gera menos calor a cada disparo.
+u00634	Cadência de Tiro Aumentada
+u00635	Compensação de recuo
+u00636	Mais carregadores.
+u00637	Disparos penetrantes
+u00638	Melhoria de precisão
+u00639	Mais munição
+u00640	Ponto de Controle Alcançado
+u00641	S13 Greybox
+u00642	S20_Greybox
+u00643	Segure o botão para trocar de arma
+u00644	Investida
+u00645	Correr (MP)
+u00646	Reviver (MP)
+u00647	Combat Stimulants
+u00648	Plasma Grenade
+u00649	Bolter c/ Stim Packs
+u00650	Assault c/ Stim Packs
+u00651	Raptor c/ Stim Packs
+u00652	Pistola (Rajada)
+u00653	Heavy Bolter c/ Stim Packs
+u00654	Destrua a Caixa
+u00655	Controle o centro para deixar vulnerável a caixa do oponente
+u00656	Segure o botão
+u00657	Lascannon
+u00658	Arma pesada de alta precisão que causa dano massivo a distâncias extremas.
+u00659	Sala de Segurança
+u00660	Missile Launcher
+u00661	Placeholder Bolter description
+u00662	Entregue a Fonte de Energia a Sidonus
+u00663	Segundo Reencontro
+u00664	[dev] S12: Exit The Sewers
+u00665	8 - Sussurros dos Mortos
+u00666	Combate Urbano
+u00667	[dev] S12: To the Inquisitor
+u00668	MeleeDemo_Oct2010
+u00669	Conversa por Rádio
+u00670	Andar e Falar e Momento Cinemático
+u00671	Andar e Falar
+u00672	Andar e Falar (Sem Objetivo)
+u00673	Padrão
+u00674	Os Space Marines atacam, o Caos defende algo
+u00675	Os Laboratórios
+u00676	[dev] S16: Cargo
+u00677	[dev] S17: Cargo
+u00678	[dev] S17: Switches
+u00679	[dev] S17: Labs
+u00680	NA PISTA
+u00681	2 horas após o desembarque
+u00682	Violação de Segurança
+u00683	Seis horas após o desembarque
+u00684	IVa - Céu Nefasto (s20)
+u00685	12 - A Vinda do Caos
+u00686	Raptor do Caos
+u00687	Explosão de Granada Maior
+u00688	Explosões de granada são maiores (desativado)
+u00689	Regeneração Rápida
+u00690	Regeneração 50% mais rápida (desativado)
+u00691	Nova Demo Corpo a Corpo
+u00692	Pegar Missile Launcher
+u00693	Sem Bucha de Canhão
+u00694	Os Space Marines atacam, o Caos defende algo, a bucha de canhão não surge
+u00695	[dev] S04: IG Bunker
+u00696	S04_Greybox
+u00697	Especialista em ataque rápido, usa Jump Pack e armas de combate corpo a corpo.
+u00698	S_008_Inner_Sanctum
+u00699	S08 Greybox
+u00700	S022_Showdown
+u00701	S022 Greybox
+u00702	4 - Titans de Graia
+u00703	Especialista em armas pesadas que sacrifica mobilidade por poder de fogo.
+u00704	Classe de combate versátil, capaz de equipar vários tipos de armas.
+u00705	Arma pesada que dispara enormes projéteis de plasma ou orbes de plasma lentos.
+u00706	Grande espada envolta em um campo de energia, capaz de cortar armadura e carne com igual facilidade.
+u00707	BolterPlasma
+u00708	Resistência temporária a dano e maior dano em combate corpo a corpo.
+u00709	[dev] S10: Inner Pipes
+u00710	[dev] S10: Hub
+u00711	104355
+u00712	104354
+u00713	104357
+u00714	104356
+u00715	104359
+u00716	104358
+u00717	Vantagens de nível 2 desbloqueadas! Acesse o menu de pausa e pressione X para selecionar!
+u00718	2. Passagem do Cânion
+u00719	Havoc do Caos
+u00720	Chaos Space Marine
+u00721	%1PLAYERNAME%: %2SCORE%
+u00722	%1PLAYERNAME%: %2SCORE% (+%3MULTIPLIER%%%)
+u00723	[dev] S20: Enter the Canyon
+u00724	[dev] S20: Ambush
+u00725	[dev] S20: Pipe Canyon
+u00726	Twin Bolter
+u00727	Calor Reduzido
+u00728	Fuzil que dispara pulsos de plasma capazes de atravessar armaduras. Propenso a superaquecer.
+u00729	Descer
+u00730	Peles-verdes às Portas
+u00731	Duas horas após o desembarque
+u00732	O Manufactorum Ajakis é o coração pulsante do Forge World: componentes de todo o planeta convergem para cá. Os incontáveis operários da fábrica montam esses materiais e erguem os poderosos Warlord Battle Titans, entre as mais poderosas máquinas de guerra do Imperium.
+u00733	A maioria dos Space Marines veste a Power Armor Mk VII de padrão Aquila. Irmãos de batalha especialmente honrados podem usar peças de armaduras mais antigas, mantidas com reverência pelos artífices do Capítulo.
+u00734	Squigg Bomb
+u00735	Pressione O para pegar o Grenade Launcher
+u00736	Pegar Vengeance Launcher
+u00737	Sinalizadores Acionados
+u00738	Marcar com Sinalizador
+u00739	Bastion Primus
+u00740	IVc - Confronto Final (s22)
+u00741	Chegue ao ponto de extração
+u00742	21. Marés da Guerra Greybox
+u00743	1.Início
+u00744	2.Após a Queda do Elevador
+u00745	S22: Encounter 1
+u00746	[dev] S22: Turret Sequence
+u00747	2. Abata o Protótipo de Krooza
+u00748	IId - Tempestade Iminente (s13)
+u00749	Pegar Stalker Bolter

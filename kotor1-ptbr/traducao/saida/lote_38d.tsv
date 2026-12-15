@@ -1,0 +1,150 @@
+u27575	O Único concordou em ajudar você a entrar no Templo dos Antigos. Porém, ele se recusa a realizar o ritual a menos que você entre sozinho. Nenhum de seus companheiros pode ir com você.
+u27576	Contra a vontade dos Rakata, Jolee veio com você ao antigo templo Rakata. Juntos, vocês devem achar um jeito de desativar o campo disruptor e sair deste planeta.
+u27577	Contra a vontade dos Rakata, Jolee e Juhani vieram com você ao antigo templo Rakata. Juntos, vocês devem achar um jeito de desativar o campo disruptor e sair deste planeta.
+u27578	Bastila caiu para o Lado Sombrio e jurou lealdade a Darth Malak. Ela fugiu para a Star Forge, onde usará sua Meditação de Batalha para destruir a frota da República, a menos que você ache um jeito de chegar à Star Forge e detê-la.
+u27579	Você recuperou sua verdadeira identidade como Lorde dos Sith, e Bastila jurou lealdade a você. Os Jedi que estavam com você, porém, não quiseram se curvar diante de você e tiveram de morrer. Agora você deve viajar à Star Forge para o confronto final com seu aprendiz, Darth Malak.
+u27580	Assunto Pendente
+u27581	Você encontrou um alienígena chamado Lurze, que menciona haver a bordo da Ebon Hawk um contêiner cheio de spice que Davik tinha combinado de levar a ele. Você aceitou voltar a Lurze com o spice, e ele lhe deu o código de segurança: "Red-47".
+u27582	Você encontrou um alienígena chamado Lurze, que queria um spice que aparentemente Davik colocou na nave para ser contrabandeado até ele. Você se recusou a se envolver, porém, e Lurze deixou você em paz... embora tenha comentado que seus patrões talvez não gostem disso.
+u27583	Você encontrou a bordo da Ebon Hawk o spice de que Lurze falou, mas, ao se recusar a entregá-lo, ele atacou você em vez de deixá-lo ir embora com a carga. Com Lurze fora do caminho, não há como descobrir nada sobre o "acordo" de Davik nem se esta é a última vez que você ouvirá falar do assunto pelos patrões de Lurze.
+u27584	Você entregou a um alienígena chamado Lurze uma remessa de spice que Davik deixou a bordo da Ebon Hawk. Lurze ofereceu outro trabalho, mas você se recusou a se envolver mais, e ele deixou você em paz.
+u27585	Ao entregar o spice a Lurze, ele ofereceu outro trabalho: levar uma caixa estranha a Motta, o Hutt, na pista de swoop de Tatooine. Lurze avisou, porém, para *não* abrir a caixa... embora não tenha deixado claro por quê nem o que poderia haver dentro.
+u27586	A caixa misteriosa foi entregue a Motta, o Hutt, que pagou pelo trabalho sem fazer muitos comentários. O que quer que Motta pretenda fazer com a caixa provavelmente continuará um mistério.
+u27587	Você conseguiu escapar do mundo-prisão dentro da caixa, mas por pouco. Aparentemente Lurze tinha razão: abrir a caixa foi péssima ideia. Se ainda pretende entregá-la a Motta, o Hutt, ele pode ser encontrado na pista de swoop de Tatooine.
+u27588	Digno da História
+u27589	Você pediu para ouvir a história dos Sand People, mas o chefe disse que você precisa antes provar seu valor como guerreiro. Traga uma pérola de dragão e ele considerará o pedido.
+u27590	Os Sand People ficaram furiosos. Agora não há como ganhar a confiança deles.
+u27591	Você trouxe uma pérola de dragão ao chefe dos Sand People. Agora ele permitirá que você fale com o contador de histórias, o guardião da história oral deles.
+u27592	Todos os membros do grupo estão disponíveis agora.
+u27593	Há 6 Jawa escondidos nesta sala. Você consegue ver todos?
+u27594	Bem-vindo ao campo de testes de combate. Sou capaz de gerar criaturas na sala ao lado para testar os diferentes tipos de combate. Que criatura você deseja gerar?
+u27595	Que criatura devo adicionar?
+u27596	Sith com sabre de luz duplo
+u27597	Sith com dois sabres de luz
+u27598	Sith com sabre de luz simples
+u27599	Fuzileiro Sith com rifle
+u27600	Fuzileiro Sith com pistolas duplas
+u27601	Fuzileiro Sith com pistola
+u27602	Fuzileiro Sith com canhão
+u27603	Fuzileiro Sith com 2 espadas.
+u27604	Tuskan com bastão gaffi
+u27605	Mandaloriano com vibrolâmina
+u27606	Wookiee com lâmina de guerra
+u27607	Gamorrean com machado
+u27608	Quero sair
+u27609	CARREGANDO SISTEMA...\nCONCLUÍDO\nINSIRA O COMANDO
+u27610	[FALHA] ACESSO NEGADO!\nINVASÃO DO COMPUTADOR FALHOU\nSPIKES REJEITADOS\n
+u27611	[SUCESSO] REPROGRAMAÇÃO DO DROIDE SENTINELA CONCLUÍDA\nMIRA AUTOMÁTICA ATIVADA\nINSIRA O COMANDO
+u27612	[SUCESSO] DROIDES SENTINELA DESATIVADOS\nINSIRA O COMANDO
+u27613	[SUCESSO] TORRETAS SENTINELA DESATIVADAS\nINSIRA O COMANDO
+u27614	[SUCESSO] GÁS LIBERADO\nMUDANDO PARA CÂMERA DE SEGURANÇA\nSAINDO DO SISTEMA
+u27615	CELAS DESTRANCADAS\nINSIRA O COMANDO
+u27616	Invadir o computador. (1 spike)\n(Isso permite ao jogador acessar todas as habilidades de invasão do computador)
+u27617	[Computador] Ativar o assassino nanotecnológico na cabeça de Darth Malak. (50 spikes)\n(Este é um exemplo de escolha falsa. O jogador nunca consegue ter sucesso nisso.)
+u27618	[Computador] Reprogramar os droides sentinela para atacar tudo. (<CUSTOM34> spikes)
+u27619	[Computador] Desativar os droides sentinela. (<CUSTOM33> spikes)
+u27620	[Computador] Desativar as torretas sentinela. (<CUSTOM33> spikes)
+u27621	[Computador] Liberar gás na sala OU sobrecarregar o conduíte. (<CUSTOM32> spikes) (Escolha uma destas opções.)
+u27622	[Computador] Abrir todas as portas de segurança. (<CUSTOM31> spikes)\n(Isso não abrirá portas da trama)
+u27623	Quer um pouco de XP
+u27624	Quero sair
+u27625	Quero 5000 XP
+u27626	Quero 3000 XP
+u27627	Quero 1000 XP
+u27628	Obrigado por fazer as coisas
+u27629	Aqui está, um belo punhado de XP.
+u27630	De nada.
+u27631	Depois de configurado no modo patrulha, o droide ficará preso ao seu programa. Você não poderá mais modificá-lo.
+u27632	[Sucesso] O droide começa sua rota de patrulha. Ele atacará qualquer inimigo que encontrar.
+u27633	O droide está ocupado executando o programa que você inseriu antes. Você não pode reprogramá-lo de novo.
+u27634	Ativar o modo patrulha. (<CUSTOM45> peça(s) de reparo)
+u27635	Para o Teste de Transição
+u27636	Para fazer um único NPC trocar de posição, inicie a conversa.
+u27637	Estou permitindo que você teste as coisas de conversa com armas
+u27638	Não foi nada
+u27639	Isto encerra a conversa.
+u27640	Obrigado, eu agradeço.
+u27641	Você é gentil demais
+u27642	Furtividade 00
+u27643	Furtividade 04
+u27644	Furtividade 08
+u27645	Furtividade 12
+u27646	Furtividade 16
+u27647	Furtividade 20
+u27648	Com01 - Gamorrean
+u27649	Com02 - Wookiee
+u27650	Com03 - Mandaloriano
+u27651	Com04 - Tuskan
+u27652	Com05 - Fuzileiro Sith
+u27653	Com06 - Canhão
+u27654	Com07 - Pistola
+u27655	Com08 - Pistolas Duplas
+u27656	Com09 - Rifle
+u27657	Com10 - Sabre Simples
+u27658	Com11 - Dois Sabres
+u27659	Com12 - Sabre Duplo
+u27660	Com13 - Cão Kath
+u27661	Com14 - Kinrath
+u27662	Com15 - Wraid
+u27663	ND 12
+u27664	Percepção 00
+u27665	Percepção 02
+u27666	Fuzileiro Sith: Rifle
+u27667	Percepção 06
+u27668	Percepção 08
+u27669	Percepção 10
+u27670	Percepção 12
+u27671	Percepção 14
+u27672	Percepção 16
+u27673	Percepção 18
+u27674	Percepção 20
+u27675	Percepção 04
+u27676	Homem das Demolições
+u27677	Boneco de Treino
+u27678	Droide Quebrado
+u27679	XP da Trama
+u27680	Testador de Armas em Conversa
+u27681	Corpo a Corpo - Wookiee
+u27682	Teste de Reparo
+u27683	Porta Normal
+u27684	Para a Área 2
+u27685	Porta Estática
+u27686	Só uma Porta
+u27687	Segurança 20
+u27688	Segurança 25
+u27689	Segurança 30
+u27690	Segurança 35
+u27691	Gerar Droide de Demolição
+u27692	Gerar Droide Alvo
+u27693	Teste de Computador
+u27694	Armário de Pistolas
+u27695	Armário de Rifles
+u27696	Armário de Armas Pesadas
+u27697	Armário de Sabres de Luz
+u27698	Armário de Armas Corpo a Corpo
+u27699	Armário de Granadas
+u27700	Armário de Reparo
+u27701	Adicionar Membros do Grupo
+u27702	Armário de Armaduras Médias
+u27703	Armário de Armaduras Leves
+u27704	Armário de Armaduras Pesadas
+u27705	Armário de Mantos Jedi
+u27706	Caixa de Injeção
+u27707	Minas Akimbo
+u27708	Me Causar Dano
+u27709	Me Envenenar
+u27710	Gerador de Monstros
+u27711	Para o Teste de Furtividade
+u27712	Para o Teste de Armadilhas
+u27713	Em Breve
+u27714	Para o Teste de Percepção
+u27715	Para o Teste de Seleção
+u27716	Para o Teste de Segurança
+u27717	Para o Teste de XP
+u27718	Campo de Combate
+u27719	Campo de Granadas
+u27720	Campo de Teste de Kits
+u27721	3000 XP
+u27722	Destruir Droide de Demolição
+u27723	Teste de Transição de Área
+u27724	Ativar Todos os Membros do Grupo

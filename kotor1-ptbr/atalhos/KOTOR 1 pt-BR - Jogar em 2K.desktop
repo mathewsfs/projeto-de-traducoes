@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=KOTOR 1 pt-BR - Jogar em 2K
+Comment=Abre o jogo com 2560x1440 interno (imagem mais nítida, menus e textos menores)
+Exec=kotor1-ptbr jogar 1440 --janela
+Icon=applications-games
+Terminal=false

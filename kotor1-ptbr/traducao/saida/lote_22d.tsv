@@ -1,0 +1,110 @@
+u16745	CONSULTA DE COMANDO?
+u16746	ACESSANDO ARQUIVO DE DADOS...\nFALHA\n[CONTINUAR]
+u16747	ACESSANDO ARQUIVO DE DADOS...\nSUCESSO\n[CONTINUAR]
+u16748	BAIXANDO ARQUIVO DO INCIDENTE SUNRY...\nSUCESSO\n[CONTINUAR]
+u16749	VER ARQUIVO DE DADOS?
+u16750	O computador exibe uma pequena gravação em vídeo. Ela mostra um quarto pequeno com duas pessoas: um homem mais velho, mancando de um lado, e uma jovem bonita.
+u16751	A mulher se afasta do homem e começa a andar em direção à única cama do quarto.
+u16752	O homem saca um blaster escondido e atira nas costas da mulher.
+u16753	Ele sai mancando do quarto e a imagem se dissolve em estática.
+u16754	Você reconhece o homem mais velho como Sunry, então a jovem deve ser Elassa.
+u16755	ABRINDO PORTA DA BAIA...\nFALHA\nSPIKES REJEITADOS
+u16756	CARREGANDO CAMADA DE DECIFRAÇÃO...\nSUCESSO\n[CONTINUAR]
+u16757	ACESSANDO MATRIZ ADITIVA...\nSEQUÊNCIA TERMINAL - 1 2 4 7 11 16
+u16758	ENCERRANDO MATRIZ ADITIVA...\n[CONTINUAR]
+u16759	ACESSANDO MATRIZ SUBTRATIVA...\nSEQUÊNCIA TERMINAL = 21 18 16 15 15 16
+u16760	ENCERRANDO MATRIZ SUBTRATIVA...\n[CONTINUAR]
+u16761	ACESSANDO MATRIZ MULTIPLICATIVA...\nSEQUÊNCIA TERMINAL = 1 2 4 8 16 32
+u16762	ENCERRANDO MATRIZ MULTIPLICATIVA...\n[CONTINUAR]
+u16763	ACESSANDO MATRIZ DIVISIVA...\nSEQUÊNCIA TERMINAL = 128 64 32 16 8 4
+u16764	ENCERRANDO MATRIZ DIVISIVA...\nFALHA\n[CONTINUAR]
+u16765	ERRO ERRO\nDECIFRAÇÃO FALHOU\nCARTÃO INUTILIZÁVEL\n[CONTINUAR]
+u16766	DESCARREGANDO CAMADA DE DECIFRAÇÃO...\nSUCESSO\n[CONTINUAR]
+u16767	ENCERRANDO MATRIZ DIVISIVA...\n[CONTINUAR]
+u16768	ACESSANDO MATRIZ EXPONENCIAL...\nSEQUÊNCIA TERMINAL = 1 32 81 64 25
+u16769	ENCERRANDO MATRIZ EXPONENCIAL...\n[CONTINUAR]
+u16770	ACESSANDO MATRIZ LOGARÍTMICA...\nPARES DA SEQUÊNCIA TERMINAL = 1 0 - 8 3 - 32 5 - 128
+u16771	ENCERRANDO MATRIZ LOGARÍTMICA...\n[CONTINUAR]
+u16772	REPROGRAMANDO CARTÃO...\nSUCESSO\n[CONTINUAR]
+u16773	ENCERRANDO MATRIZ LOGARÍTMICA...\nFALHA\n[CONTINUAR]
+u16774	ENCERRANDO MATRIZ EXPONENCIAL...\nFALHA\n[CONTINUAR]
+u16775	ENCERRANDO MATRIZ MULTIPLICATIVA...\nFALHA\n[CONTINUAR]
+u16776	ENCERRANDO MATRIZ SUBTRATIVA...\nFALHA\n[CONTINUAR]
+u16777	ERRO ERRO\nNÃO FOI POSSÍVEL ACESSAR A CAMADA\n[CONTINUAR]
+u16778	BLOQUEIO DO SISTEMA ATIVO...
+u16779	[Computador] Invadir o sistema da República. (1 spike)
+u16780	[Computador] Desativar a rede elétrica local. (125 spike(s))
+u16781	[Computador] Ver a planta da Estação de Pesquisa Hrakert. (<CUSTOM34> spike(s))
+u16782	[Computador] Acessar arquivos de dados restritos. (<CUSTOM32> spike(s))
+u16783	[Computador] Abrir as portas da baia dos submarinos. (100 spike(s))
+u16784	Decifrar o cartão de acesso Sith.
+u16785	31
+u16786	24
+u16787	22
+u16788	21
+u16789	19
+u16790	18
+u16791	96
+u16792	64
+u16793	-2
+u16794	0
+u16795	[Perícia de Computador] Tentar de novo.
+u16796	9
+u16797	6
+u16798	8
+u16799	7
+u16800	52
+u16801	48
+u16802	14
+u16803	Você de novo... eu não contei a vocês tudo o que sabia? Então por que continuam voltando a mim?
+u16804	Você está com os Selkath? Veio me ver sobre o assassinato também?
+u16805	Eu contei ao maldito peixe tudo o que sabia, o que mais vocês querem de mim?
+u16806	Sim, bem, estarei bem aqui... Não é como se me deixassem ir a algum outro lugar...
+u16807	Eu estava no meu quarto, cuidando da minha vida com o último exemplar da Pazaak Weekly - vendo as listas do grande torneio que vai acontecer aqui em breve - quando ouvi um tiro de blaster.
+u16808	Como ainda estou vivo - e portanto esperto o bastante para não enfiar a cabeça para fora na hora - não saí logo. Olhei depois de um minuto e vi Gluupor no corredor perto do quarto da Elassa, e Sunry correndo feito o vento.
+u16809	Não me venha dizer que alguém correndo daquele jeito - e ele era bem rápido para um aleijado! - não é culpado.
+u16810	Sunry eu só ouvi falar uma ou duas vezes, de passagem. Algum tipo de herói de guerra de antigamente contra os Sith. Também o vi no hotel. Indo ao quarto da Elassa, sempre, claro.
+u16811	Costumavam manter o resto do prédio acordado metade da noite com aquelas malditas estripulias!
+u16812	Sim. Ela alugava um quarto mais ou menos toda semana. Coincidentemente, bem na mesma hora em que o Sunry aparecia. Eles nem pareciam ser discretos.
+u16813	Não estou dizendo nada disso. O que faziam naquele quarto, em particular, é problema deles.
+u16814	E não existe regra contra Sith e gente da República se verem por motivos pessoais. Embora, se você acha que o Mestre Sith dela não sabia, heh, você está se enganando.
+u16815	Hã... bem, a Elassa era uma Sith... então claro que tinha alguém acima dela... é. Eu não vi nada!
+u16816	Valeu...
+u16817	[Sucesso] Sabe, acho que posso confiar em você. Ora, não sei por que não deveria lhe contar.
+u16818	[Falha] 100 créditos não bastam para o tipo de problema que eu teria se contasse. Desculpe, você vai ter que procurar em outro lugar.
+u16819	[Sucesso] Já que você coloca assim...
+u16820	[Falha] Eu não vi nada e não tem como você me fazer dizer o contrário! Agora pare de perguntar!
+u16821	[Sucesso] Bem... uma vez... vi a Elassa entrando usando um manto grande. Eu estava indo para o meu quarto, e ela costuma usar coisas assim, então não dei muita atenção.
+u16822	Mas dessa vez esbarrei nela sem querer - sem querer, claro! - e o manto dela se abriu...
+u16823	Agora, eu não tenho nada contra os Sith! Deixo-os em paz e eles me deixam em paz. E, já que a Elassa tinha um sabre de luz Sith sob o manto, não vou cutucar esse vespeiro.
+u16824	Eu sei, eu sei, mas você é um Jedi. A Elassa nunca disse que era.
+u16825	Não sei o que isso significa para você, mas para mim meio que grita "Jedi Sombrio". E não vou me enfiar mais fundo com os Sith. Sei como são implacáveis.
+u16826	Isso é tudo o que vou contar. Vou testemunhar isso no tribunal, mas não vai arrancar mais nada de mim.
+u16827	Parece que sim... Mas não vou me enfiar mais fundo com os Sith. Sei como são implacáveis.
+u16828	O que você viu na noite do assassinato?
+u16829	Não tenho mais nada a perguntar por ora.
+u16830	O que você sabe sobre Sunry e Elassa?
+u16831	A Elassa se hospedava aqui sempre?
+u16832	Quer dizer que Sunry tinha um relacionamento com Elassa?
+u16833	Mestre Sith?
+u16834	Está bem, está bem, vou perguntar outra coisa.
+u16835	[Persuasão da Força] Você quer me contar.
+u16836	[Persuadir] E se eu desse 100 créditos?
+u16837	[Persuadir] O que você viu?
+u16838	Eu também tenho um sabre de luz, sabia?
+u16839	Um sabre de luz não significa nada.
+u16840	Ela era uma Jedi Sombria?
+u16841	Por que você voltar, humano? Gluupor já contar tudo. Por que não deixar Gluupor em paz?
+u16842	Você estar com Selkath? Ter perguntas para Gluupor? Gluupor já dizer tudo que saber.
+u16843	Gluupor responder depois também, então. Selkath não deixar Gluupor ir embora enquanto julgamento continuar...
+u16844	Gluupor ter ouvido falar, sim. Mas Gluupor estar trancado neste quarto há dias. Gluupor achar muito pobre pensar que ele saber alguma coisa.
+u16845	Gluupor não saber do que você falar. Mas, de novo, Gluupor não ser muito esperto.
+u16846	Gluupor contar tudo para Selkath. Você não saber? Gluupor não ter motivo para não dizer. Gluupor contar tudo. Tudo sobre assassinato, tudo sobre quarto da dama Sith.
+u16847	Gluupor só curioso... só curioso para ver o que ter acontecido. Gluupor não ter motivo para entrar no quarto... ninguém pagar Gluupor para isso.
+u16848	[Sucesso] Gluupor querer contar. Gluupor querer contar que Sith pagar dinheiro para ele colocar medalha no corpo.
+u16849	Gluupor querer contar porque você ser amigo de Gluupor. Bom amigo... talvez dar dinheiro a Gluupor? Talvez não...
+u16850	[Falha] Gluupor não dizer nada... Gluupor não ter nada a dizer.
+u16851	[Falha] Ninguém pagar Gluupor para fazer nada... por isso Gluupor ser tão pobre...
+u16852	[Sucesso] Como você saber que alguém pagar Gluupor?!
+u16853	Bem... homem Sith vir até Gluupor depois do assassinato, antes de Selkath chegar. Ele dizer que dar bom dinheiro se Gluupor pôr medalha na mão da Sith.
+u16854	Gluupor bom. Gluupor plantar prova e não deixar rastro. Mas Gluupor não reconhecer homem Sith mesmo assim. Gluupor não reconhecer humanos muito bem.

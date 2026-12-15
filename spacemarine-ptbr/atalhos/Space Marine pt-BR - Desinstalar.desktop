@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Space Marine pt-BR - Desinstalar
+Comment=Volta o Warhammer 40,000: Space Marine para o inglês original
+Exec=spacemarine-ptbr desinstalar --janela
+Icon=steam_icon_55150
+Terminal=false

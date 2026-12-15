@@ -1,0 +1,300 @@
+u00000	Bad StrRef
+u00001	ERROR: UNEXPECTED CHARACTER
+u00002	ERROR: FATAL COMPILER ERROR
+u00003	ERROR: PROGRAM COMPOUND STATEMENT AT START
+u00004	ERROR: UNEXPECTED END COMPOUND STATEMENT
+u00005	ERROR: AFTER END COMPOUND STATEMENT
+u00006	ERROR: PARSING VARIABLE LIST
+u00007	ERROR: UNKNOWN STATE IN COMPILER
+u00008	ERROR: INVALID DECLARATION TYPE
+u00009	ERROR: NO LEFT BRACKET ON EXPRESSION
+u00010	ERROR: NO RIGHT BRACKET ON EXPRESSION
+u00011	ERROR: BAD START OF STATEMENT
+u00012	ERROR: NO LEFT BRACKET ON ARG LIST
+u00013	ERROR: NO RIGHT BRACKET ON ARG LIST
+u00014	ERROR: NO SEMICOLON AFTER EXPRESSION
+u00015	ERROR: PARSING ASSIGNMENT STATEMENT
+u00016	ERROR:CANNOT ASSIGN A VALUE TO THE LEFT-SIDE OF THIS STATEMENT.
+u00017	ERROR: BAD CONSTANT TYPE
+u00018	ERROR: IDENTIFIER LIST FULL
+u00019	ERROR: NON-INTEGER ID FOR INTEGER CONSTANT
+u00020	ERROR: NON FLOAT ID FOR FLOAT CONSTANT
+u00021	ERROR: NON STRING ID FOR STRING CONSTANT
+u00022	ERROR: VARIABLE ALREADY USED WITHIN SCOPE
+u00023	ERROR: VARIABLE DEFINED WITHOUT TYPE
+u00024	ERROR: INCORRECT VARIABLE STATE LEFT ON STACK
+u00025	ERROR: NON INTEGER EXPRESSION WHERE INTEGER REQUIRED
+u00026	ERROR: VOID EXPRESSION WHERE NON VOID REQUIRED
+u00027	ERROR: INVALID PARAMETERS FOR ASSIGNMENT
+u00028	ERROR: DECLARATION DOES NOT MATCH PARAMETERS
+u00029	ERROR: LOGICAL OPERATION HAS INVALID OPERANDS
+u00030	ERROR: EQUALITY TEST HAS INVALID OPERANDS
+u00031	ERROR: COMPARISON TEST HAS INVALID OPERANDS
+u00032	ERROR: SHIFT OPERATION HAS INVALID OPERANDS
+u00033	ERROR: ARITHMETIC OPERATION HAS INVALID OPERANDS
+u00034	ERROR: UNKNOWN OPERATION IN SEMANTIC CHECK
+u00035	ERROR: SCRIPT TOO LARGE
+u00036	ERROR: RETURN STATEMENT HAS NO PARAMETERS
+u00037	ERROR: NO WHILE AFTER DO KEYWORD
+u00038	ERROR: FUNCTION DEFINITION MISSING NAME
+u00039	ERROR: FUNCTION DEFINITION MISSING PARAMETER LIST
+u00040	ERROR: MALFORMED PARAMETER LIST
+u00041	ERROR: BAD TYPE SPECIFIER
+u00042	ERROR: NO SEMICOLON AFTER STRUCTURE
+u00043	ERROR: ELLIPSIS IN IDENTIFIER
+u00044	ERROR: FILE NOT FOUND
+u00045	ERROR: INCLUDE RECURSIVE
+u00046	ERROR: INCLUDE TOO MANY LEVELS
+u00047	ERROR: PARSING RETURN STATEMENT
+u00048	ERROR: PARSING IDENTIFIER LIST
+u00049	ERROR: PARSING FUNCTION DECLARATION
+u00050	ERROR: DUPLICATE FUNCTION IMPLEMENTATION
+u00051	ERROR: TOKEN TOO LONG
+u00052	ERROR: UNDEFINED STRUCTURE
+u00053	ERROR: LEFT OF STRUCTURE PART NOT STRUCTURE
+u00054	ERROR: RIGHT OF STRUCTURE PART NOT FIELD IN STRUCTURE
+u00055	ERROR: UNDEFINED FIELD IN STRUCTURE
+u00056	ERROR: STRUCTURE REDEFINED
+u00057	ERROR: VARIABLE USED TWICE IN SAME STRUCTURE
+u00058	ERROR: FUNCTION IMPLEMENTATION AND DEFINTITION DIFFER
+u00059	ERROR: MISMATCHED TYPES
+u00060	ERROR: INTEGER NOT AT TOP OF STACK
+u00061	ERROR: RETURN TYPE AND FUNCTION TYPE MISMATCHED
+u00062	ERROR: NOT ALL CONTROL PATHS RETURN A VALUE
+u00063	ERROR: UNDEFINED IDENTIFIER
+u00064	ERROR: NO FUNCTION MAIN() IN SCRIPT
+u00065	ERROR: FUNCTION MAIN() MUST HAVE A VOID RETURN VALUE
+u00066	ERROR: FUNCTION MAIN() MUST HAVE NO PARAMETERS
+u00067	ERROR: NON VOID FUNCTION CANNOT BE A STATEMENT
+u00068	ERROR: BAD VARIABLE NAME
+u00069	ERROR: NON OPTIONAL PARAMETER CANNOT FOLLOW OPTIONAL PARAMETER
+u00070	ERROR: TYPE DOES NOT HAVE AN OPTIONAL PARAMETER
+u00071	ERROR: NON CONSTANT IN FUNCTION DECLARATION
+u00072	ERROR: PARSING CONSTANT VECTOR
+u00073	ERROR: OPERAND MUST BE AN INTEGER LVALUE
+u00074	ERROR: CONDITIONAL REQUIRES SECOND EXPRESSION
+u00075	ERROR: CONDITIONAL MUST HAVE MATCHING RETURN TYPES
+u00076	ERROR: MULTIPLE DEFAULT STATEMENTS WITHIN SWITCH
+u00077	ERROR: MULTIPLE CASE CONSTANT STATEMENTS WITHIN SWITCH
+u00078	ERROR: CASE PARAMETER NOT A CONSTANT INTEGER
+u00079	ERROR: SWITCH MUST EVALUATE TO AN INTEGER
+u00080	ERROR: NO COLON AFTER DEFAULT LABEL
+u00081	ERROR: NO COLON AFTER CASE LABEL
+u00082	ERROR: NO SEMICOLON AFTER STATEMENT
+u00083	ERROR: BREAK OUTSIDE OF LOOP OR CASE STATEMENT
+u00084	ERROR: UNABLE TO OPEN FILE FOR WRITING
+u00085	ERROR: UNTERMINATED STRING CONSTANT
+u00086	ERROR: NO FUNCTION STARTINGCONDITIONAL() IN SCRIPT
+u00087	ERROR: FUNCTION STARTINGCONDITIONAL() MUST HAVE AN INT RETURN VALUE
+u00088	ERROR: FUNCTION STARTINGCONDITIONAL() MUST HAVE NO PARAMETERS
+u00089	ERROR:  SKIPPING DECLARATION VIA "case" STATEMENT DISALLOWED.
+u00090	ERROR:  SKIPPING DECLARATION VIA "default" STATEMENT DISALLOWED.
+u00091	ERROR:  "else" WITHOUT "if" STATEMENT.
+u00092	ERROR: TOO MANY INSTRUCTIONS
+u00093	ERROR: TOO MANY LEVELS OF RECURSION
+u00094	ERROR: FILE NOT OPENED
+u00095	ERROR: FILE NOT COMPILED SUCCESSFULLY
+u00096	ERROR: INVALID AUX CODE
+u00097	ERROR: NULL VIRTUAL MACHINE NODE
+u00098	ERROR: STACK OVERFLOW
+u00099	ERROR: STACK UNDERFLOW
+u00100	ERROR: INVALID OP CODE
+u00101	ERROR: INVALID EXTRA DATA ON OP CODE
+u00102	ERROR: INVALID COMMAND
+u00103	ERROR: FAKE SHORTCUT LOGICAL OPERATION
+u00104	ERROR: DIVIDE BY ZERO
+u00105	ERROR: FAKE ABORT SCRIPT
+u00106	ERROR: IP OUT OF CODE SEGMENT
+u00107	ERROR: COMMAND IMPLEMENTER NOT SET
+u00108	ERROR: UNKNOWN TYPE ON RUN TIME STACK
+u00109	Nível de Conjurador
+u00110	Normal
+u00111	Magia Acelerada
+u00112	Magia Potencializada
+u00113	Magia Prolongada
+u00114	Magia Maximizada
+u00115	Magia Silenciosa
+u00116	Magia Imóvel
+u00117	Nível 0
+u00118	Nível 1
+u00119	Nível 2
+u00120	Nível 3
+u00121	Nível 4
+u00122	Nível 5
+u00123	Nível 6
+u00124	Nível 7
+u00125	Nível 8
+u00126	Nível 9
+u00127	Personalizado
+u00128	Padrão
+u00129	Genérico
+u00130	Transição de Área
+u00131	Armadilha
+u00132	Batedor
+u00133	Soldado
+u00134	Patife
+u00135	Perfurante
+u00136	Contundente
+u00137	Cortante
+u00138	Cortante e Perfurante
+u00139	Esta lista mostra todas as propriedades de item disponíveis que você pode atribuir a este item.  Muitas dessas propriedades têm um ou mais parâmetros que você pode alterar para modificar o que a propriedade faz.
+u00140	Esta lista mostra todas as propriedades de item atribuídas a este item.  Muitas dessas propriedades têm um ou mais parâmetros que você pode alterar para modificar o que a propriedade faz.
+u00141	Humano
+u00142	Proficiência com Armas
+u00143	Foco em Arma
+u00144	Especialização em Arma
+u00145	Esquiva Avançada
+u00146	Postura de Guarda
+u00147	Defesa Jedi Avançada
+u00148	Postura de Guarda Avançada
+u00149	Combate com Duas Armas
+u00150	Proficiência com Armadura: Leve
+u00151	Proficiência com Armadura: Média
+u00152	Proficiência com Armadura: Pesada
+u00153	Cautela
+u00154	Golpe Crítico
+u00155	Defesa Jedi
+u00156	Combate com Duas Armas Aprimorado
+u00157	Empatia
+u00158	Esquiva Sobrenatural 1
+u00159	Saraivada
+u00160	Mecânico
+u00161	Condicionamento
+u00162	Esquiva Sobrenatural 2
+u00163	Implante Nível 1
+u00164	Implante Nível 2
+u00165	Implante Nível 3
+u00166	Ataque Poderoso Aprimorado
+u00167	Disparo Poderoso Aprimorado
+u00168	Golpe Crítico Aprimorado
+u00169	Tiro de Precisão Aprimorado
+u00170	Condicionamento Aprimorado
+u00171	Condicionamento Mestre
+u00172	Esquiva Mestre
+u00173	Defesa Jedi Mestre
+u00174	Postura de Guarda Mestre
+u00175	Tiro Rápido Mestre
+u00176	Perceptivo
+u00177	Ataque Poderoso
+u00178	Disparo Poderoso
+u00179	Tiro Rápido
+u00180	Tiro de Precisão
+u00181	Foco em Arma: Pistola Blaster
+u00182	Foco em Arma: Rifle Blaster
+u00183	Foco em Arma: Granada
+u00184	Foco em Arma: Armas Pesadas
+u00185	Foco em Arma: Sabre de Luz
+u00186	Foco em Arma: Armas Corpo a Corpo
+u00187	Foco em Arma: Armas Simples
+u00188	Proficiência com Arma: Pistola Blaster
+u00189	Proficiência com Arma: Rifle Blaster
+u00190	Proficiência com Arma: Granada
+u00191	Proficiência com Arma: Armas Pesadas
+u00192	Proficiência com Arma: Sabre de Luz
+u00193	Proficiência com Arma: Armas Corpo a Corpo
+u00194	Proficiência com Arma: Armas Simples
+u00195	Especialização em Arma: Pistola Blaster
+u00196	Especialização em Arma: Rifle Blaster
+u00197	Especialização em Arma: Granada
+u00198	Especialização em Arma: Armas Pesadas
+u00199	Especialização em Arma: Sabre de Luz
+u00200	Especialização em Arma: Armas Corpo a Corpo
+u00201	Especialização em Arma: Armas Simples
+u00202	Saraivada Mestre
+u00203	Foco em Perícia: Uso de Computador
+u00204	Esquiva
+u00205	Circulando. Enquanto a nave de carga não terminar de ser carregada, esta doca está fora de limites.
+u00206	Senhor. Senhor. As defesas planetárias caíram. As naves de desembarque estão por toda parte. A cidade está sob ataque. O senhor tem que.
+u00207	CRIAÇÃO DE PERSONAGEM
+u00208	Atributos
+u00209	Pontos Restantes
+u00210	Força
+u00211	Destreza
+u00212	Constituição
+u00213	Sabedoria
+u00214	Inteligência
+u00215	Carisma
+u00216	Descrição
+u00217	Custo em Pontos
+u00218	Voltar
+u00219	A = ACEITAR
+u00220	Recomendado
+u00221	Força mede o poder físico. Uma Força alta soma modificadores ao dano corpo a corpo e à chance de acerto, o que é importante para personagens que usam armas de combate próximo (vibrolâminas, sabres de luz).
+u00222	Destreza mede agilidade e reflexos. Uma Destreza alta soma modificadores às jogadas de ataque à distância (blasters, granadas) e aumenta a Defesa do personagem, tornando-o mais difícil de acertar.
+u00223	Constituição representa saúde e resistência. Uma Constituição alta soma modificadores aos pontos de vitalidade ganhos a cada nível. Isso é importante para todos, mas essencial para soldados e Guardiões Jedi.
+u00224	Sabedoria representa força de vontade e percepção. Uma Sabedoria alta soma modificadores aos Pontos de Força do Jedi e aos testes de resistência dos poderes da Força. Os poderes da Força de um Jedi com Sabedoria alta também são muito mais difíceis de resistir.
+u00225	Inteligência representa conhecimento e raciocínio. Uma Inteligência alta soma modificadores ao número de pontos que o personagem tem para gastar em perícias essenciais.
+u00226	Carisma representa personalidade e capacidade de liderar. Um Carisma alto soma modificadores aos talentos e poderes ligados à Força, que são muito importantes para todas as classes Jedi. Também é fundamental para quem vive de persuadir.
+u00227	Batedor Militar:\n\nHabilidades Padrão:\n-Dado de Vida: d8\n\nProficiências:\n-Proficiência com armas simples\n-Proficiência com pistolas blaster\n-Proficiência com rifles blaster\n-Proficiência com armadura (leve) \n-Proficiência com armadura (média)\n\nPontos de Perícia (*4 no 1º nível): (6 + Mod. de Int) / 2
+u00228	Patife:\n\nHabilidades Padrão:\nDado de Vida: d6\n\nProficiências:\n-Proficiência com armas simples\n-Proficiência com pistolas blaster\n-Proficiência com rifles blaster\n\nPontos de Perícia (*4 no 1º nível): (8 + Mod. de Int) / 2
+u00229	Soldado:\n\nHabilidades Padrão:\nDado de Vida: d10\n\nProficiências:\n-Proficiência com armas simples;\n-Proficiência com pistolas blaster\n-Proficiência com rifles blaster\n-Proficiência com armas pesadas\n-Proficiência com armas corpo a corpo\n-Proficiência com armadura (leve) \n-Proficiência com armadura (média)\n-Proficiência com armadura (pesada)\n\nPontos de Perícia (*4 no 1º nível): (2 + Mod. de Int) / 2
+u00230	Retrato
+u00231	Talentos
+u00232	Perícias
+u00233	Nome
+u00234	Jogar
+u00235	Selecionar
+u00236	ANTIGO
+u00237	NOVO
+u00238	Personagem Rápido
+u00239	Personagem Personalizado
+u00240	Ajuda do Modo Rápido: se você escolher esta opção, seu personagem usará um modelo otimizado. Você só terá que escolher a aparência e o nome do personagem.
+u00241	Ajuda do Modo Personalizado: escolha esta opção para personalizar todos os aspectos do seu personagem. Você escolherá a distribuição de atributos, perícias e talentos, além da aparência e do nome.
+u00242	Uso de Computador
+u00243	Atributo Relacionado: Inteligência\n\nUso de Computador permite que o personagem invada programas de computador usando aríetes lógicos descartáveis chamados spikes de computador. Um personagem pode desativar torres de tiro ou inundar uma área de patrulha, e tarefas mais complicadas exigem mais spikes. Cada 4 pontos de bônus total nesta perícia, incluindo os modificadores de atributo, reduzem em 1 o número de spikes necessários (mínimo de 1).
+u00244	Demolições
+u00245	Atributo Relacionado: Inteligência\n\nDemolições serve para armar, recuperar ou desarmar minas. Esses dispositivos têm dificuldade baixa (CD15 para armar), média (CD20 para armar) ou alta (CD25 para armar). Tentar desarmar a mina soma +5 à CD. Tentar recuperá-la soma +10 à CD. Esta perícia não pode ser usada sem treinamento.
+u00246	Furtividade
+u00247	Atributo Relacionado: Destreza\n\nFurtividade rege o uso de dispositivos de camuflagem para entrar no Modo Furtivo. Se o personagem equipar um dispositivo desses e ativar o Modo Furtivo, os oponentes precisam passar em um teste de Percepção contra a perícia Furtividade dele ou não conseguirão detectá-lo, mesmo que ele esteja em linha de visão direta. Um personagem em Modo Furtivo pode armar, desativar e recuperar minas, usar computadores, consertar droides e abrir portas ou recipientes. Os membros do grupo não entram em combate automaticamente neste modo. O combate cancela o Modo Furtivo. O Modo Furtivo não funciona sem uma unidade de camuflagem. Unidades de melhor qualidade concedem bônus à perícia.
+u00248	Percepção
+u00249	Atributo Relacionado: Sabedoria\n\nPercepção rege a capacidade do personagem de notar objetos ou inimigos escondidos pela Furtividade. Se um teste desta perícia contra a Furtividade de um inimigo ou a CD de uma mina for bem-sucedido, o inimigo ou objeto é notado e fica visível. A Percepção está sempre ativa, mas os resultados são melhores enquanto o personagem se move devagar. Correr impõe penalidade de -5 a qualquer teste da perícia.
+u00250	Persuasão
+u00251	Atributo Relacionado: Carisma\n\nSó o personagem principal pode escolher esta perícia ao subir de nível.\nAs opções de Persuasão aparecem nos diálogos quando há informações interessantes ou delicadas que um personagem talvez relutasse em revelar. Ao escolher, o nível da perícia é comparado com o quanto o pedido é extremo (Classe de Dificuldade baixa, média ou alta, de acordo com o nível do jogador). Um guarda pode concordar com facilidade em aumentar uma recompensa, mas convencê-lo a abandonar o posto seria bem mais difícil.
+u00252	Reparo
+u00253	Atributo Relacionado: Inteligência\n\nReparo permite que o personagem conserte dispositivos mecânicos desativados, como droides, usando pacotes descartáveis de peças. A quantidade de kits de peças necessária aumenta com a dificuldade do conserto. Cada 4 pontos de bônus total nesta perícia, incluindo os modificadores de atributo, reduzem em 1 o número de peças exigidas (mínimo de 1). Esta perícia também altera a quantidade de pontos de vitalidade recuperados quando droides do grupo usam kits de reparo, kits de reparo avançados e kits de construção em si mesmos para consertar danos de combate.
+u00254	Segurança
+u00255	Atributo Relacionado: Sabedoria\n\nSegurança serve para acessar dispositivos eletrônicos de trava. Quando o personagem investe pontos nesta perícia, ela vira uma das opções padrão em portas e recipientes selecionados. Spikes de segurança podem conceder bônus à perícia, e os que estiverem no inventário também aparecem como opção padrão em portas e recipientes selecionados. Personagens sem nenhum ponto investido não podem tentar usar esta perícia.
+u00256	Tratar Ferimentos
+u00257	Atributo Relacionado: Sabedoria\n\nTratar Ferimentos aumenta a quantidade de dano curado quando se usa um medpac, somando o nível modificado da perícia aos pontos de vitalidade curados. Medpacs avançados e pacotes de suporte vital aplicam multiplicadores à perícia do usuário, aumentando ainda mais a cura.
+u00258	Alteração
+u00259	Controle
+u00260	Sensibilidade
+u00261	Salto da Força Av.
+u00262	Arremesso de Sabre Av.
+u00263	Regeneração Av.
+u00264	Influenciar Mente
+u00265	Aflição
+u00266	Explosão de Velocidade
+u00267	Sufocar
+u00268	Cura Leve
+u00269	Campo da Morte
+u00270	Desativar Droide
+u00271	Destruir Droide
+u00272	Dominar Mente
+u00273	Drenar Vida
+u00274	Medo
+u00275	Armadura da Força
+u00276	Aura da Força
+u00277	Rompimento da Força
+u00278	Imunidade da Força
+u00279	Salto da Força
+u00280	Bravura da Força
+u00281	Empurrão da Força
+u00282	Escudo da Força
+u00283	Tempestade da Força
+u00284	Onda da Força
+u00285	Redemoinho da Força
+u00286	Cura
+u00287	Estase
+u00288	Horror
+u00289	Insanidade
+u00290	Matar
+u00291	Bravura do Cavaleiro
+u00292	Velocidade do Cavaleiro
+u00293	Raio da Força
+u00294	Bravura do Mestre
+u00295	Velocidade do Mestre
+u00296	Praga
+u00297	Regeneração
+u00298	Resistência a Energia Aprimorada
+u00299	Resistência da Força

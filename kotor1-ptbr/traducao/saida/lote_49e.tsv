@@ -1,0 +1,148 @@
+u37951	- <CUSTOM0>H <CUSTOM1>M
+u37952	Não foi possível carregar as informações do grupo. Selecione "OK" para continuar.
+u37953	Salvando...\nNão desligue o jogo.
+u37954	MODO DE COMBATE ativado. Pressione o botão Desengajar para cancelar.
+u37955	Não foi possível carregar o jogo salvo. Selecione "OK" para continuar.
+u37956	Você ganhou novos poderes. Use "Adicionar Poder" para escolhê-los antes de continuar.
+u37957	INIMIGO À VISTA!\nPressione a tecla Pause (<Pause> ou Pause) para continuar
+u37958	LIGADO: A tecla de movimento para cima girará a visão para baixo.\n\nDESLIGADO: A tecla de movimento para cima girará a visão para cima.
+u37959	LIGADO: Sempre que você mudar de alvo em combate, o jogo será pausado automaticamente.\n\nDESLIGADO: O jogo não será pausado automaticamente ao mudar de alvo em combate.
+u37960	Você ganhou novos talentos. Use "Adicionar Talento" para escolhê-los antes de continuar.
+u37961	Você precisa gastar todos os seus pontos. Clique nas setas +/- ou use as setas do teclado para distribuir os pontos.
+u37962	Missões
+u37963	Inventário
+u37964	Ficha do Personagem
+u37965	Pressione 'Enter' para Cancelar a Transmissão ao Vivo e Voltar à Interface.
+u37966	Utilitário de Configuração do SWKotOR
+u37967	Resolução
+u37968	Taxa de Atualização
+u37969	Anti-Alias
+u37970	Pacote de Texturas
+u37971	&Forçar Som por Software
+u37972	Verificar &Hardware
+u37973	&Modificar Configurações
+u37974	&Fechar
+u37975	&Testar Configurações
+u37976	&Recomendar Configurações
+u37977	&Aplicar
+u37978	&Cancelar
+u37979	Verificar o hardware pode fazer este programa travar ou parar de responder. Se isso acontecer, talvez seja preciso reiniciar o computador. Deseja continuar?
+u37980	Verificar Hardware SWKotOR
+u37981	Verificando...
+u37982	Informações do Sistema do SWKotOR
+u37983	indica que você não atende aos requisitos mínimos do item listado.
+u37984	indica que você não atende às especificações recomendadas do item listado.
+u37985	indica que você atende às especificações recomendadas do item listado.
+u37986	SO
+u37987	CPU
+u37988	RAM
+u37989	HD
+u37990	Vídeo
+u37991	Áudio
+u37992	OpenGL
+u37993	DirectX
+u37994	Ocorreu um erro fatal ao ler um arquivo necessário. Reinstale o jogo.
+u37995	Arquivos de texto
+u37996	Aprovado
+u37997	Reprovado
+u37998	Aviso
+u37999	Não Detectado
+u38000	livre
+u38001	&Salvar Relatório
+u38002	Ocorreu um erro ao verificar a configuração do seu sistema. Parte das informações a seguir pode estar incompleta ou incorreta.
+u38003	Ocorreu um erro ao tentar salvar as novas configurações do jogo.
+u38004	Não foi possível localizar a imagem de fundo.
+u38005	Nenhuma imagem especificada para o botão.
+u38006	O jogo não parece estar instalado corretamente.
+u38007	Restaure a instalação ou reinstale o jogo.
+u38008	Não foi possível executar o programa de configuração.
+u38009	Não foi possível executar o programa de atualização.
+u38010	O jogo precisa ser configurado antes de iniciar.
+u38011	Não foi possível iniciar o jogo.
+u38012	Insira o 'Disco 1 - Disco de Jogo' de Star Wars: Knights of the Old Republic.
+u38013	Verifique se o seu CD está sujo ou danificado.
+u38014	Jogo
+u38015	Configurar
+u38016	Atualizar
+u38017	Instalar
+u38018	Mercador Premium
+u38019	Nenhuma Tecla Atribuída
+u38020	Dicas
+u38021	Exibe o texto de dica de todos os controles
+u38022	Usar Item Médico
+u38023	Esta tecla ativa o item médico atual no seu menu de ações pessoal.
+u38024	Trocar Perícia ou Talento
+u38025	Esta tecla exibe o menu de Perícias e Talentos que podem ser escolhidos
+u38026	Ativar Mina
+u38027	Esta tecla ativa a mina atual no seu menu de ações pessoal.
+u38028	Trocar Poder Hostil
+u38029	Esta tecla exibe o menu para trocar o Poder da Força Hostil selecionado
+u38030	Ativar Item Não Médico
+u38031	Esta tecla ativa o item não médico atual no seu menu de ações pessoal.
+u38032	Trocar Item Hostil
+u38033	Esta tecla exibe o menu para trocar o Item Hostil atual
+u38034	Ativar Ação da Esquerda
+u38035	Esta tecla ativa a ação atual no menu de alvo da esquerda.
+u38036	Trocar Poder Amigo
+u38037	Esta tecla exibe o menu para trocar o Poder da Força Amigo
+u38038	Ativar Ação do Meio
+u38039	Esta tecla ativa a ação atual no menu de alvo do meio.
+u38040	Trocar Item Amigo
+u38041	Esta tecla exibe o menu para trocar o Item Amigo
+u38042	Ativar Ação da Direita
+u38043	Esta tecla ativa a ação atual no menu de alvo da direita.
+u38044	Ação Padrão
+u38045	Esta tecla equivale a clicar num objeto do mundo.
+u38046	Cancelar Combate
+u38047	Esta tecla tira o grupo do combate
+u38048	Ação de Minijogo
+u38049	Esta tecla dispara os canhões da torreta ou acelera a swoop
+u38050	Girar Câmera à Esquerda
+u38051	Esta tecla gira a câmera para a esquerda
+u38052	Girar Câmera à Direita
+u38053	Esta tecla gira a câmera para a direita
+u38054	Clique com o botão esquerdo no ícone do menu FICHA DO PERSONAGEM, no canto superior direito da tela. Depois siga as instruções na tela.
+u38055	Sempre que você atacar um inimigo, entrará no modo de combate. Isso trava a câmera no seu alvo. Para sair do modo de combate e destravar a câmera, pressione o botão Desengajar.
+u38056	Na parte inferior central da tela você verá uma lista de ícones. Este é o seu MENU DE AÇÕES. Você pode escolher itens deste menu com o mouse ou com o teclado (<DefaultAction>, <TargetMiddleAct>, <TargetRightAct>, <PersonalPowerAct>, <PersonalMedicalAct> ou <PersonalMinesAct>) e percorrê-los com a roda do mouse. Clicar com o botão direito do mouse ou usar o teclado (<DEFAULTChg>, <FEATSSKILLChg>, <HOSTILEPOWERChg>, <HOSTILEITEMChg>, <FRIENDLYPOWERChg> ou <ItemsMenuChg>) exibirá uma lista de todas as opções disponíveis.
+u38057	Os ícones do seu MENU DE AÇÕES mudam conforme o círculo de mira esteja sobre uma porta, um recipiente, uma criatura amiga ou um inimigo. Clique com o botão esquerdo do mouse para interagir com ele.
+u38058	No modo de combate, o ícone mais à esquerda é, por padrão, um ataque básico. O segundo ícone mostra as suas PERÍCIAS e TALENTOS disponíveis. Clique com o botão esquerdo do mouse para usar a PERÍCIA ou o TALENTO atual.
+u38059	Use o mouse para escolher a ação, o item ou o TALENTO que deseja usar e clique com o botão esquerdo para selecioná-lo.
+u38060	Use a tela EQUIPAMENTO para equipar as armaduras e armas do seu inventário. Você acessa essa tela escolhendo o ícone de menu EQUIPAMENTO no canto superior direito da tela.
+u38061	Use o mouse para percorrer os slots do seu inventário. O menu à direita mostra os itens que você pode equipar em cada slot.
+u38062	Selecione o slot de inventário inferior direito. Esse é o seu slot de ARMA. Clique com o botão esquerdo num item do menu à direita para equipar essa arma.
+u38063	O combate usa um sistema de pausa e jogo. A qualquer momento você pode pressionar o botão Pause para pausar o jogo e dar comandos aos seus personagens.
+u38064	Com o jogo pausado, você pode usar o mouse para escolher um alvo ou selecionar ícones do MENU DE AÇÕES. Você pode trocar de personagem clicando com o botão esquerdo no retrato dele no canto inferior esquerdo da tela.
+u38065	Os comandos que você der ao grupo durante a pausa serão executados quando você pressionar o botão Pause para retomar o jogo.
+u38066	Na parte inferior central da tela você verá uma lista de ícones. Este é o seu MENU DE AÇÕES. Você pode escolher itens deste menu com o mouse ou com o teclado (<DefaultAction>, <TargetMiddleAct>, <TargetRightAct>, <PersonalPowerAct>, <PersonalMedicalAct> ou <PersonalMinesAct>) e percorrê-los com a roda do mouse ou com o teclado (<DEFAULTChg>, <FEATSSKILLChg>, <HOSTILEPOWERChg>, <HOSTILEITEMChg>, <FRIENDLYPOWERChg> ou <ItemsMenuChg>). Também é possível ver uma lista de todas as opções selecionando um ícone com o botão direito do mouse.
+u38067	Os ícones do seu MENU DE AÇÕES mudam conforme o círculo de mira esteja sobre uma porta, um recipiente, uma criatura amiga ou um inimigo. Pressione a tecla de Ação Padrão (<DefaultAction>) ou clique com o botão esquerdo do mouse para interagir com ele.
+u38068	No modo de combate, o ícone mais à esquerda é, por padrão, um ataque básico. O segundo ícone mostra as suas PERÍCIAS e TALENTOS disponíveis. Clique com o botão esquerdo do mouse ou pressione a tecla Ativar Perícia ou Talento (<TargetMiddleAct>) para usar a PERÍCIA ou o TALENTO atual. Clique com o botão direito ou pressione a tecla Trocar Perícia ou Talento (<FEATSSKILLChg>) para ver uma lista de PERÍCIAS e TALENTOS disponíveis.
+u38069	Use o mouse para escolher a ação, o item ou o TALENTO que deseja usar e clique com o botão esquerdo para selecioná-lo. Você também pode usar o teclado para usar (<DefaultAction>, <TargetMiddleAct>, <TargetRightAct>, <PersonalPowerAct>, <PersonalMedicalAct> ou <PersonalMinesAct>) ou trocar (<DEFAULTChg>, <FEATSSKILLChg>, <HOSTILEPOWERChg>, <HOSTILEITEMChg>, <FRIENDLYPOWERChg> ou <ItemsMenuChg>) ações, itens e TALENTOS.
+u38070	Quem é você? [Clique com o botão esquerdo nesta resposta para selecionar a resposta destacada.]
+u38071	Quem é Bastila? [Clique com o botão esquerdo nesta resposta para selecionar a resposta destacada.]
+u38072	Esquece - estou cuidando da minha própria pele! [Clique com o botão esquerdo nesta resposta para selecionar a resposta destacada.]
+u38073	A Endar Spire? [Clique com o botão esquerdo nesta resposta para selecionar a resposta destacada.]
+u38074	Você pode mover o mouse até as bordas da tela para girar a câmera. Também é possível girar a câmera movendo o mouse enquanto segura o botão direito.
+u38075	Você pode clicar com o botão esquerdo num objeto para selecioná-lo. Com o baú selecionado, clique nele de novo com o botão esquerdo para executar a ação padrão e abri-lo.
+u38076	Use a tela EQUIPAMENTO para equipar as armaduras e armas do seu inventário. Você acessa essa tela escolhendo o ícone de menu EQUIPAMENTO (<Equip>) no canto superior direito da tela.
+u38077	Use o mouse ou as setas do teclado para percorrer os slots do seu inventário. O menu à direita mostra os itens que você pode equipar em cada slot.
+u38078	Clique com o botão esquerdo para selecionar um slot de inventário, depois percorra os itens disponíveis à direita e clique com o botão esquerdo para equipar um.
+u38079	[TRASK entrou para o seu grupo.]\n[Clique com o botão esquerdo nesta resposta para ir à tela de SELEÇÃO DE GRUPO.]
+u38080	Você sempre controla o líder do grupo. Para trocar o líder, clique com o botão esquerdo no retrato do personagem, no canto inferior esquerdo da tela.
+u38081	Clique com o botão esquerdo no meu retrato agora para me tornar o líder do grupo e depois use-me para abrir a porta.
+u38082	[TROCANDO O LÍDER DO GRUPO DE VOLTA PARA <FullName>]\n[Clique com o botão esquerdo nesta resposta para continuar.]
+u38083	Você pode acessar o diário, o mapa e outros menus importantes clicando nos ícones de menu no canto superior direito da tela.
+u38084	Você pode usar o mouse para alternar entre os menus listados nas abas no alto da tela.
+u38085	Mire na porta com o mouse. Quando o círculo de mira estiver sobre a porta, você verá que os ícones do MENU DE AÇÕES, no canto inferior direito da tela, mudaram.
+u38086	Use o mouse para percorrer os talentos até destacar SEGURANÇA. Lembre-se: o ícone SEGURANÇA só aparece se você controla um personagem com a perícia SEGURANÇA.
+u38087	Os ícones do seu MENU DE AÇÕES mudam conforme o círculo de mira esteja sobre uma porta, um recipiente, uma criatura amiga ou um inimigo. Pressione a tecla de Ação Padrão (<DefaultAction>) para interagir com ele.
+u38088	Você sempre controla o líder do grupo. Para trocar o líder, clique com o botão esquerdo no retrato do personagem, no canto inferior direito da tela.
+u38089	No canto inferior direito da tela você verá uma lista de ícones. Este é o seu MENU DE AÇÕES. Você pode escolher itens deste menu com o mouse.
+u38090	Primeiro, clique com o botão esquerdo no retrato do personagem ferido para assumir o controle dele. Use o mouse para percorrer os itens do MENU DE AÇÕES até ver "Medpac" na caixa de informações.
+u38091	Use a roda do mouse para rolar para cima ou para baixo e alternar entre o seu medpac e o seu medpac avançado. Clique com o botão esquerdo para usar o item selecionado no personagem que você controla no momento.
+u38092	Clicar com o botão esquerdo ativa o talento de combate selecionado. Os talentos de combate disponíveis de um personagem aparecem no segundo ícone do MENU DE AÇÕES.
+u38093	Quando uma granada está destacada no MENU DE AÇÕES, clicar com o botão esquerdo a lançará no alvo selecionado. Todos que estiverem na área da explosão serão afetados, inclusive aliados.
+u38094	Clicar com o botão esquerdo com uma mina selecionada no MENU DE AÇÕES arma uma mina. Você também pode desarmar e recuperar minas inimigas e adicioná-las ao seu inventário para usar depois.
+u38095	Clique com o botão esquerdo para ativar um Poder da Força Amigo selecionado no quinto ícone do MENU DE AÇÕES. Alguns Poderes da Força afetam apenas o Jedi que os usa, outros afetam o grupo inteiro.
+u38096	Clique com o botão esquerdo para ativar um Poder da Força Hostil selecionado no terceiro ícone do MENU DE AÇÕES. Alguns Poderes da Força afetam apenas um alvo, outros afetam todos os inimigos dentro de um alcance determinado a partir do alvo.
+u38097	Você pode ter várias perícias, talentos ou poderes em cada ícone do MENU DE AÇÕES. Role para cima ou para baixo com a roda do mouse para alternar entre as várias opções.
+u38098	Pressionar o botão Pause pausa o jogo. Com o jogo pausado, você pode dar comandos ao grupo. Pressione o botão Pause de novo quando quiser retomar o jogo.

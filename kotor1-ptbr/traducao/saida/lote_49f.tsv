@@ -1,0 +1,16 @@
+u38099	Os ícones no canto superior direito da tela dão acesso à sua ficha de personagem, inventário, mapa, diário e outros menus. Você pode usar o mouse para escolher menus diferentes nas abas no alto da tela. Use o botão Sair para sair dos menus e voltar ao jogo normal.
+u38100	Você pode usar o mouse para escolher os alvos válidos. Em combate, só os hostis podem ser alvo.
+u38101	Clique com o botão esquerdo para acelerar e trocar de marcha. Use as teclas de movimento (<MGActionLeft> e <MGActionRight>) para evitar obstáculos e acertar as plataformas aceleradoras.
+u38102	Clicar com o botão esquerdo num slot da tela EQUIPAMENTO abre uma lista dos itens que você pode equipar no slot de inventário selecionado.
+u38103	O jogo pausa quando você avista um inimigo, e o retículo de seleção fica vermelho. Você pode usar o mouse para escolher outros alvos hostis. Esta opção de pausa automática pode ser desativada na tela de Opções.
+u38104	O ícone vermelho no alto da tela indica que você passou para o lado sombrio.
+u38105	Clicar com o botão esquerdo no ícone de Ação Padrão adiciona um ataque padrão à pilha, ou 'fila', de ações. Você também pode adicionar outros poderes, talentos e habilidades dessa forma, além de itens. Você pode adicionar várias ações, e elas serão executadas na ordem em que foram adicionadas à pilha.
+u38106	Limpar ações só pode ser usado em combate. Clicar com o botão esquerdo na fila de ações limpa uma ação. Se houver várias ações na fila, o clique limpará a que foi adicionada por último.
+u38107	Algumas portas e recipientes trancados podem ser abertos golpeando-os ou disparando contra eles com uma arma até cederem. Nem todas as portas ou recipientes podem ser arrombados dessa forma. Para arrombar um objeto, selecione-o e depois escolha Arrombar como Ação Padrão.
+u38108	Sempre que avistar um inimigo, clique uma vez com o botão esquerdo no ícone de Ação Padrão para entrar no modo de combate. Isso trava a câmera no alvo selecionado e faz o seu personagem atacar a cada rodada.
+u38109	Lembre-se: clique com o botão esquerdo no ícone de Ação Padrão apenas UMA VEZ para engajar o inimigo. Você atacará o alvo automaticamente a cada rodada. Não precisa clicar de novo no ícone de Ação Padrão até escolher um novo alvo.
+u38110	Exibir Arma
+u38111	Esta tecla faz o seu personagem fazer um floreio com a arma (não afeta o combate)
+u38112	PRESSIONE O BOTÃO PAUSE PARA CONTINUAR
+u38113	INIMIGO À VISTA!\nPressione o botão Pause para continuar\nClique com o botão esquerdo na ação padrão para engajar
+u38114	Modo Solo\nPressione o botão Modo Solo para cancelar

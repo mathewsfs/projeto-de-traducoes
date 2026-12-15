@@ -1,0 +1,300 @@
+u00300	Resistência a Energia
+u00301	Choque
+u00302	Campo de Estase
+u00303	Lentidão
+u00304	Atordoar
+u00305	Atordoar Droide
+u00306	Supressão da Força
+u00307	Arremesso de Sabre
+u00308	Ferir
+u00309	Meditação de Batalha
+u00310	Combustível Corporal
+u00311	Regeneração em Combate
+u00312	Postura do Guerreiro
+u00313	Postura do Sentinela
+u00314	Dominar Mente 2
+u00315	Estática Psíquica
+u00316	Reflexos Cathar
+u00317	Sentidos Aprimorados
+u00318	Camuflagem
+u00319	Provocar
+u00320	Dervixe Giratório
+u00321	Fúria
+u00322	Armar Mina
+u00323	Usar Item do Antebraço
+u00324	Usar Item
+u00325	Poder da Força
+u00326	Padrão
+u00327	Curto
+u00328	Médio
+u00329	Longo
+u00330	Jogador
+u00331	Imóvel
+u00332	Muito lento
+u00333	Rápido
+u00334	Muito rápido
+u00335	Rápido do Mestre
+u00336	Ponto de Passagem
+u00337	Nota de Mapa
+u00338	Posto
+u00339	<Insira o texto aqui>
+u00340	Local Inicial
+u00341	Guardião Jedi
+u00342	Consular Jedi
+u00343	Sentinela Jedi
+u00344	Droide de Combate
+u00345	Droide Especialista
+u00346	Masculino
+u00347	Feminino
+u00348	Ambos
+u00349	Outro
+u00350	Nenhum dos dois
+u00351	Nenhum
+u00352	Teste.
+u00353	Abrir
+u00354	Usar
+u00355	Examinar
+u00356	Arrombar
+u00357	Desarmar Mina
+u00358	Diálogo
+u00359	Qual variável do jogo você precisa verificar?
+u00360	Qual?
+u00361	Atacar
+u00362	Arremessar Granada
+u00363	Ventilador de Teto
+u00364	Painel de Computador - de piso
+u00365	CARTH: Seu comunicador está ligado? Aqui é o Carth. Só queria lembrar você de tomar cuidado lá fora. Não vá virar refeição de um katarn.
+u00366	CARTH: Volte para a base! Os Sith atacaram! Siga a fumaça! Rápido!
+u00367	Ei, aqui! Perto da porta. Venha falar comigo.
+u00368	Nós avisamos!
+u00369	Certo, fiz a minha parte. Agora vou sair daqui antes que os Sith me peguem!
+u00370	Você terá que encontrar um computador para destravar esta porta de segurança.
+u00371	A Sala de Controle Auxiliar permanece trancada, a menos que haja uma falha no Centro de Controle Principal.
+u00372	Você terá que encontrar um computador capaz de destravar as portas da Sala de Interrogatório antes de poder entrar.
+u00373	Você terá que voltar e trazer o Carth para o seu grupo, para que ele use os códigos de acesso dele e abra esta porta para você.
+u00374	Você não tem os códigos de acesso para abrir esta porta.
+u00375	Você não pode abrir esta porta antes de lidar com os guardas Sith.
+u00376	Itens Disponíveis para Colocar no Recipiente
+u00377	Inventário do Recipiente
+u00378	O Recipiente Está Vazio
+u00379	Música de Combate da Base para a Demo da E3
+u00380	Música Interna da Base para a Demo da E3
+u00381	Música de Combate de Dantooine para a Demo da E3
+u00382	Música Externa de Dantooine para a Demo da E3
+u00383	Música dos Créditos Finais para a Demo da E3
+u00384	Música do Minigame para a Demo da E3
+u00385	Nuvem de gás
+u00386	Você desativou o droide! Droides desativados podem ser reprogramados.
+u00387	Cuidado: é um droide de assalto protótipo Mark I! Você terá que achar um jeito de desativar o escudo dele se quiser derrubá-lo!
+u00388	Em que planeta você está agora?
+u00389	Você precisa achar um computador para desativar os escudos do droide se quiser derrotá-lo.
+u00390	Campo de Força
+u00391	Porta de Teste
+u00392	Qualquer criatura que tentasse atravessar este campo de energia seria reduzida a pedaços.
+u00393	Cadáver Genérico
+u00394	Droide Quebrado
+u00395	Entulho
+u00396	Som de Dor do Kataarn 1
+u00397	Conjunto de Sons do Kataarn
+u00398	Som de Dor do Kataarn 2
+u00399	Som de Dor do Kataarn 3
+u00400	Som de Morte do Kataarn
+u00401	Som de Morte do DrdAssassin
+u00402	Som de Morte do DrdProbe
+u00403	Som de Morte do DrdMkOne
+u00404	Conjunto de Sons do DrdAssassin
+u00405	Conjunto de Sons do DrdProbe
+u00406	Conjunto de Sons do DrdMkOne
+u00407	Conjunto de Sons do DarkJedi
+u00408	Conjunto de Sons do Soldado Sith
+u00409	Conjunto de Sons do Jogador
+u00410	Conjunto de Sons do Kinrath
+u00411	Som de Morte do DarkJedi
+u00412	Som de Morte do Soldado Sith
+u00413	Som de Morte do Jogador
+u00414	Som de Morte do Kinrath
+u00415	Ambiente da Pradaria de Dantooine
+u00416	Sabre de Luz
+u00417	Blaster
+u00418	Uniforme da República
+u00419	Tradicionalmente associado aos Jedi, o sabre de luz é uma arma devastadora e difícil de dominar. As propriedades variam conforme o tipo de cristal de foco usado na construção.
+u00420	Pistolas blaster disparam rajadas curtas de energia concentrada. Simples de usar e fáceis de conseguir, estão entre as armas mais comuns da galáxia.
+u00421	Este é o uniforme padrão de todos os soldados e funcionários civis da República.
+u00422	Os corpos de vários soldados da República caídos estão espalhados entre os destroços desta sala.
+u00423	Você deveria falar com o Carth antes de avançar mais pela base.
+u00424	Agora que você está dentro da base, não há motivo para voltar lá fora.
+u00425	ALARME ACIONADO!
+u00426	Estas carcaças carbonizadas são tudo o que restou dos soldados da República submetidos ao "interrogatório" do Jedi Sombrio.
+u00427	É a unidade T3 da Bastila! Ela provavelmente pode nos ajudar a encontrá-la. É melhor levá-la conosco.
+u00428	Carth entrou para o seu grupo!
+u00429	T3M3 entrou para o seu grupo!
+u00430	Atenção! Aqueles caças estão voltando para outra passada de ataque!
+u00431	Só falta um Sith, vindo com tudo! Mire nele e derrube!
+u00432	Belo tiro! Agora vamos sair daqui antes que apareçam mais visitas indesejadas!
+u00433	Mantos Jedi
+u00434	Em respeito aos princípios de modéstia e humildade, os membros da Ordem Jedi costumam vestir roupas simples e discretas.
+u00435	Ventilador do esgoto
+u00436	Poça de ácido
+u00437	Mochila
+u00438	Cadáver de bantha
+u00439	Cadáver mastigado - plebeu humano
+u00440	Caixote
+u00441	Poça brilhante
+u00442	Gongo
+u00443	Torre de tiro
+u00444	Torre de tiro 2
+u00445	Terminal de informações
+u00446	Marcador invisível
+u00447	Tanque de kolto - vazio
+u00448	Armário grande
+u00449	Alavanca
+u00450	Botão grande na parede
+u00451	Pedaços de carne
+u00452	Caixa de Metal
+u00453	Corrente de puxar
+u00454	Pilha de lixo - média
+u00455	Árvore apodrecida
+u00456	Obelisco coberto de runas
+u00457	Pilar coberto de runas
+u00458	Sarcófago Sith
+u00459	Braço decepado segurando um datapad
+u00460	Teia de shyrack
+u00461	Mapa estelar
+u00462	Motor de moto swoop
+u00463	Cadáver de Twi'lek
+u00464	Painel de parede
+u00465	Galho frágil
+u00466	Guincho
+u00467	Cadáver de Wookiee
+u00468	Cajado
+u00469	Bastão Atordoante
+u00470	Espada Longa
+u00471	Vibroespada
+u00472	Espada Curta
+u00473	Vibrolâmina
+u00474	Espada de Lâmina Dupla
+u00475	Vibrolâmina Dupla
+u00476	Sabre de Luz Duplo
+u00477	Sabre de Luz Curto
+u00478	Cristais de Sabre de Luz
+u00479	Pistola Blaster
+u00480	Blaster Pesado
+u00481	Blaster de Bolso
+u00482	Blaster de Íons
+u00483	Pistola Disruptora
+u00484	Pistola Sônica
+u00485	Rifle de Íons
+u00486	Bowcaster
+u00487	Carabina Blaster
+u00488	Rifle Disruptor
+u00489	Rifle Sônico
+u00490	Blaster de Repetição
+u00491	Blaster de Repetição Pesado
+u00492	Granada de Fragmentação
+u00493	Granada Atordoante
+u00494	Detonador Térmico
+u00495	Granada Venenosa
+u00496	Granada Ofuscante
+u00497	Granada Sônica
+u00498	Granada Adesiva
+u00499	Granada Cryoban
+u00500	Granada Incendiária
+u00501	Granada de Íons
+u00502	Manto Jedi
+u00503	Manto de Cavaleiro Jedi
+u00504	Manto de Mestre Jedi
+u00505	Bônus de Defesa 4
+u00506	Bônus de Defesa 5
+u00507	Bônus de Defesa 6
+u00508	Bônus de Defesa 7
+u00509	Bônus de Defesa 8
+u00510	Bônus de Defesa 9
+u00511	Máscara
+u00512	Manoplas
+u00513	Braçadeiras
+u00514	Cinto
+u00515	Implante 1
+u00516	Implante 2
+u00517	Implante 3
+u00518	Cápsula de Gravação
+u00519	Datapad
+u00520	Adrenalina
+u00521	Injeções de Combate
+u00522	Equipamento Médico
+u00523	Equipamento de Reparo de Droide
+u00524	Créditos
+u00525	Kit de Armadilha
+u00526	Spikes de Segurança
+u00527	Spikes de Programação
+u00528	Bastão Luminoso
+u00529	Luz de Colarinho
+u00530	Tocha
+u00531	Itens de Missão
+u00532	Item Estético
+u00533	Placa Leve de Droide
+u00534	Placa Média de Droide
+u00535	Placa Pesada de Droide
+u00536	Luneta de Busca de Droide
+u00537	Sensores de Movimento de Droide
+u00538	Sensores Sônicos de Droide
+u00539	Computadores de Mira de Droide
+u00540	Suporte de Spike de Computador de Droide
+u00541	Suporte de Spike de Segurança de Droide
+u00542	Escudo de Droide
+u00543	Dispositivo Utilitário de Droide
+u00544	Fonte de metal
+u00545	Fonte de mármore
+u00546	Rifle Blaster
+u00547	Speeder aéreo
+u00548	Catre militar
+u00549	Cama de casal confortável
+u00550	Banco
+u00551	Canhão blaster gigante
+u00552	Canhão blaster em tripé
+u00553	Poça grande de sangue
+u00554	Poça pequena de sangue
+u00555	Pilha de lixo em chamas
+u00556	Painel de botões - alta tecnologia, do tamanho de uma mão, parecido com uma tela de computador
+u00557	Painel de botões - baixa tecnologia, do tamanho de uma mão, de pedra com moldura de madeira
+u00558	Cadeira - estilo militar
+u00559	Cadeira - luxuosa
+u00560	Cadáver mastigado - plebeu Twi'lek
+u00561	Painel de computador - de parede
+u00562	Cipó pendurado - vindo de cima
+u00563	Mesa - escritório simples
+u00564	Mesa - escritório elegante
+u00565	Efeito de água pingando do teto
+u00566	Efeito de faíscas elétricas - grande
+u00567	Efeito de faíscas elétricas - pequeno
+u00568	Traje ambiental
+u00569	Pacote de equipamento
+u00570	Fogueira
+u00571	Jaula - grande
+u00572	Jaula - pequena
+u00573	Fogueira - grande
+u00574	Jato de chamas - contínuo
+u00575	Jato de chamas - intermitente
+u00576	Pilha de comida - arrumada sobre uma mesa
+u00577	Baú de pé de cama
+u00578	Holograma - mulher com luzes giratórias
+u00579	Holograma - objetos abstratos animados e multicoloridos
+u00580	Trenó flutuante
+u00581	Trenó flutuante - com motor de moto swoop
+u00582	Restos de esqueleto humano
+u00583	Moto swoop sucateada
+u00584	Landspeeder sucateado
+u00585	Quiosque - comida
+u00586	Quiosque - peças de droide
+u00587	Quiosque - genérico
+u00588	Colheitadeira de kolto
+u00589	Tanque de kolto com corpo flutuando
+u00590	Landspeeder
+u00591	Feixe de luz - holofote vindo de cima
+u00592	Vaporizador de Umidade
+u00593	Pilha de peças - peças de máquina arrumadas sobre uma mesa
+u00594	Planta em vaso - de aparência alienígena
+u00595	Cilindro de plasteel
+u00596	Pôster
+u00597	Cama Rakatan
+u00598	Cesto de Vime
+u00599	Baú de Vime

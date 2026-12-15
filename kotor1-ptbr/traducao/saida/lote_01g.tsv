@@ -1,0 +1,53 @@
+u01150	Pré-requisitos:\nNível 8\n\nEste talento quadruplica a margem de ameaça crítica dos ataques corpo a corpo (p. ex., se a arma precisa de 20 no dado, o acerto crítico ocorre de 17 a 20). Se o ataque acerta, o alvo também fica atordoado por 6 segundos, a menos que passe em um teste de Fortitude com CD igual ao nível do atacante + o modificador de Força do atacante. Este talento aplica -5 à Defesa quando usado. Golpe Crítico Mestre só funciona com armas corpo a corpo.
+u01151	Pré-requisitos:\nNível 8\n\nQuando ativado, Ataque Poderoso Mestre soma +10 de dano ao próximo ataque corpo a corpo, mas impõe uma penalidade de -3 para acertar. Serve para eliminar rapidamente grupos de oponentes fáceis de acertar.
+u01152	Pré-requisitos:\nNível 8\n\nQuando ativado, Disparo Poderoso Mestre soma +10 de dano ao próximo ataque de blaster ou de míssil, mas impõe uma penalidade de -3 para acertar. Serve para eliminar rapidamente grupos de oponentes fáceis de acertar.
+u01153	Pré-requisitos:\nNenhum\n\nEste talento dá ao personagem 1 ponto de vitalidade extra a cada vez que ele sobe de nível. O bônus é retroativo para os níveis já conquistados.
+u01154	Pré-requisitos:\nNível 8\n\nEste talento reduz mais uma vez a penalidade de ataque de personagens que usam armas de lâmina dupla ou duas armas (uma em cada mão) em 2/2, para um total de -2 (mão principal)/-2 (mão secundária). Usar uma arma "balanceada" na mão secundária pode reduzir a penalidade em mais 2/0, para um total final de 0/-2, anulando-a quase por completo.
+u01155	Pré-requisitos:\nSomente classes Jedi\n\nEste talento soma +2 à Classe de Dificuldade de todos os testes de resistência contra os poderes da Força de 'Alteração' do personagem.
+u01156	Pré-requisitos:\nConsular Jedi\n\nEste talento soma +1 à Classe de Dificuldade de todos os testes de resistência contra os poderes da Força do personagem. Este talento está sempre ativo.
+u01157	Pré-requisitos:\nSomente classes Jedi\n\nEste talento soma +2 à Classe de Dificuldade de todos os testes de resistência contra os poderes da Força de 'Controle' do personagem.
+u01158	Pré-requisitos:\nConsular Jedi de Nível 6\n\nEste talento soma +2 à Classe de Dificuldade de todos os testes de resistência contra os poderes da Força do personagem. Este talento está sempre ativo. Este talento substitui Foco da Força.
+u01159	Pré-requisitos:\nConsular Jedi de Nível 12\n\nEste talento soma +4 à Classe de Dificuldade de todos os testes de resistência contra os poderes da Força do personagem. Este talento está sempre ativo. Este talento substitui Foco da Força Aprimorado.
+u01160	Pré-requisitos:\nNível 4\n\nEste talento permite que o personagem faça um ataque corpo a corpo extra durante a rodada. Os personagens sofrem -2 de Defesa enquanto usam este talento e por 3 segundos depois (ou seja, um ataque inimigo). Também sofrem uma penalidade de -2 em todos os ataques daquela rodada.
+u01161	Pré-requisitos:\nNível 4\n\nEste talento permite que o personagem faça um ataque extra com arma à distância durante a rodada. Os personagens sofrem -2 de Defesa enquanto usam este talento e por 3 segundos depois (ou seja, um ataque inimigo). Também sofrem uma penalidade de -2 em todos os ataques daquela rodada.
+u01162	Injeção de Adrenalina: Força
+u01163	Injeção de Combate: Estimulante de Batalha
+u01164	Disruptor de Escudo
+u01165	Disruptor de Escudo, Avançado
+u01166	Mancha de Óleo
+u01167	Gerador de Gravidade
+u01168	Gerador de Gravidade, Avançado
+u01169	Ataque de Impacto
+u01170	Injeção de Adrenalina: Presteza
+u01171	Injeção de Adrenalina: Vigor
+u01172	Hiperinjeção de Adrenalina: Força
+u01173	Hiperinjeção de Adrenalina: Presteza
+u01174	Hiperinjeção de Adrenalina: Vigor
+u01175	Injeção de Combate: Hiperestimulante de Batalha
+u01176	Injeção de Combate: Estimulante de Velocidade
+u01177	Clarão / Atordoamento, Menor
+u01178	Clarão / Atordoamento, Médio
+u01179	Clarão / Atordoamento, Mortal
+u01180	Mina de Fragmentação, Menor
+u01181	Mina de Fragmentação, Média
+u01182	Mina de Fragmentação, Mortal
+u01183	Mina de Plasma, Menor
+u01184	Mina de Plasma, Média
+u01185	Mina de Plasma, Mortal
+u01186	Mina de Gás Venenoso, Menor
+u01187	Mina de Gás Venenoso, Média
+u01188	Mina de Gás Venenoso, Mortal
+u01189	Veneno, Fraqueza Leve
+u01190	Veneno, Fraqueza Média
+u01191	Veneno, Fraqueza Virulenta
+u01192	Veneno, Dano Leve
+u01193	Veneno, Dano Médio
+u01194	Veneno, Dano Virulento
+u01195	Kit de Reparo
+u01196	5%
+u01197	10%
+u01198	25%
+u01199	50%
+u01200	75%
+u01201	90%
+u01202	100%

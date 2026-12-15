@@ -1,0 +1,150 @@
+u38115	Você pode usar a tecla "O" para executar uma ação em vez da tecla "Y". Ao fazer isso, em vez de executar a ação na hora, você a coloca na sua fila de ações.
+u38116	Você pode usar a tecla "P" para editar sua fila de ações. Ao pressionar "P", a ação mais à esquerda da sua fila de ações será apagada.
+u38117	"Y" = ACEITAR
+u38118	"P" = Perícias
+u38119	Barra de Espaço = Talentos
+u38120	Tecla Tab = Poderes
+u38121	Desengajar "F"
+u38122	Você precisa gastar todos os seus pontos. Clique com o botão esquerdo do mouse ou use as setas para distribuir pontos (esquerda/direita) ou trocar de atributo (cima/baixo).
+u38123	Não foi possível carregar as informações do grupo. Pressione a tecla "Y" para continuar.
+u38124	Não foi possível carregar o jogo salvo. Pressione a tecla "Y" para continuar.
+u38125	Pressione a tecla Enter
+u38126	Reconecte o controle e pressione a tecla Enter para continuar.
+u38127	Deseja abrir o painel?\n\nPressione a tecla "Y" para continuar ou\npressione a tecla "U" para voltar à tela anterior.
+u38128	Deseja abrir o painel?\n\nJogos não salvos serão perdidos.\n\nPressione a tecla "Y" para ir ao painel ou\npressione a tecla "U" para voltar à tela anterior.
+u38129	Tecla "O" pressionada: ação adicionada à fila.
+u38130	Não foi possível carregar as opções do jogo
+u38131	Pressione a tecla "Y" para pular.
+u38132	O combate é em tempo real, mas você pode pausar manualmente com o botão Pausa para dar ordens aos membros do grupo. Também é possível configurar o jogo para pausar automaticamente após cada rodada de combate no menu OPÇÕES.
+u38133	Com o jogo pausado, as ações de combate se empilham e são executadas em ordem. Clicar com o botão esquerdo na fila de ações apaga a ação mais recente.
+u38134	O mapeamento automático registra seu progresso em cada área. Clique no ícone do menu Mapa, no canto inferior esquerdo da tela, para ver o Mapa.
+u38135	O Diário registra as informações das missões. Clique no ícone do menu Diário, no canto superior direito da tela, para ver o diário.
+u38136	Salve o jogo em qualquer lugar clicando no ícone do menu Opções, no canto superior direito da tela.
+u38137	Para mudar quem está no seu grupo, use o botão Seleção de Grupo na página do Mapa.
+u38138	Use o modo "Solo" pressionando o botão Modo Solo para explorar com um único personagem. Clicar com o botão esquerdo em um retrato no canto inferior direito da tela troca de personagem.
+u38139	Para usar um item exclusivo de droides, troque para o droide clicando com o botão esquerdo no retrato dele e equipe o item normalmente.
+u38140	O combate é em tempo real, mas você pode pausar manualmente com o botão Pausa para dar ordens aos membros do grupo.
+u38141	MODO DE COMBATE ativado. Pressione a tecla "F" para desengajar.
+u38142	Não foi possível detectar a VRAM
+u38143	Menu de Ações Usado
+u38144	LIGADO: O jogo pausa toda vez que você abre o Menu de Ações em combate.\n\nDESLIGADO: O jogo não pausa quando o Menu de Ações é aberto em combate.
+u38145	Use o mouse para explorar o MENU DE AÇÕES e clique com o botão esquerdo quando tiver selecionado FURTIVIDADE.
+u38146	Erro
+u38147	Ocorreu um erro fatal.
+u38148	Um arquivo necessário está ausente ou corrompido. Reinstale o jogo.
+u38149	Star Wars: Knights of the Old Republic não está instalado neste PC. O programa será encerrado agora.
+u38150	Forçar Software
+u38151	Ação adicionada à fila.
+u38152	Pressione a tecla Pausa (<Pause> ou Pausa) para continuar
+u38153	Falha na Verificação
+u38154	Requisitos do Jogo Atendidos
+u38155	Requisitos do Jogo Não Atendidos
+u38156	A configuração atual do seu hardware não atende às especificações exigidas pelo jogo.
+u38157	A configuração atual do seu hardware atende às especificações exigidas pelo jogo.
+u38158	A configuração atual do seu hardware supera as especificações recomendadas pelo jogo.
+u38159	O ícone mais à esquerda é sempre a ação padrão para o alvo: ABRIR para portas e recipientes, DIÁLOGO para amigos e ATACAR para inimigos. O segundo ícone mostra seus talentos e perícias.
+u38160	Para um relatório detalhado da configuração do seu sistema, clique em Detalhes.
+u38161	&Detalhes
+u38162	Resultados da Verificação do SWKotOR
+u38163	O terceiro ícone mostra poderes da Força ofensivos, como Sufocar e Raio. O quarto ícone é para itens ofensivos, como granadas e minas.
+u38164	O quinto mostra poderes da Força defensivos, como Cura e Armadura da Força. O sexto ícone é para itens defensivos, como medpacs e escudos de energia.
+u38165	Ocorreu um erro ao obter a configuração do seu sistema.
+u38166	Use as teclas de movimento (<ActionUp>, <ActionDown>, <ActionLeft> e <ActionRight>) para ir até o seu baú de pé de cama.
+u38167	Quando o baú estiver selecionado, clique nele com o botão esquerdo do mouse ou use a tecla de Ação Padrão (<DefaultAction>) para executar a ação padrão (Abrir).
+u38168	No entanto, ela não atende às especificações recomendadas.
+u38169	Clique com o botão esquerdo para selecionar a porta e clique nela de novo para abri-la.
+u38170	Clique com o botão esquerdo no ícone que deseja usar para ativar aquele talento, poder ou item. Clicar nas setas acima e abaixo do ícone alterna para outros talentos, poderes ou itens da lista.
+u38171	Com os atalhos de teclado, você pode ativar qualquer talento, poder ou item diretamente (<DefaultAction>, <TargetMiddleAct>, <TargetRightAct>, <PersonalPowerAct>, <PersonalMedicalAct> ou <PersonalMinesAct>). Também pode usar outro atalho para abrir uma lista de cada categoria do MENU DE AÇÕES (<DEFAULTChg>, <FEATSSKILLChg>, <HOSTILEPOWERChg>, <HOSTILEITEMChg>, <FRIENDLYPOWERChg> ou <ItemsMenuChg>).
+u38172	Com as setas para a esquerda e para a direita, você pode selecionar qualquer um dos ícones visíveis no MENU DE AÇÕES. Além disso, as setas para cima e para baixo alternam para outros talentos, poderes ou itens daquela categoria. Pressionar Enter usa o talento, poder ou item.
+u38173	Lembre-se de que você precisa estar ferido para o medpac funcionar. Não dá para usá-lo quando está ileso.
+u38174	Quando o ver, clique com o botão esquerdo do mouse para usar sua perícia SEGURANÇA na porta.
+u38175	Opções de Configuração do Mouse
+u38176	Inverter Botões do Mouse
+u38177	Configurações do Mouse
+u38178	Inverte a configuração dos botões do mouse. A ação padrão passará a ficar no botão direito do mouse.
+u38179	Aquela porta está trancada e eu não tenho os códigos para abri-la. Você vai ter de usar sua perícia SEGURANÇA nela se quisermos passar.
+u38180	Menu Anterior
+u38181	Próximo Menu
+u38182	Ao ver os menus do jogo, esta tecla exibe o próximo menu à esquerda
+u38183	Ao ver os menus do jogo, esta tecla exibe o próximo menu à direita
+u38184	Limpar Ação de Combate
+u38185	Esta tecla remove uma ação da sua fila de combate
+u38186	Passe o cursor do mouse sobre um controle para ver a tecla de atalho dele.
+u38187	XP Necessário
+u38188	Star Wars: Knights of the Old Republic
+u38189	Menu de Ações: Esquerda
+u38190	Menu de Ações: Direita
+u38191	Menu de Ações: Cima
+u38192	Menu de Ações: Baixo
+u38193	Menu de Ações: Enfileirar Ação
+u38194	Menu de Ações: Limpar Ação
+u38195	Menu de Ações: Mostrar/Ocultar
+u38196	Esta tecla move a seleção do Menu de Ações para a esquerda
+u38197	Esta tecla move a seleção do Menu de Ações para a direita
+u38198	Esta tecla rola para o item anterior da seleção atual do Menu de Ações
+u38199	Esta tecla rola para o próximo item da seleção atual do Menu de Ações
+u38200	Esta tecla enfileira a ação destacada no Menu de Ações
+u38201	Esta tecla alterna o menu de seleção da ação destacada no momento
+u38202	Pausar Minijogo
+u38203	Esta tecla pausa o jogo durante um minijogo
+u38204	[Um destino ainda está armazenado no computador da Ebon Hawk, da última viagem que Davik fez com ela.]
+u38205	Esquerda
+u38206	Direita
+u38207	esquerda
+u38208	direita
+u38209	Ativar Poder Defensivo
+u38210	Esta tecla ativa a ação de poder defensivo atual no seu menu de ações pessoal.
+u38211	Mudar Ação Padrão
+u38212	Esta tecla abre o menu para mudar a ação padrão
+u38213	Esta tecla será usada para mover a swoop ou a torreta de canhão para o lado esquerdo da tela.
+u38214	Esta tecla será usada para mover a swoop ou a torreta de canhão para o lado direito da tela.
+u38215	Esta tecla move a mira da torreta para cima
+u38216	Esta tecla move a mira da torreta para baixo
+u38217	Você não precisa usar um kit médico de esquadrão porque ninguém do seu grupo está ferido.
+u38218	Você também pode usar o teclado para usar ações, itens e TALENTOS (<DefaultAction>, <TargetMiddleAct>, <TargetRightAct>, <PersonalPowerAct>, <PersonalMedicalAct> ou <PersonalMinesAct>) ou ver listas deles (<DEFAULTChg>, <FEATSSKILLChg>, <HOSTILEPOWERChg>, <HOSTILEITEMChg>, <FRIENDLYPOWERChg> ou <ItemsMenuChg>).
+u38219	Por fim, as setas podem ser usadas para selecionar ícones no menu de ações (direita/esquerda) ou alternar entre as opções disponíveis (cima/baixo).
+u38220	Observe as setas para cima e para baixo neste ícone. Isso significa que há mais de uma opção disponível para ele. Você precisa escolher entre um medpac e um medpac avançado.
+u38221	&V-Sync
+u38222	&Desativar Som
+u38223	Opções de Solução de Problemas
+u38224	Opções Diversas
+u38225	&Ativar Mouse por Hardware
+u38226	Desativar &Filmes
+u38227	Super Amostragem 2x
+u38228	Super Amostragem 4x
+u38229	Erro ao Salvar Configurações do SWKotOR
+u38230	Não foi possível salvar as novas configurações. Feche os outros aplicativos em execução e tente de novo.
+u38231	Itens Defensivos
+u38232	Poderes Defensivos
+u38233	Itens Ofensivos
+u38234	Poderes Ofensivos
+u38235	Talentos e Perícias
+u38236	Ações Padrão
+u38237	Desengajar
+u38238	Jogo <CUSTOM0> - <CUSTOM1>h <CUSTOM2>m\n<CUSTOM3>
+u38239	Kit de Recuperação do Esquadrão
+u38240	Relatório de Salvamento do SWKotOR
+u38241	Não foi possível salvar o arquivo de relatório. Ele pode estar em uso ou o disco pode estar cheio.
+u38242	[JOLEE entrou no seu grupo.]\n[Clique com o botão esquerdo nesta resposta para ir à tela de SELEÇÃO DE GRUPO.]
+u38243	[T3-M4 entrou no seu grupo.]\n[Clique com o botão esquerdo nesta resposta para ir à tela de SELEÇÃO DE GRUPO.]
+u38244	[CANDEROUS entrou no seu grupo.]\n[Canderous tem um implante cibernético especial que regenera ferimentos leves.]\n[Clique com o botão esquerdo nesta resposta para ir à tela de SELEÇÃO DE GRUPO.]
+u38245	[MISSION entrou no seu grupo.]\n[Clique com o botão esquerdo nesta resposta para ir à tela de SELEÇÃO DE GRUPO.]
+u38246	[HK-47 entrou no seu grupo.]\n[Clique com o botão esquerdo nesta resposta para ir à tela de SELEÇÃO DE GRUPO.]
+u38247	[Você pode trocar os membros do grupo pela tela de SELEÇÃO DE GRUPO, acessível clicando com o botão esquerdo no botão Seleção de Grupo na tela do Mapa. Este botão fica desativado em áreas consideradas perigosas.]
+u38248	ACESSANDO BANCO DE DADOS DE INFORMAÇÕES...\nLINK DE DADOS CONFIRMADO...\nINICIANDO ORIENTAÇÃO DE TREINAMENTO...\n[CONTINUAR]
+u38249	Bem-vindo, senciente. Para a paz e a harmonia de todos os seres, é importante que os muitos caminhos da Ordem Jedi sejam compreendidos. Só pelo conhecimento todos podem enxergar a verdade da Força.\n[CONTINUAR]
+u38250	Porta de Yavin 1
+u38251	Saída da Configuração do SWKotOR
+u38252	Você fez alterações na sua configuração.\n\nDeseja salvá-las antes de sair?\n
+u38253	Ocultar Itens Não Equipáveis\nJanelas de Tutorial\nLegendas\nMinimapa\nNúmeros Flutuantes\nResumo de Status\nExibir Texto do Menu de Ações\nOcultar Interface do Jogo\nUsar Fonte Pequena\nAtivar Dicas
+u38254	Opções Avançadas de Som
+u38255	[Clique com o botão esquerdo nesta resposta para ir à tela de SELEÇÃO DE GRUPO.]
+u38256	Tem certeza de que deseja cancelar?
+u38257	Você pode usar o MENU DE ALVO para usar TALENTOS de combate ou itens, e o MENU DE AÇÕES para usar itens defensivos ou diversos.
+u38258	Fale mais sobre os MENUS DE ALVO e DE AÇÕES.
+u38259	Clique com o botão esquerdo no ícone que deseja usar para ativar aquele poder ou item. Clicar nas setas acima e abaixo do ícone alterna para outros poderes ou itens da lista.
+u38260	O primeiro ícone do MENU DE AÇÕES é para poderes da Força defensivos. O segundo é para itens médicos, como medpacs e kits de antídoto.
+u38261	O terceiro ícone é para itens diversos, como estimulantes e escudos de energia. O quarto ícone é para minas e só aparece se você tiver uma mina no inventário e a perícia DEMOLIÇÕES.
+u38262	Os ícones do seu MENU DE ALVO mudam conforme o círculo de mira esteja sobre uma porta, um recipiente, uma criatura amigável ou um inimigo. Clique com o botão esquerdo do mouse para selecionar um alvo e abrir o MENU DE ALVO. Clicar de novo no alvo executa a Ação Padrão nele.
+u38263	O primeiro ícone é para TALENTOS de combate. O segundo ícone é para poderes da Força ofensivos, como Sufocar e Matar. O terceiro ícone é para granadas.
+u38264	Use o mouse para selecionar o TALENTO, poder ou item que deseja usar e clique com o botão esquerdo para escolhê-lo.

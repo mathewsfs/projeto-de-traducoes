@@ -1,0 +1,195 @@
+u38545	Como você conheceu Davik?
+u38546	Você sabe algo sobre antigos Mapas Estelares ou a "Star Forge"?
+u38547	Quem são os Trandoshans?
+u38548	Você tem alguma engenhoca que esteja disposto a me vender?
+u38549	Você é inventor?
+u38550	Em que tipo de coisa você trabalha?
+u38551	Tem coisas em Yavin IV?
+u38552	Encontrou algo útil?
+u38553	Por que você veio para cá?
+u38554	Fale sobre este sistema.
+u38555	Por que você está aqui?
+u38556	E esta estação?
+u38557	O que havia em Yavin IV?
+u38558	Fale sobre a Grande Guerra Sith.
+u38559	Fale sobre Exar Kun.
+u38560	Então, qual é a sua ligação com Yavin IV?
+u38561	"Quase" tudo?
+u38562	[Persuasão da Força] Dê-os para mim.
+u38563	Claro, o que você tem?
+u38564	Não é da sua conta, olhos de inseto!
+u38565	Mais alguma coisa?
+u38566	O que você ouviu sobre a guerra atual?
+u38567	Esclareça-me sobre Exar Kun.
+u38568	Procuro as peças de um mapa para uma "Star Forge".
+u38569	O que você está fazendo aqui, então?
+u38570	Que ruínas?
+u38571	Exar Kun?
+u38572	Estou tentando derrotar Darth Malak.
+u38573	Por que você não sabe dessas coisas?
+u38574	Por que você veio para esta estação?
+u38575	Então você é deste sistema?
+u38576	Trouxeram você para cá?
+u38577	Você esteve na guerra?
+u38578	Você era escravo?
+u38579	Quem são os Baragwin?
+u38580	Você tem algum equipamento Baragwin?
+u38581	Você passa todo o tempo aqui nesta estação? Sozinho?
+u38582	Quem são os contrabandistas?
+u38583	Gostaria de perguntar outra coisa.
+u38584	O que eles querem com você?
+u38585	Por que eles estão aqui?
+u38586	Ah. Mais ou menos como os Rodians.
+u38587	Ele está dando uma surra na República.
+u38588	Quem vai derrotar a República sou EU!
+u38589	Isso importa para mim!
+u38590	Ele é meu ex-aluno.
+u38591	Quando eu... adquiri a Ebon Hawk, ela tinha as coordenadas da sua estação.
+u38592	Eu NÃO estou fugindo!
+u38593	Ele é o Lorde Sombrio dos Sith.
+u38594	Estou em missão para o Conselho Jedi.
+u38595	Sou a única esperança deles.
+u38596	Eles me enviaram para deter Darth Malak.
+u38597	Eu sou o verdadeiro Lorde Sombrio dos Sith!
+u38598	Eu SOU Jedi!
+u38599	O que aconteceu antes?
+u38600	Abra esta porta ou eu entro explodindo!
+u38601	[Persuasão da Força] Abra esta porta. Estou do seu lado.
+u38602	Sim, sou novo. Muito novo.
+u38603	[Persuasão da Força] Eu trabalho para Davik.
+u38604	[Mentir] Eu trabalho para Davik.
+u38605	Eu sou o Lorde Sombrio e estou muito descontente com você.
+u38606	Não tenho tempo para ficar nesta eclusa... Deixe-me entrar!
+u38607	Você tem algum problema com os Sith?
+u38608	Trandoshans e contrabandistas? Do que você está falando?
+u38609	Estou tentando salvar a galáxia dos Sith.
+u38610	Eu trabalho para a República.
+u38611	Sou soldado da República.
+u38612	Suvam Tan
+u38613	Trandoshan
+u38614	Porta de Yavin 5
+u38615	Porta de Yavin 2
+u38616	Porta de Yavin 3
+u38617	Porta de Yavin 4
+u38618	Painel de Acesso
+u38619	gizsound1
+u38620	gizsound2
+u38621	suvam01a
+u38622	suvam01b
+u38623	suvam01c
+u38624	suvam02a
+u38625	suvam02b
+u38626	suvam02c
+u38627	suvam03a
+u38628	suvam03b
+u38629	suvam03c
+u38630	gizspawn
+u38631	k_live1_ebon_hawk_transition
+u38632	suvam101
+u38633	suvam201
+u38634	trand101
+u38635	trand102
+u38636	trand201
+u38637	trand202
+u38638	trand203
+u38639	trand204
+u38640	trand205
+u38641	trand206
+u38642	trand207
+u38643	trand208
+u38644	wp101
+u38645	wp201
+u38646	wp202
+u38647	wp203
+u38648	wp204
+u38649	wp205
+u38650	wp206
+u38651	yav50_trandflee
+u38652	ciclo de vapor 02
+u38653	Naves Aleatórias
+u38654	Naves Aleatórias 2
+u38655	Naves
+u38656	Naves 2
+u38657	man28ad_screamf
+u38658	man28ad_screamm
+u38659	man28ad_shark01
+u38660	cativo drenado
+u38661	Naves Decolando
+u38662	Alerta de Decolagem
+u38663	Gatilho de Ajuda de Transporte
+u38664	bastila_kick
+u38665	Ajuda do Sistema de Transporte
+u38666	Braço Industrial 2
+u38667	Controlador de Luta
+u38668	kill
+u38669	Grito de Morte - não é texto real a ser traduzido\n
+u38670	Exibir texto do Menu de Ações
+u38671	Ocultar Botões do Menu Rápido
+u38672	Usar Fonte Pequena
+u38673	Ocultar Menu de Ações
+u38674	LIGADO: O Menu de Ações exibe ícones e texto\n\nDESLIGADO: O Menu de Ações exibe só ícones
+u38675	LIGADO: Os botões do Menu Rápido ficam ocultos. São os 8 botões no canto superior direito da tela.\n\nDESLIGADO: Os botões do Menu Rápido são exibidos.
+u38676	LIGADO: Usa fontes pequenas\n\nDESLIGADO: Usa fontes grandes
+u38677	LIGADO: O Menu de Ações fica oculto\n\nDESLIGADO: O Menu de Ações fica visível
+u38678	StarWars.com Hyperspace
+u38679	Os Spikes de segurança, embora não sejam diretamente úteis para violar sistemas de segurança, são muito cobiçados por diversos elementos criminosos e podem render um bom preço no mercado negro.
+u38680	Qualidade das Texturas\nAntisserrilhado\nEfeitos de Frame Buffer\nAnisotropia\nSombras Suaves\nV-Sync
+u38681	Sensibilidade do Mouse\nInverter Botões do Mouse
+u38682	Alterar mapeamento de teclas
+u38683	Forçar Som por Software\nEAX
+u38684	Movimento
+u38685	Minijogos
+u38686	Digite o nome do jogo salvo:
+u38687	Anisotropia - Desligada
+u38688	Anisotropia - 2X
+u38689	Anisotropia - 4X
+u38690	Anisotropia - 8X
+u38691	Anisotropia - 16X
+u38692	Estação Yavin
+u38693	Designer-Chefe Assistente\nPRESTON WATAMANIUK
+u38694	Carga Rápida
+u38695	Esta tecla carrega o último jogo salvo rapidamente.
+u38696	Alternar Furtividade
+u38697	Se um dispositivo de camuflagem estiver equipado, esta tecla o liga ou desliga.
+u38698	SO Necessário: Windows 98, ME, 2000 ou XP
+u38699	SO Recomendado: Windows 98, ME, 2000 ou XP
+u38700	CPU Necessária: 1000 MHz
+u38701	CPU Recomendada: 1,6 GHz
+u38702	RAM Necessária: 128 MB
+u38703	RAM Recomendada: 512 MB
+u38704	RAM Necessária: 256 MB
+u38705	HD Necessário: 4 GB
+u38706	HD Recomendado: 4 GB
+u38707	HD Necessário: 200 MB para espaço de swap
+u38708	HD Recomendado: 200 MB para espaço de swap
+u38709	Gráficos Necessários: aceleradora 3D PCI ou AGP de 32 MB compatível com OpenGL 1.4,\ncom capacidade de Transformação e Iluminação (T&L) por hardware
+u38710	Gráficos Recomendados: ATI Radeon 9200 ou superior,\nNVidia GeForce4 Ti ou superior (128 MB de VRAM)
+u38711	Necessário: drivers OpenGL 1.4.0 genéricos para sistemas que não sejam Windows
+u38712	Recomendado: drivers OpenGL 1.4.0 genéricos para sistemas que não sejam Windows
+u38713	Necessário: drivers OpenGL 1.3.0 genéricos para sistemas que não sejam Windows
+u38714	Recomendado: drivers OpenGL 1.3.0 genéricos para sistemas que não sejam Windows
+u38715	Necessário: DirectX 9.0b
+u38716	Recomendado: DirectX 9.0b
+u38717	Necessário
+u38718	Recomenda-se uma placa de som compatível com SB.
+u38719	LIGADO: Dicas ativadas\n\nDESLIGADO: Dicas desativadas
+u38720	Ativar Dicas
+u38721	Mina Avistada
+u38722	LIGADO: O jogo pausa quando uma mina é avistada.\n\nDESLIGADO: O jogo não pausa quando uma mina é avistada.
+u38723	MINA AVISTADA!\nPressione o botão Pausa para continuar
+u38724	Teaser de Republic Commando
+u38725	Insira o disco 1 de Star Wars: Knights of the Old Republic.
+u38726	Você também pode usar as Teclas de Movimento (<ActionUp>, <ActionDown>, <ActionLeft> e <ActionRight>) para se mover pela área.
+u38727	AA de 6 amostras
+u38728	AA de 8 amostras
+u38729	CD
+u38730	Comandante Hasek:\n  Sobre o sistema instalado para levar a água do oceano até os aquecedores térmicos:\n  Em que você estava pensando?!? O que o levou a pôr aquele mecanismo de eclusa no único outro caminho para o lado norte da base?? Agora todos precisam saber como tirar a água de uma sala e levá-la para a sala ao lado, nas três salas em sequência, sem inundar por acidente a sala em que estão. Perdemos sete soldados só esta semana!\n  Da próxima vez que eu for aí, é melhor você me mostrar como fazer isso direito! Não posso perder mais nenhum dos meus assessores tentando chegar aos Selkath!\n\nAjudante de Ordens:\n  Desculpe, senhor, mas tivemos de mudar o mecanismo das bombas porque um integrante do povo-peixe nadou para dentro de uma das entradas lá fora.\n  Os controles de fluxo externos agora só empurram a água para as câmaras do norte e do sul. Os controles de fluxo da parede interna alternam a água entre os lados leste e oeste.\n  O truque agora é empurrar a água para os extremos norte e sul, depois alternar a água entre leste e oeste e passar. Os medidores junto aos painéis de controle de fluxo mostram se há água na sala adjacente. Também instalamos sensores de detecção de formas de vida, então não deve haver mais problemas com assessores...\n  Estamos tentando fazer o sistema ser aprovado o mais rápido possível, senhor, mas as autoridades Selkath que monitoram nossa base tornaram isso muito mais difícil.
+u38731	Atributo Relacionado: Sabedoria\n\nPercepção rege a capacidade do personagem de notar objetos ou inimigos escondidos pela Furtividade. Se um teste desta perícia contra a Furtividade de um inimigo ou a CD de uma mina for bem-sucedido, o inimigo ou objeto é notado e fica visível. A Percepção está sempre ativa.
+u38732	Os drivers da sua placa de vídeo estão desatualizados
+u38733	Placas NVidia exigem drivers Detonator 45.23 ou superior
+u38734	Placas ATI exigem drivers CATALYST 3.8 ou superior
+u38735	Correr / Andar
+u38736	Quando pressionada, esta tecla faz o personagem controlado pelo jogador andar em vez de correr.
+u38737	Os drivers de vídeo instalados neste computador não atendem aos requisitos para executar Star Wars: Knights of the Old Republic. Deseja ir à Internet para baixar novos drivers para a sua placa de vídeo agora? (Isso exige uma conexão ativa com a Internet).
+u38738	Há muito tempo, numa galáxia muito, muito distante...\n\nA República está à beira do colapso. Darth Malak, último aprendiz sobrevivente do Lorde Sombrio Darth Revan, soltou uma armada Sith invencível sobre uma galáxia desprevenida.\n\nEsmagando com facilidade toda resistência, a guerra de conquista implacável de Darth Malak deixou a Ordem Jedi dispersa e vulnerável, enquanto incontáveis Cavaleiros caem em batalha e muitos outros juram lealdade ao novo Mestre Sith.\n\nNos céus do mundo de Taris, na Orla Exterior, uma frota de batalha Jedi enfrenta as forças de Darth Malak numa última e desesperada tentativa de deter o avanço dos invasores Sith...
+u38739	Especial:\nItem de Aprimoramento, Sabre de Luz\n\nComo joia, é apenas decorativo, mas o cristal deste amuleto de clã de caça Wookiee se parece com os usados na construção de sabres de luz e pode ter propriedades interessantes.

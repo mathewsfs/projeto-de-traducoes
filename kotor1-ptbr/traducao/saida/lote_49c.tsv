@@ -1,0 +1,217 @@
+u37584	Ver Corredor Sul.
+u37585	Voltar ao Menu de Controle do Sistema.
+u37586	Ver Corredor Norte.
+u37587	Ver Corredor do Obelisco.
+u37588	Ver Sala de Comando dos Droides Protótipo.
+u37589	Ver exterior do arsenal.
+u37590	[Computador] Destrancar a porta de segurança do arsenal. (<CUSTOM31> spike(s))
+u37591	Ver interior do arsenal.
+u37592	Ver Posto de Guarda Oeste.
+u37593	Ver Posto de Guarda Leste.
+u37594	[Computador] Corromper o programa de mira dos droides protótipo. (<CUSTOM34> spike(s))
+u37595	Ver Sala do Computador de Segurança Sul.
+u37596	Ver Sala do Computador de Segurança Norte.
+u37597	Ver corredor sul.
+u37598	Ver corredor norte.
+u37599	Ver corredor do obelisco.
+u37600	[Computador] Desativar os droides protótipo. (<CUSTOM36> spike(s))
+u37601	[Computador] Desativar os escudos dos droides protótipo. (<CUSTOM34> spike(s))
+u37602	ocean loop area
+u37603	old comp singles
+u37604	dan15_compon3
+u37605	eg
+u37606	Posto de Guarda Leste
+u37607	mastwp
+u37608	nc
+u37609	Computador de Segurança Norte
+u37610	nco
+u37611	Corredor Norte
+u37612	ob
+u37613	Sala do Obelisco
+u37614	pt
+u37615	Sala de Comando dos Droides Protótipo
+u37616	ar
+u37617	Computador de Segurança Sul
+u37618	Corredor Sul
+u37619	t7
+u37620	t8
+u37621	wg
+u37622	Posto de Guarda Oeste
+u37623	Meus bancos de armazenamento contêm quantidades significativas de informação sobre este assunto, compiladas ao longo de centenas de anos de pesquisa e estudo.
+u37624	Aguarde enquanto carrego as informações num datapad para consulta futura. Processando...
+u37625	Transferência de informações concluída. Precisa de mais alguma coisa, Revan?
+u37626	Procuro dados genéticos sobre os Rakata.
+u37627	Este datapad contém informações de vários estudos de genética conduzidos pelos Rakata durante o auge tecnológico deles.
+u37628	electbuzz
+u37629	old comp
+u37630	[Esta nave é pequena demais para levar você e Bastila. Será preciso usar a Ebon Hawk para partir.]
+u37631	ambient life
+u37632	ocean waves LOW
+u37633	Area01
+u37634	Area02
+u37635	Area03
+u37636	Area04
+u37637	Area05
+u37638	Area06
+u37639	Area07
+u37640	Area08
+u37641	Area09
+u37642	Area10
+u37643	Area11
+u37644	Area12
+u37645	Area13
+u37646	O caminho até o seu alvo está bloqueado.
+u37647	Não foi possível carregar as opções do jogo; restaurando as configurações padrão. Pressione 'A' para continuar.
+u37648	Só é possível armar 15 minas por área ao mesmo tempo. Recupere ou detone algumas das suas minas para poder armar mais.
+u37649	[O prisioneiro parece atordoado. O oficial da República injetou nele uma dose de soro da verdade. Cabe a você tentar convencê-lo a falar com você agora.]
+u37650	Pressione <abutton> para pular
+u37651	Pulando vídeo...
+u37652	Animador-Chefe\nSTEVE GILMOUR
+u37653	Programador-Chefe Assistente\nRYAN HOYLE
+u37654	Produtor de Áudio\nDAVID CHAN
+u37655	Programadores-Chefe de Ferramentas\nDARREN WONG\nTOM ZAPLACHINSKI
+u37656	Programador-Chefe de Gráficos\nJASON KNIPE
+u37657	Líder de Garantia de Qualidade\nSCOTT LANGEVIN
+u37658	Com o Xbox Live você pode baixar conteúdo novo para o jogo, como armas e armaduras adicionais!
+u37659	<CUSTOM0> sofreu o efeito de <CUSTOM1>
+u37660	Os seguintes pacotes de conteúdo (baixados do Xbox Live) estão danificados e não serão carregados: <CUSTOM0>
+u37661	segundos
+u37662	Para o Nível Inferior
+u37663	Ponto de Encontro
+u37664	Trocar para
+u37665	Na maioria das áreas, você pode usar a tela SELEÇÃO DE GRUPO para trocar rapidamente os membros do grupo conforme a necessidade. A troca é instantânea e não exige que você volte à sua base. Os personagens retirados do grupo esperarão por você na base.
+u37666	Lembre-se: os itens equipados continuam com o personagem, então não aparecem no seu inventário quando ele é retirado do grupo. Você terá de colocar o personagem de volta no grupo se quiser acessar os itens equipados dele.
+u37667	Ajuste
+u37668	Ao escolher Talentos e Poderes, leia as descrições com atenção para escolher os que deseja.
+u37669	ACESSANDO RECONHECIMENTO DE USUÁRIO...\nIDENTIDADE DO USUÁRIO CONFIRMADA...\nINICIANDO ORIENTAÇÃO DE TREINAMENTO...\n[CONTINUAR]
+u37670	Saudações, <FullName>. Agora que você ingressou no treinamento aqui na Academia, é importante compreender plenamente os muitos caminhos abertos a você a serviço da luz.\n[CONTINUAR]
+u37671	Os Guardiões Jedi treinam para a batalha e o vigor físico. Em contraste, os Consulares Jedi buscam dominar o extraordinário poder da Força. Os Sentinelas Jedi buscam o equilíbrio entre esses dois extremos.
+u37672	Fale mais sobre o Guardião Jedi.
+u37673	Os Guardiões Jedi combatem as forças do mal e do lado sombrio. Concentram-se no treinamento de combate e no uso magistral do sabre de luz.\n[CONTINUAR]
+u37674	Atributos Básicos da Classe: 10 de vitalidade / nível, 4 pontos de Força / nível, progressão lenta de perícias, progressão rápida de talentos\n[CONTINUAR]
+u37675	Os Guardiões Jedi recebem automaticamente o talento Salto da Força. Esse talento permite fechar a distância instantaneamente e atacar um oponente a até 10 metros.
+u37676	Fale mais sobre o Consular Jedi.
+u37677	Os Consulares Jedi buscam trazer equilíbrio ao universo. Concentram-se menos no combate físico e mais nas disciplinas mentais, para ampliar seu domínio da Força.\n[CONTINUAR]
+u37678	Atributos Básicos da Classe: 6 de vitalidade / nível, 8 pontos de Força / nível, progressão lenta de perícias, progressão lenta de talentos\n[CONTINUAR]
+u37679	Os Consulares Jedi recebem automaticamente o talento Foco da Força. Esse talento dificulta a resistência dos oponentes aos Poderes da Força deles.
+u37680	Fale mais sobre o Sentinela Jedi.
+u37681	Os Sentinelas Jedi desmascaram o engano e a injustiça, trazendo-os à luz. Equilibram as disciplinas físicas e mentais da Ordem Jedi.\n[CONTINUAR]
+u37682	Atributos Básicos da Classe: 8 de vitalidade / nível, 6 pontos de Força / nível, progressão média de perícias, progressão lenta de talentos\n[CONTINUAR]
+u37683	Os Sentinelas Jedi recebem automaticamente o talento Imunidade Jedi. Isso os torna imunes ao medo.
+u37684	Mostre uma comparação estatística das 3 classes.
+u37685	Guardião: 10 de vitalidade / 4 pontos de Força / nível \nConsular: 6 de vitalidade / 8 pontos de Força / nível\nSentinela: 8 de vitalidade / 6 pontos de Força / nível
+u37686	SAINDO DA ORIENTAÇÃO...\nENCERRANDO SESSÃO...
+u37687	Lembre-se: pistolas disruptoras são uma boa forma de superar os escudos de energia de um oponente.
+u37688	Laser Orbital
+u37689	Spike de Reparo
+u37690	Parece ser um cartão de acesso de alta segurança para a área de detenção.
+u37691	Jogador debilitado. Cancelando ações de combate.
+u37692	Há um problema com o disco que você está usando. Ele pode estar sujo ou danificado.
+u37693	Trailer de Gladius
+u37694	Volume dos Vídeos
+u37695	Altera o volume do áudio dos vídeos.
+u37696	DESENVOLVIDO PELA BIOWARE\nwww.bioware.com\n\nPUBLICADO PELA LUCASARTS\nwww.lucasarts.com\n\nSTAR WARS:\nKNIGHTS OF THE OLD REPUBLIC\nwww.swkotor.com
+u37697	Embarcar na Ebon Hawk
+u37698	[Deseja embarcar na Ebon Hawk?]
+u37699	[Embarcar na Ebon Hawk.]
+u37700	[Afastar-se da rampa de embarque.]
+u37701	Caixa de Spikes Tipo A
+u37702	Caixa de Spikes Tipo B
+u37703	Caixa de Spikes Tipo C
+u37704	Caixa de Spikes Tipo D
+u37705	Caixa de Spikes Tipo E
+u37706	Caixa de Spikes Tipo F
+u37707	Variação Total:
+u37708	Saldo do Lado Sombrio
+u37709	Saldo do Lado da Luz
+u37710	Jogador Morto
+u37711	- BIOWARE -
+u37712	Validando
+u37713	Validando pacotes de conteúdo (baixados do Xbox Live)...
+u37714	LucasArts e o logotipo da LucasArts são marcas registradas da Lucasfilm Ltd. BioWare, o BioWare Odyssey Engine e o logotipo da BioWare são marcas registradas da BioWare Corp. # 2003 Lucasfilm Entertainment Company Ltd. ou Lucasfilm Ltd. & # ou TM conforme indicado. Todos os direitos reservados. BioWare Odyssey Engine # 2001 - 2003 BioWare Corp. Todos os direitos reservados.
+u37715	COMPUTADOR DE TREINAMENTO
+u37716	Varram este planeta patético da face da galáxia!
+u37717	Ocupem as torretas!
+u37718	Uma Era de Guerra
+u37719	Entre as Trevas e a Luz
+u37720	Todas as forças da República, recuar!
+u37721	É tarde demais para recuarmos, Almirante. Não há escapatória para nós.
+u37722	Escolha Seu Caminho
+u37723	Isto é só um gostinho do lado sombrio!
+u37724	Sombras
+u37725	LIGADO: Ativa as sombras.\n\nDESLIGADO: Desativa as sombras.\n\nDesativar as sombras pode deixar o jogo mais fluido.
+u37726	Sombras Suaves
+u37727	LIGADO: Mostra sombras suaves.\n\nDESLIGADO: Não mostra sombras suaves.\n\nDesativar as sombras suaves pode deixar o jogo mais fluido.
+u37728	Grama
+u37729	LIGADO: A grama é exibida.\n\nDESLIGADO: A grama não é exibida.\n\nDesativar a grama pode deixar o jogo mais fluido.
+u37730	Efeitos de Frame Buffer
+u37731	LIGADO: Mostra reflexos de lente, ruído e desfoque de velocidade por pixel.\n\nDESLIGADO: Não mostra reflexos de lente, ruído nem desfoque de velocidade por pixel.\n\nAtivar os Efeitos de Frame Buffer melhora a qualidade visual do jogo, enquanto desativá-los pode deixar o jogo mais fluido.
+u37732	Emissores
+u37733	LIGADO: Mostra efeitos visuais, como disparos de blaster e certos poderes da Força.\n\nDESLIGADO: Não mostra efeitos visuais, como disparos de blaster e certos poderes da Força.\n\nDesativar os emissores pode deixar o jogo mais fluido em placas de vídeo mais antigas.
+u37734	Anisotropia
+u37735	Anisotropia - 8X: para a melhor experiência visual\n\nAnisotropia - 4X: experiência visual melhor\n\nAnisotropia - 2X: equilíbrio entre desempenho e qualidade visual\n\nAnisotropia - Desligada: a filtragem anisotrópica é desativada\n\nA filtragem anisotrópica de texturas melhora a aparência das texturas no jogo. Desativá-la pode deixar o jogo mais fluido.
+u37736	Controladores de Textura
+u37737	LIGADO: Os controladores de textura estão ativados.\n\nDESLIGADO: Os controladores de textura estão desativados.
+u37738	Qualidade de Textura
+u37739	Qualidade de Textura\n\nAlta: para a melhor experiência visual\n\nMédia: equilíbrio entre desempenho e qualidade visual\n\nBaixa: recomendada para placas de vídeo mais antigas\n\nSelecionar Média ou Baixa pode deixar o jogo mais fluido.
+u37740	Resolução de Tela
+u37741	Define a resolução da tela e a taxa de atualização.
+u37742	V-Sync
+u37743	LIGADO: O V-Sync está ativado.\n\nDESLIGADO: O V-Sync está desativado.\n\nDesativar o V-Sync pode causar problemas gráficos na tela, mas alguns sistemas podem ter uma jogabilidade mais fluida.
+u37744	Anti-Aliasing
+u37745	AA de 8 amostras: para a melhor experiência visual\n\nAA de 6 amostras: para alta qualidade visual\n\nAA de 4 amostras: para qualidade visual melhorada\n\nAA de 2 amostras: equilíbrio entre desempenho e qualidade visual\n\nSem Anti-Aliasing: o anti-aliasing é desativado\n\nAtivar o Anti-Aliasing suaviza as bordas serrilhadas, o aspecto de "escada" do jogo. Selecionar AA de 2 amostras ou Sem Anti-Aliasing pode deixar o jogo mais fluido.
+u37746	Opções Gráficas Avançadas
+u37747	Nenhum sistema ativo
+u37748	Sistema Superior
+u37749	Sistema Médio-Superior
+u37750	Sistema Médio-Superior, Sistema Superior
+u37751	Sistema Médio-Inferior
+u37752	Sistema Médio-Inferior, Sistema Superior
+u37753	Sistema Médio-Inferior, Sistema Médio-Superior
+u37754	Sistema Médio-Inferior, Sistema Médio-Superior, Sistema Superior
+u37755	Sistema Base
+u37756	Sistema Base, Sistema Superior
+u37757	Sistema Base, Sistema Médio-Superior
+u37758	Sistema Base, Sistema Médio-Superior, Sistema Superior
+u37759	Sistema Base, Sistema Médio-Inferior
+u37760	Sistema Base, Sistema Médio-Inferior, Sistema Superior
+u37761	Sistema Base, Sistema Médio-Inferior, Sistema Médio-Superior
+u37762	Sistema Base, Sistema Médio-Inferior, Sistema Médio-Superior, Sistema Superior
+u37763	Você precisa liberar mais <CUSTOM0> MB para salvar num novo slot.\n\nSerá preciso apagar ou sobrescrever um jogo salvo existente.
+u37764	Um frasco de líquido esverdeado e borbulhante
+u37765	Salvamento Rápido
+u37766	Seu computador não tem espaço livre suficiente para salvar jogos. Você precisa liberar <CUSTOM0> MB.
+u37767	Gráficos
+u37768	Sem Anti-Aliasing
+u37769	AA de 2 amostras
+u37770	AA Quincunx
+u37771	AA de 4 amostras
+u37772	AA de 4 amostras Nice
+u37773	Supersampling de 9 amostras
+u37774	Alta
+u37775	Dificuldade de Combate\nSubir Nível Auto\nOlhar com o Mouse\nSalvamento Automático\nInverter Eixo Y dos Minijogos\nMovimento em Combate\nConfigurações do Mouse\nMapeamento de Teclas
+u37776	Sensibilidade do Mouse
+u37777	Olhar com o Mouse
+u37778	Opções de Gráficos
+u37779	Brilho\nResolução de Tela\nSombras\nGrama\n\nOpções Gráficas Avançadas
+u37780	Opções de Som
+u37781	Volume da Música\nVolume das Vozes\nVolume dos Efeitos Sonoros\nVolume dos Vídeos\n\nOpções Avançadas de Som
+u37782	Ajusta a sensibilidade do movimento do mouse.
+u37783	LIGADO: O movimento do mouse sempre controla a câmera e o cursor fica invisível. Segurar CTRL ou clicar com o botão direito faz o cursor aparecer.\n\nDESLIGADO: O cursor do mouse fica sempre visível. Segurar CTRL ou clicar com o botão direito esconde o cursor, e o movimento do mouse passa a controlar a câmera.\n\nCom o mouse controlando a câmera, clicar com o botão esquerdo faz o personagem correr para a frente.
+u37784	Configuração do Teclado
+u37785	Visão Livre
+u37786	Esta tecla alterna a câmera para o modo de visão livre
+u37787	Pausar o Jogo
+u37788	Esta tecla pausa o jogo
+u37789	Selecionar Anterior (Esquerda)
+u37790	Esta tecla seleciona o próximo objeto à esquerda do seu personagem
+u37791	Selecionar Próximo (Direita)
+u37792	Esta tecla seleciona o próximo objeto à direita do seu personagem
+u37793	Mover para a Frente
+u37794	Esta tecla faz o seu personagem correr para longe da câmera
+u37795	Mover para Trás
+u37796	Esta tecla faz o seu personagem correr em direção à câmera
+u37797	Mover à Esquerda
+u37798	Esta tecla faz o seu personagem correr para o lado esquerdo da tela
+u37799	Mover à Direita
+u37800	Esta tecla faz o seu personagem correr para o lado direito da tela

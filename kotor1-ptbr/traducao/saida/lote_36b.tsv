@@ -1,0 +1,213 @@
+u26562	Importa? Estamos aqui.
+u26563	Do mesmo jeito que você, aposto. Estou treinando para me tornar um Sith.
+u26564	Pelas portas da frente.
+u26565	É só ativar o console... ele oferece várias opções de dosagem do soro. A quantidade certa aplicada no ritmo certo deve resolver.
+u26566	A porta continua fechada.
+u26567	[Sucesso] A porta se abre.
+u26568	[Falha] A porta continua fechada.
+u26569	Deixar a porta em paz.
+u26570	Usar a perícia de Segurança para abrir a porta.
+u26571	[Falha] J-j-jamais! S-seus... truques... de... m-mente... não...
+u26572	[Falha] J-jamais! S-seus... truques de mente... não funcionam!
+u26573	Poderíamos aprender muito sobre a história dos antigos Sith... por que estavam em Korriban e por que partiram.
+u26574	Vítima de Tortura
+u26575	Ponto de Passagem do Armário
+u26576	Ponto de Passagem da Vítima
+u26577	Duncan inicia
+u26578	exit_dan26_duncan
+u26579	POST_dan26_duncan
+u26580	dead_beast
+u26581	Ponto de Passagem Final de Bastila
+u26582	Não precisa me explicar.
+u26583	tar02_goto02aca
+u26584	tar02_partyset1
+u26585	tar02_partyset2
+u26586	tar02_partytoggle
+u26587	tar02_swoopapt
+u26588	Bem, não vou baixar o preço desse modelo. Por 50 créditos já é uma pechincha. Se você não pode pagar, não pode pagar.
+u26589	Não tenho 50 créditos.
+u26590	Droide Incompleto
+u26591	Droide da Loja
+u26592	Você conhece a língua do meu povo? Isso é raro entre a sua espécie; me impressiona.
+u26593	Escravo
+u26594	tar10_bartlk
+u26595	Quero descobrir o que minha mãe queria. Precisamos encontrá-la.
+u26596	Devemos tentar encontrá-la. Duvido que ela queira ficar esperando.
+u26597	Aquela mensageira disse que minha mãe está em Tatooine, em algum lugar. Devemos perguntar por ela.
+u26598	Minha mãe devia estar por aqui em algum lugar. Pergunte se a viram.
+u26599	Pergunte se viram a minha mãe.
+u26600	Você viu uma mulher que talvez se pareça um pouco comigo? Ela é minha mãe.
+u26601	Saída Tat17aa
+u26602	Não importa, querida. Não se preocupe comigo.
+u26603	Tome. Fique com estes 500 créditos. É tudo o que tenho. Vá a Coruscant e procure um médico. Encontro você lá depois... depois do que tenho de fazer.
+u26604	Mas eu já disse que não há nada que possa --
+u26605	Por favor, pegue. Eu... quero ver você de novo. Quando pudermos conversar.
+u26606	Mesmo assim você deixou seu marido ir a essas expedições perigosas.
+u26607	Caçar tesouros é uma ocupação perigosa.
+u26608	Não somos soldados. Mesmo assim eles nos matam e depois tiram as armas dos nossos cadáveres. Chegaram a fazer os Jawas desativarem as torretas e instalá-las em volta do enclave deles.
+u26609	Eles usam tudo o que recolhem. Parecem odiar a nossa tecnologia, mas adoram usá-la contra nós. Isso vale para blasters e torretas também, imagino.
+u26610	Não é preciso ser gênio para operá-las. Provavelmente nem se dão ao trabalho de usar configurações especiais. Só ficam de olho em quem se aproxima e as ligam.
+u26611	Os Sand People estão usando torretas?
+u26612	[Uma vasta extensão de deserto se estende diante de você, sem marcos nem qualquer sinal de vida. Seria uma armadilha mortal para quem vagasse sem rumo.]
+u26613	[O Mar de Dunas Leste continua até um horizonte estéril, mas há sinais de que pessoas passaram por aqui. Uma pedra ou outra parece marcar um caminho, mas a lógica de como foram colocadas é indecifrável para um forasteiro.]
+u26614	Falante da Área do Krayt
+u26615	Transição do Dragão Krayt
+u26616	Surgimento do Mapa Estelar
+u26617	Saída Tat18ad
+u26618	Surgimento do Contador de Histórias
+u26619	Talentos Restantes
+u26620	Porta de Taris 6
+u26621	Porta de Taris 7
+u26622	Porta Sith 4
+u26623	Porta do Hammerhead 1
+u26624	Porta de Taris 8
+u26625	Pré-requisitos:\nMandaloriano\n\nGraças ao rigoroso treinamento e condicionamento que recebeu como soldado Mandaloriano, Canderous consegue direcionar conscientemente o corpo para reduzir os efeitos do dano de combate. Enquanto estiver consciente, regenera continuamente um ponto de vitalidade a cada seis segundos.
+u26626	Habilidade Única: Bastila\n\nCombustível Corporal é uma habilidade ativada que dura 30 segundos. Durante esse tempo, Bastila regenera todos os seus Pontos de Força a cada rodada (3 segundos). No entanto, sempre que usa um Poder da Força, ela sofre dano de Vitalidade igual ao custo em Pontos de Força do poder.
+u26627	Pré-requisitos:\nCathar\n\nCamuflagem esconde Juhani do mesmo modo que um patife se esconde usando a habilidade Furtividade. Ela permanece camuflada por 60 segundos ou até atacar ou usar outro Poder da Força contra um inimigo.
+u26628	SAINDO DO SISTEMA...
+u26629	Pré-requisitos:\nCathar\n\nEsta habilidade permite que Juhani determine se há criaturas hostis vivas na área. Ao usá-la, ela consegue avaliar a que distância e de que tamanho são os inimigos.
+u26630	Habilidade Única: Jolee \n\nEstática Psíquica é uma habilidade ativada. Dura 6 segundos por nível. Enquanto durar, todos os inimigos na área de efeito (raio de 8 metros ao redor de Jolee) sofrem um efeito de confusão. Há 20% de chance de a criatura agir normalmente, 40% de chance de atacar o aliado mais próximo e 40% de chance de não fazer nada.
+u26631	Pré-requisitos:\nWookiee\n\nQuando Zaalbar entra em fúria, ele ganha +4 em Força e Constituição. Também ganha bônus de +2 nos testes de Fortitude e Vontade e sofre penalidade de -4 na Defesa. Este efeito dura 60 segundos.
+u26632	[FALHA] ACESSO NEGADO\nSPIKES INSUFICIENTES\nDIGITE O COMANDO
+u26633	Poder Universal\nPré-requisitos:\nNível de Personagem 9\n\nEste poder permite que o Jedi proteja todo o grupo com a Força, concedendo imunidade a venenos e doenças e absorvendo os primeiros 15 pontos de dano de ataques sônicos, de fogo, de frio e elétricos dirigidos a eles. O dano acima dos primeiros 15 pontos é sofrido normalmente. Este efeito dura 120 segundos.
+u26634	Proficiência em Tudo
+u26635	Habilidade Única: Bastila\n\nEsta rara habilidade permite que Bastila coordene grandes frotas ou exércitos em tempo de guerra, influenciando as emoções básicas e o moral em larga escala. Pode ter um efeito dramático na maré de uma batalha, mas não se aplica a combates em pequena escala.
+u26636	Menino
+u26637	menino
+u26638	Menina
+u26639	menina
+u26640	Ele
+u26641	ele
+u26642	Ela
+u26643	ela
+u26644	Ele
+u26645	ele
+u26646	Ela
+u26647	ela
+u26648	Dele
+u26649	dele
+u26650	Dela
+u26651	dela
+u26652	masculino
+u26653	feminino
+u26654	homem
+u26655	mulher
+u26656	Senhor
+u26657	senhor
+u26658	Senhora
+u26659	senhora
+u26660	Um patife habilidoso que se vira com furtividade e astúcia.
+u26661	Um explorador mais à vontade nos confins do espaço.
+u26662	Um lutador pronto para a batalha, sem igual em combate.
+u26663	Modificador
+u26664	Rio de Ácido
+u26665	Barreira Invisível
+u26666	Jedi Mortos de Malak
+u26667	Pilar
+u26668	Teto que Desaba M39aa
+u26669	Sarcófago Sith
+u26670	Dispositivo de Armadilha
+u26671	Teto Compactador de Lixo
+u26672	Ação
+u26673	Líder
+u26674	Porta Sith 5
+u26675	Porta de Taris 9
+u26676	[Um cristal é encontrado nos restos do ovo.]
+u26677	Porta da Star Forge 1
+u26678	[A câmara além desta porta está cheia de água.]
+u26679	Bônus
+u26680	Vender
+u26681	Comprar
+u26682	Selecionar Lista da Loja
+u26683	Selecionar Lista do Inventário
+u26684	Escudo de Energia Verpine Protótipo
+u26685	Dispositivo de Camuflagem
+u26686	Pré-requisitos:\nBatedor de Nível 4\n\nUm personagem com Esquiva Sobrenatural mantém o bônus de destreza na Defesa mesmo quando surpreendido por oponentes camuflados, e também ganha +2 nos testes de resistência contra granadas.
+u26687	Pré-requisitos:\nBatedor de Nível 7\n\nUm personagem com Esquiva Sobrenatural 2 mantém o bônus de destreza na Defesa mesmo quando surpreendido por oponentes camuflados, e também ganha +4 nos testes de resistência contra granadas.
+u26688	Azul
+u26689	Dar Item
+u26690	Porta de Manaan 3
+u26691	Porta de Manaan 4
+u26692	Porta de Manaan 5
+u26693	Porta de Manaan 6
+u26694	Nível
+u26695	O jogo atual não será salvo. Continuar com o carregamento?
+u26696	O corpo de Calder Nettick. Pelo visto, levou um tiro de blaster pelas costas.
+u26697	Estes aparelhos usam um par de vaporadores para condensar a umidade do ar, ainda que em pequenas quantidades ao longo de muito tempo. Secas podem durar séculos em alguns mundos desérticos, então este talvez seja o único meio de obter água.
+u26698	Esta é uma mistura extremamente fedida de plantas e fungos locais. Os bantha aparentemente a acham irresistível, embora seja duvidoso que alguma espécie inteligente a chamasse de comida por vontade própria.
+u26699	Escolha sua classe
+u26700	N
+u26701	NE
+u26702	NO
+u26703	S
+u26704	SE
+u26705	SO
+u26706	L
+u26707	O
+u26708	VIT
+u26709	DEF
+u26710	Inventário do Grupo
+u26711	Sem descrição definida
+u26712	por Ordem de Recebimento
+u26713	por Nome
+u26714	por Prioridade
+u26715	por Planeta
+u26716	Missões Concluídas
+u26717	Missões Ativas
+u26718	Voltar ao Espaçoporto
+u26719	Seleção do Grupo
+u26720	Mapa
+u26721	Itens de Missão
+u26722	Raio Atordoante de Droide Tipo 1
+u26723	Campo de Força de Droide Tipo 1
+u26724	Campo de Força de Droide Tipo 2
+u26725	Campo de Força de Droide Tipo 3
+u26726	Escudo contra Perigos de Droide Tipo 1\n
+u26727	Escudo contra Perigos de Droide Tipo 2
+u26728	Escudo contra Perigos de Droide Tipo 3
+u26729	Raio Atordoante de Droide Tipo 2
+u26730	Disruptor de Escudo de Droide Tipo 1
+u26731	Disruptor de Escudo de Droide Tipo 2
+u26732	Lança-chamas de Droide Tipo 1
+u26733	Lança-chamas de Droide Tipo 2
+u26734	Fluxo de Carbonita de Droide Tipo 1
+u26735	Fluxo de Carbonita de Droide Tipo 2
+u26736	Gerador de Gravidade de Droide Tipo 1
+u26737	Gerador de Gravidade de Droide Tipo 2
+u26738	Concedido
+u26739	Selecionado
+u26740	Disponível
+u26741	Tudo bem, fique com a sua parte. Acho que você mereceu.
+u26742	Eu sabia que você responderia à razão. Você age com dureza, mas tem alma de caçador, como eu. Vai passar a entender essas coisas.
+u26743	Um dia passa em preparação. Uthar então leva você e Yuthura até a tumba Sith.
+u26744	O Leviathan
+u26745	Sistema Star Forge
+u26746	[Esta porta foi danificada e não vai abrir.]
+u26747	Boa parte ainda é inexplorada, até pelos nativos. A floresta fica cada vez mais perigosa quanto mais você desce. Os níveis mais baixos, as Shadowlands, são em grande parte desconhecidos.
+u26748	A cada rodada, o próximo comando da fila de ações entra em vigor. Você pode ver a fila de ações e o início de cada rodada pela barra de prontidão à esquerda do retrato do seu personagem.\nPressione o botão [BRANCO] para retomar o jogo.
+u26749	Lembre-se: apertar os botões várias vezes não acelera seus ataques e não ajuda no combate. Apertar um botão apenas coloca a ação na fila de ações.\nPressione o botão [BRANCO] para retomar o jogo.
+u26750	Um dos membros do seu grupo caiu! Não se preocupe: os membros do grupo que caírem durante o combate serão reanimados quando a batalha terminar.\nPressione o botão [BRANCO] para retomar o jogo.
+u26751	Mesmo que o personagem principal caia, ele será reanimado no fim da batalha. Você só perde o jogo se todos os personagens do seu grupo caírem na mesma batalha.\nPressione o botão [BRANCO] para retomar o jogo.
+u26752	CONTROLE DO SISTEMA ASSUMIDO\nDIGITE O COMANDO
+u26753	Transporte de Volta
+u26754	Voltar ao Esconderijo
+u26755	Disfarce
+u26756	Cristal de Sabre - Roxo
+u26757	Cristal de Sabre - Amarelo
+u26758	Há um local de ritual ao sul daqui. Se a Grande Fera for ser atraída para fora do esconderijo, tem de ser lá, pelos métodos antigos.
+u26759	Você já recolheu o corpo de um kinrath víbora. Uma isca dessas tentaria a criatura. Encontre um jeito de exibi-lo.
+u26760	A carne de uma presa recém-abatida seria uma isca tentadora se bem exposta. Encontre um animal adequado, de massa suficiente para atraí-la.
+u26761	[A água foi transferida para uma câmara de pressão adjacente.]
+u26762	Nenhuma Ação
+u26763	Rápido, temos de chegar às cápsulas de fuga antes que seja tarde demais!
+u26764	Jaula da Força
+u26765	Painel do Chão
+u26766	Recipiente do Ebon Hawk
+u26767	Condutor de Energia
+u26768	Tela de Batalha 1
+u26769	Tela de Batalha 2
+u26770	Nível da Água
+u26771	Armadilha de Queda 1
+u26772	Armadilha de Queda 2
+u26773	Posso ouvir quais são os recordes da pista?
+u26774	Acompanhamos todos os pilotos ativos. No momento, temos informações sobre você, Garm Totryl, Yuka Rill e Zoriis Bafka. Nico se retirou por enquanto.

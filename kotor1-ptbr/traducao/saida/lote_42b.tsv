@@ -1,0 +1,83 @@
+u31093	A cada momento, seu antigo aprendiz fica mais forte, Mestre. Precisamos agir depressa para exigir a sua vingança. Malak pagará por roubar de você o manto de Lorde Sombrio!
+u31094	[Não falar com ela.]
+u31095	[Falar com Bastila.]
+u31096	[Apesar de ter ajudado você em Taris, Canderous continua sendo um pouco um mistério para você. Pode ser uma boa ideia tentar conhecê-lo melhor.]
+u31097	[Você decide ignorar Canderous e seguir com sua busca por enquanto, embora talvez seja uma boa ideia falar com ele mais tarde.]
+u31098	[Não falar com ele.]
+u31099	[Falar com Canderous.]
+u31100	[Algo parece estar incomodando Carth. Talvez você devesse falar com ele e ver se consegue fazê-lo se abrir sobre isso.]
+u31101	[Você decide ignorar Carth e seguir com sua busca por enquanto, embora talvez seja uma boa ideia falar com ele mais tarde.]
+u31102	[Falar com Carth.]
+u31103	[Mesmo tendo se juntado ao seu grupo, Jolee continua sendo um personagem um tanto misterioso. Talvez você devesse perguntar a ele por que escolheu vir com você.]
+u31104	[Você decide ignorar Jolee e seguir com sua busca por enquanto, embora talvez seja uma boa ideia falar com ele mais tarde.]
+u31105	[Falar com Jolee.]
+u31106	[Juhani parece tensa e desconfiada na sua presença. Talvez você possa fazê-la se sentir mais bem-vinda conversando com ela.]
+u31107	[Você decide ignorar Juhani e seguir com sua busca por enquanto, embora talvez queira falar com ela mais tarde.]
+u31108	[Falar com Juhani.]
+u31109	[Mission parece bem distante. Talvez você devesse conversar com ela.]
+u31110	[Você decide ignorar Mission e seguir com sua busca por enquanto, embora talvez queira falar com ela mais tarde.]
+u31111	[Falar com Mission.]
+u31112	Terentatek
+u31113	Variante de Roupa 1
+u31114	Variante de Roupa 7
+u31115	Variante de Roupa 8
+u31116	O nome de Galduran Calrissian virou um fardo depois que ele ficou infame por comandar uma rede de contrabando não autorizada no espaço Hutt. Por fim acuado, teve de penhorar até seus pertences pessoais para não ser o último Calrissian. O usuário deve ter investido pontos nas perícias Demolições e Segurança para obter os respectivos benefícios deste cinto.
+u31117	Guitarra Bith
+u31118	Clarinete Bith
+u31119	Trombone Bith
+u31120	Acordeão Bith
+u31121	Deflexão: Energia, 20pts\nDuração: 200 segundos,\nou o dano máximo absorvido\n\nEste é um modelo básico de escudo de energia, equipável na maioria dos droides. O consumo de energia é considerável, porém, e unidades como esta precisam ser substituídas com regularidade.
+u31122	Deflexão: Energia, 30pts\nDuração: 200 segundos,\nou o dano máximo absorvido\n\nEvolução do escudo de energia portátil básico, estas unidades são vendidas a empresas e governos que mantêm grandes forças permanentes de droides de combate. O consumo de energia é considerável, porém, e elas precisam ser substituídas com regularidade.
+u31123	Deflexão: Energia, 50pts\nDuração: 200 segundos,\nou o dano máximo absorvido\n\nEste item sofisticado foi projetado para droides de combate de alta qualidade e oferece proteção superior a qualquer droide com o software necessário para instalá-lo. O consumo de energia é considerável, porém, e ele precisa ser substituído com regularidade.
+u31124	Deflexão: Energia, Sônico, Frio, Calor, 20pts no total\nDuração: 200 segundos,\nou o dano máximo absorvido\n\nProjetados inicialmente para resistir às condições severas do chão de fábrica, estes escudos dão ao droide proteção básica contra uma ampla gama de efeitos. O consumo de energia é considerável, porém, e eles precisam ser substituídos com regularidade.
+u31125	Deflexão: Energia, Sônico, Frio, Calor, 30pts no total\nDuração: 200 segundos,\nou o dano máximo absorvido\n\nEsta unidade é uma modificação de mercado paralelo do escudo normalmente encontrado em droides de mineração de núcleo profundo. Oferece ampla proteção contra muitos efeitos, mas o consumo de energia é considerável e ela precisa ser substituída com regularidade.
+u31126	Deflexão: Energia, Sônico, Frio, Calor, 50pts no total\nDuração: 200 segundos,\nou o dano máximo absorvido\n\nEsta variante de escudo ambiental foi projetada para droides de combate de linha de frente. Oferece ampla proteção contra muitos efeitos, mas o consumo de energia é considerável e ela precisa ser substituída com regularidade.
+u31127	Máscara Sith
+u31128	Um medpac contém equipamento essencial para o tratamento de ferimentos. Eles não podem ser usados por droides. Medpacs básicos curam 10 pontos de vitalidade + modificador de Sabedoria + a perícia Tratar Ferimentos do usuário.
+u31129	Um medpac avançado contém um conjunto aprimorado de equipamentos para o tratamento de ferimentos. Eles não podem ser usados por droides. Medpacs avançados curam 20 pontos de vitalidade + modificador de Sabedoria + (2 x a perícia Tratar Ferimentos do usuário).
+u31130	Um pacote de suporte vital contém regeneradores dérmicos e outros equipamentos para o tratamento de ferimentos. Eles não podem ser usados por droides. Pacotes de suporte vital curam 30 pontos de vitalidade + modificador de Sabedoria + (3 x a perícia Tratar Ferimentos do usuário).
+u31131	Dano: Nenhum\nSecundário: Atordoamento por 9s\nÁrea de Efeito: 3,3m de raio\nResistência:\nCD20 anula o atordoamento\n\nEsta variante da mina atordoante é um aprimoramento do modelo básico. Células de energia maiores aumentam consideravelmente sua eficácia.
+u31132	Sabre de Luz de Bastila
+u31133	Sabre de Luz de Jedi Sombrio
+u31134	Sabre de Luz Duplo
+u31135	Sabre de Luz de Malak
+u31136	Este frasco de líquido verde e borbulhante é a única esperança de cura para quem foi infectado pela doença rakghoul.
+u31137	Cadáver Esquelético
+u31138	Início do Grupo
+u31139	Conversas do Grupo
+u31140	Dar XP de furtividade
+u31141	Fim da Presa
+u31142	Início Predador/Presa
+u31143	Você teve uma visão poderosa ao conhecer Bastila. A visão pode indicar que você tem uma forte ligação com a Força, mas Bastila relutou em especular sobre esses assuntos.
+u31144	Bendak morreu. Agora só falta voltar a Zax e receber a recompensa.
+u31145	Canderous Ordo, um hábil mercenário Mandaloriano, juntou-se a você. Mas você sabe pouco sobre ele.
+u31146	Canderous contou um pouco sobre si mesmo. Falou das grandes guerras e batalhas que seu povo travou no passado e de como foi reduzido a servir Davik num mundo esquecido. Pareceu se arrepender de ter dito qualquer coisa. Talvez você devesse falar com ele sobre isso de novo mais tarde.
+u31147	Canderous contou como é descer pela atmosfera num dos droides de guerra Basilisk dos Mandalorianos. Pelo que ele disse, devem ter sido armas temíveis. Ele provavelmente contaria mais histórias se você falasse com ele depois.
+u31148	Você ouviu o relato de Canderous sobre seu encontro num campo de asteroides na Orla Exterior, mas não sabe o que pensar dele. Talvez conversar mais com ele deixe as coisas mais claras.
+u31149	Canderous contou das honras que conquistou liderando uma unidade na batalha de Althir. Parece que ele era um grande guerreiro naquela época. Você provavelmente ouviria mais se perguntasse de novo mais tarde.
+u31150	Você ouviu de Canderous como os Mandalorianos começaram a guerra contra a República e o sucesso que tiveram no início. Se falasse com ele mais tarde, ele talvez contasse como a maré virou depois.
+u31151	Canderous descreveu o fim das Guerras Mandalorianas. Parecia admirar muito Revan. Talvez você possa perguntar a ele sobre isso mais tarde.
+u31152	Canderous descreveu o fim das Guerras Mandalorianas. Parecia admirar muito você. Talvez ele possa contar mais depois.
+u31153	Canderous contou como Revan e suas forças destruíram o armamento dos Mandalorianos e os exilaram, espalhando-os pela Orla Exterior. Ele acha que agora, com você, talvez encontre oponentes dignos mais uma vez. Você poderia tentar conversar mais com ele depois.
+u31154	Você teve um momento mais pessoal com Canderous. Ele falava do trabalho para Davik e comentou que parece ter mudado em relação ao guerreiro que foi um dia. Pode ser que o tempo dos Mandalorianos tenha mesmo passado e que Canderous precise encontrar outro sentido para a vida. Talvez você queira perguntar sobre isso mais tarde.
+u31155	Canderous disse que o tempo dos Mandalorianos passou e que os de seu povo não têm mais lugar na galáxia. Ele não sabe o que o futuro lhe reserva, mas acha que talvez descubra quando sua jornada com você terminar.
+u31156	O encontro com Jagi afetou Canderous de maneira estranha. Ele provavelmente precisa de tempo para pensar nisso e no que significa para ele.
+u31157	Canderous disse que ficará ao seu lado, não importa o caminho que você siga nem os inimigos que enfrente.
+u31158	Você abriu as portas do hangar da Leviathan, mas sente a presença de Darth Malak se aproximando cada vez mais. Agora precisa sair da nave antes que o Lorde Sombrio chegue.
+u31159	Zax esperava por você quando voltou. A vida de Dia era só negócio entre vocês.
+u31160	Dia morreu. Agora só falta voltar a Zax para receber a recompensa.
+u31161	Suprimentos Minguantes
+u31162	Zaalbar está preocupado com o estoque de comida de emergência no compartimento de carga da Ebon Hawk. A fixação natural do Wookiee por comida pode estar fazendo com que ele se preocupe sem motivo, mas, por garantia, você deveria verificar.
+u31163	Algo, ou talvez alguém, mexeu nos suprimentos de comida. Talvez valha a pena vasculhar a nave para tentar encontrar o culpado.
+u31164	O mistério dos suprimentos sumidos foi resolvido: uma garota estava escondida na nave e roubando comida. Claro, agora você precisa decidir o que fazer com essa clandestina...
+u31165	Para entrar na academia Sith em Dreshdae, você precisará ser aprovado por um dos Sith como um "aspirante" digno. Quem decide quais aspirantes passam é uma Mestra Sith Twi'lek chamada Yuthura Ban. Dizem que às vezes ela pode ser encontrada na cantina da colônia... vale a pena conferir lá.
+u31166	Você ouviu dizer que, quando um Sith aceita um aspirante como digno, entrega a ele um medalhão... que deve então ser apresentado a Yuthura Ban, a Mestra Sith que decide quais aspirantes entram na academia. Às vezes ela pode ser encontrada na cantina da colônia. Convém verificar se ela já voltou à cantina.
+u31167	Você recuperou os códigos de partida de que precisa para fugir de Taris. Agora só precisa levá-los de volta a Canderous Ordo na Cantina da Cidade Baixa.
+u31168	Você recuperou os códigos de partida de que precisa para fugir de Taris. Agora só precisa encontrar uma nave rápida para tirar você do planeta. Talvez alguém em uma das cantinas possa ajudar.
+u31169	Convidado para uma Festa
+u31170	Um dos Sith convidou você para uma festa. Segundo as indicações no seu datapad, eles vão se reunir num apartamento no lado leste da Cidade Alta Norte.
+u31171	O Conselho Jedi de Dantooine decidiu treinar você nos caminhos da antiga Ordem Jedi. Depois de muito treinamento inicial, sua primeira tarefa será aprender os preceitos do Código Jedi. Esse código é o caminho pelo qual todos os Jedi devem conduzir suas vidas.\n\nNão há emoção; há paz. Não há ignorância; há conhecimento. Não há paixão; há serenidade. Não há caos; há harmonia. Não há morte; há a Força.
+u31172	O Conselho Jedi disse que você será acompanhado por Juhani, uma jovem Jedi Cathar. Ela parece ainda perturbada por suas emoções. Talvez, com o tempo, você possa ajudá-la.
+u31173	Juhani pediu desculpas pela maneira como agiu com você. Parece ser muito dura consigo mesma por suas ações. Se conversar mais com ela, você pode descobrir mais sobre ela.
+u31174	Juhani contou que idolatrava os Jedi na juventude e sonhava em ser uma Jedi. Parece que ela realizou o seu desejo. Talvez conversar com ela mais tarde revele mais sobre o passado dela.
+u31175	Você ouviu de Juhani que seu povo era oprimido e marginalizado pela maioria humana. Parece que os Jedi foram os únicos a tratá-la com justiça, e talvez seja por isso que ela os admire tanto. Talvez, em pouco tempo, ela revele mais.

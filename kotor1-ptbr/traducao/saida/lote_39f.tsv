@@ -1,0 +1,98 @@
+u29023	[Computador] Invadir o computador. (<CUSTOM35> spike(s))
+u29024	[Computador] Desativar o sistema de segurança da base. (30 spike(s))
+u29025	[Computador] Reprogramar os droides sentinelas da sala de controle de fluxo para atacar tudo. (<CUSTOM34> spike(s))
+u29026	[Computador] Desativar os droides sentinelas da sala de controle de fluxo. (<CUSTOM33> spike(s))
+u29027	[Computador] Sobrecarregar o conduto de energia do alojamento leste. (<CUSTOM32> spike(s))
+u29028	[Computador] Sobrecarregar os condutos de controle de fluxo. (<CUSTOM32> spike(s))
+u29029	[Computador] Reprogramar os droides sentinelas da sala de desmontagem para atacar tudo. (<CUSTOM34> spike(s))
+u29030	[Computador] Desativar os droides sentinelas da sala de desmontagem. (<CUSTOM33> spike(s))
+u29031	[Computador] Sobrecarregar o conduto de energia do alojamento oeste. (<CUSTOM32> spike(s))
+u29032	Análise da Bomba d'Água
+u29033	Sobre o sistema instalado para fazer circular a água do oceano até os aquecedores térmicos:\n  Em que vocês estavam pensando?!? O que os levou a colocar aquele mecanismo de eclusa no único outro caminho para o lado norte da base?? Agora todo mundo precisa saber como fazer a água sair de uma sala e entrar na seguinte, em cada uma das três salas em sequência, sem inundar por acidente a sala em que está. Perdemos sete soldados só esta semana!\n  Da próxima vez que eu estiver lá, é bom você me mostrar como fazer isso direito! Não posso me dar ao luxo de perder mais ajudantes tentando chegar aos Selkath!
+u29034	Módulo de Dados
+u29035	Este é um módulo de dados criptografado recuperado dos restos de um droide da República.
+u29036	Estas parecem ser as anotações pessoais do Mestre Jedi Sombrio responsável pela base Sith em Manaan. Parece que os Sith vêm tentando atrair jovens Selkath impressionáveis para o Lado Sombrio.\n  Depois de ler os longos relatórios de progresso sobre o assunto, parece que o plano final era usar esses jovens Selkath para derrubar o governo atual e instalar um governo fantoche que os Sith dominariam.
+u29037	Porta d'Água
+u29038	Sala de Controle de Fluxo
+u29039	Alojamento Leste
+u29040	Sala Médica
+u29041	Sala de Análise de Informações
+u29042	Alojamento Oeste
+u29043	Sala de Desmontagem
+u29044	Sala de Computadores Sul
+u29045	Sala de Estar Oeste
+u29046	Sala de Diagnóstico
+u29047	Dormitório
+u29048	Sala de Computadores Norte
+u29049	Bolsa Caída
+u29050	Mesa
+u29051	Controle da Porta
+u29052	Controle de Fluxo
+u29053	Nó Mestre
+u29054	Duto de Vapor
+u29055	man27_waterlvl01
+u29056	Duto de Vapor 1
+u29057	Duto de Vapor 2
+u29058	Duto de Vapor 3
+u29059	Duto de Vapor 4
+u29060	Duto de Vapor 5
+u29061	Duto de Vapor 6
+u29062	Duto de Vapor 7
+u29063	Shasa Inicia
+u29064	Mestre Inicia
+u29065	POST_man27_seljed6
+u29066	[FALHA] ERRO DO SISTEMA\nCONEXÃO DO CABO DANIFICADA\nSPIKES REJEITADOS
+u29067	[SUCESSO] ESCUDO DO DROIDE SENTINELA DESATIVADO\nMUDANDO PARA CÂMERA DE SEGURANÇA
+u29068	[Computador] Acessar remotamente a maquinaria de colheita de kolto. (50 spike(s))
+u29069	[Computador] Reprogramar os droides de patrulha para atacar tudo. (<CUSTOM34> spike(s))
+u29070	[Computador] Desativar o escudo do droide sentinela pesado. (<CUSTOM33> spike(s))
+u29071	[Computador] Desativar as torres sentinelas. (<CUSTOM33> spike(s))
+u29072	[Computador] Liberar gás no depósito oeste. (<CUSTOM32> spike(s))
+u29073	[Computador] Liberar gás no depósito central. (<CUSTOM32> spike(s))
+u29074	[Este submersível pode ser usado para subir até Ahto City.]
+u29075	Droide de Patrulha Defeituoso
+u29076	Droide Sentinela Pesado
+u29077	Torre Sentinela
+u29078	Memorando do Cientista
+u29079	Por causa daqueles tubarões firaxan lá fora, consegui improvisar uma coisinha em uma das salas de trabalho. É um emissor sônico que deve afugentá-los. O som parece funcionar muito melhor debaixo d'água do que no ar e, se você o fixar do lado de fora de um traje ambiental, é só apertar o botão toda vez que eles chegarem perto e não terá problemas.\n  Então eu só estava me perguntando... quando é que eu vou receber aquele aumento?\n                      -- Caal Jordan
+u29080	Partes de Corpos
+u29081	Os restos mutilados e ensanguentados de humanos, Twi'leks e espécies menos identificáveis.
+u29082	Esta é uma variante de um traje ambiental de modelo padrão, usado para proteger quem o veste de condições ambientais hostis. Neste caso, ele foi modificado especificamente para suportar enormes pressões submarinas.
+u29083	Emissor Sônico
+u29084	Este dispositivo emite um poderoso pulso sônico, útil para afugentar ou atordoar a fauna selvagem. Normalmente tem alcance extremamente limitado, mas debaixo d'água o sinal percorre uma distância considerável. Mostrou-se bastante letal para várias espécies de tubarões firaxan.
+u29085	man28a_sel1
+u29086	man28a_sel2
+u29087	Armário Choramingando
+u29088	Cercado das Sentinelas
+u29089	gas1
+u29090	gas2
+u29091	POST_man28_shield
+u29092	Baia de Submersíveis
+u29093	Controle de Segurança
+u29094	Depósito de Trajes Ambientais
+u29095	28bstrig
+u29096	28bwtrig
+u29097	Para a Estação Hrakert
+u29098	Cilindro Químico
+u29099	Um cilindro contendo uma substância química tóxica para tubarões firaxan.
+u29100	Para o Fundo do Mar
+u29101	Para o Fundo do Mar
+u29102	demo_trig_sm
+u29103	man28d_death
+u29104	Para o Controle do Kolto
+u29105	Zaalbar é são ou louco?
+u29106	Louco.
+u29107	São
+u29108	Jedi Cativo
+u29109	Star Forge - Convés 1
+u29110	Seu tempo acabou, Jedi. Esta é a era de Lorde Malak e dos Sith!
+u29111	Lembre-se disto ao cair sob a lâmina do meu sabre de luz!
+u29112	Ah... mais vítimas para abatermos.
+u29113	Não queremos que os Sith cortem nossa rota de fuga. Vamos ficar aqui e manter esta baia de atracação. Você entre e encontre Malak!
+u29114	Não queremos que os Sith cortem nossa rota de fuga. Vamos ficar aqui e manter esta baia de atracação. Você entre e encontre Bastila!
+u29115	Você conseguiu! Vários Jedi já seguiram para dentro da Star Forge. Temos que atacar enquanto ainda temos o elemento surpresa!
+u29116	Temos que encontrar Malak! Uma vitória da frota da República não significará nada se o Lorde Sombrio escapar.
+u29117	Se não impedirmos Bastila de usar a Meditação de Batalha dela, toda a frota da República será aniquilada!
+u29118	Vamos, antes que eles...
+u29119	Nós cuidamos desses Sith - você entra na Star Forge e encontra Malak!
+u29120	Nós cuidamos desses Sith - você entra na Star Forge e encontra Bastila! Rápido!

@@ -1,0 +1,250 @@
+u02666	Mantenha-se em movimento para evitar o fogo de shoota e rokkit e use seus ataques mais pesados para eliminar os Big Shoota Nobz.
+u02667	Os Chaos Space Marines têm uma camada de armadura regenerativa, assim como Titus. Se você permitir que busquem cobertura, eles se recuperarão e voltarão à batalha tão fortes quanto antes.
+u02668	Os Weirdboyz erguem poderosos escudos psíquicos que os tornam altamente resistentes a ataques à distância.
+u02669	Abrir Conduto
+u02670	Fechar Conduto
+u02671	Use combos ou granadas para atordoar oponentes de elite.
+u02672	Encadeie %ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE_HEAVY% para realizar um Atordoamento Pesado.
+u02673	Use %FURY_MODE% para entrar no Modo Fúria.
+u02674	Use %ABILITY_MELEE_HEAVY% para atordoar um oponente.
+u02675	Combos da Combat Knife
+u02676	Encadeie ataques corpo a corpo para aumentar o dano e executar golpes especiais.\n\n%ABILITY_MELEE% %ABILITY_MELEE_HEAVY% para Chute\n%ABILITY_MELEE% %ABILITY_MELEE% para Corte Pesado - %ABILITY_MELEE% %ABILITY_MELEE% %ABILITY_MELEE% para Estocada Pesada\n\nUma lista completa de golpes corpo a corpo está disponível no Menu de Pausa.
+u02677	Agora você ganha Fúria toda vez que causa dano a um inimigo.\n\nQuando o Medidor de Fúria estiver cheio, use %FURY_MODE% para entrar no Modo Fúria.\nTodos os seus ataques corpo a corpo são aprimorados e você recupera Vida.\n\nO Modo Fúria esgota o Medidor de Fúria e termina quando o medidor esvazia.
+u02678	Agora a Fúria também permite entrar no Modo Atirador. O tempo desacelera, permitindo que você coloque tiros com precisão letal.\nUse %FURY_MODE% para entrar no Modo Fúria e depois %AIM_MODE% para entrar no Modo Atirador.\nO Modo Atirador termina quando o Medidor de Fúria esvazia ou quando você solta %AIM_MODE%.\nO Modo Atirador não afeta armas de torreta.
+u02679	Use %AIM_MODE% para entrar no Modo Atirador.
+u02680	%1PAGE%/%2PAGES%
+u02681	This is a placeholder Challenges screen tooltip.
+u02682	%2WARGEAR% e + %1XP% XP
+u02683	Grevas
+u02684	Ombreiras
+u02685	Braçadeiras, Grevas
+u02686	Peitoral, Mochila
+u02687	Braçadeiras
+u02688	ANIQUILAÇÃO (XP/MIN)
+u02689	TOMAR TERRENO (XP/MIN)
+u02690	Caos Padrão
+u02691	Warhammer 40,000: Space Marine
+u02692	Controles de Combate
+u02693	Corte
+u02694	Dano leve + ganho de Fúria
+u02695	Corte Pesado
+u02696	Dano médio + ganho de Fúria
+u02697	Revés
+u02698	Atordoamento/interrupção leve (alvo único)
+u02699	Chute
+u02700	Atordoamento médio (cunha)
+u02701	Estocada Pesada
+u02702	Dano pesado
+u02703	Golpe de Revés
+u02704	Dano médio-pesado + ganho de Fúria
+u02705	Corte Poderoso
+u02706	Sacar
+u02707	EQUIPAMENTO
+u02708	SELECIONE A PEÇA DE ARMADURA
+u02709	Mouse 1
+u02710	Mouse 2
+u02711	Mouse 3
+u02712	Mouse 4
+u02713	Mouse 5
+u02714	F%1FUNCTION%
+u02715	Backspace
+u02716	Tab
+u02717	Num Enter
+u02718	Enter
+u02719	Shift
+u02720	Ctrl
+u02721	Alt
+u02722	Pause
+u02723	Caps Lock
+u02724	Esc
+u02725	Espaço
+u02726	Pg. Up
+u02727	Pg. Down
+u02728	End
+u02729	Home
+u02730	Esquerda
+u02731	Cima
+u02732	Direita
+u02733	Baixo
+u02734	Prt Scr
+u02735	Insert
+u02736	Delete
+u02737	Numpad %1DIGIT%
+u02738	Num Lock
+u02739	Scroll Lock
+u02740	Shift Esq.
+u02741	Shift Dir.
+u02742	Ctrl Esq.
+u02743	Ctrl Dir.
+u02744	Alt Esq.
+u02745	Alt Dir.
+u02746	Fechar Console
+u02747	+
+u02748	Sgt. Midas
+u02749	Cinemáticas - Parte 1
+u02750	Parte 1
+u02751	Cinemática da Fuga do Canhão
+u02752	[dev] S05 - Onto Train
+u02753	[dev] S04 - Retake Gun
+u02754	[dev] S06 - Train Crash
+u02755	Inserir Fonte de Energia
+u02756	[dev] S08: Before Inquisitor
+u02757	[dev] S17: Insert Power Source
+u02758	[dev] S02: Warboss Intro
+u02759	Cinemáticas - Partes 2 e 4
+u02760	Partes 2 e 4
+u02761	[dev] S12: Rok Fall
+u02762	[dev] S12: Inq Weapon
+u02763	[dev] S20: Leandros Question
+u02764	[dev] S24: Titan Fire
+u02765	Parte 5
+u02766	[dev] S27: To Spire
+u02767	Cinemáticas - Parte 5
+u02768	ESCOLHA O EQUIPAMENTO
+u02769	Gamepad Lig./Desl.
+u02770	METÁLICOS
+u02771	Cobre Oxidado
+u02772	Verde Camuflagem
+u02773	Cota de Malha
+u02774	Tinta Verde Escura
+u02775	Pedra Dheneb
+u02776	Bronze Anão
+u02777	Laranja Flamejante
+u02778	Verde Goblin
+u02779	Azul Gelo
+u02780	Verde Knarloc
+u02781	Tinta Vermelha
+u02782	Carne Podre
+u02783	Cinza Sombra
+u02784	Rosa Tentáculo
+u02785	Flawless Host
+u02786	Red Corsairs
+u02787	The Faithless
+u02788	Thousand Sons
+u02789	0 - IX horas antes
+u02790	part_00
+u02791	Assumir a torreta
+u02792	Pegar Selo de Pureza
+u02793	VER PERFIL
+u02794	Suavização do Mouse
+u02795	[dev] S09: Power Core
+u02796	Convidar para a Party Xbox LIVE
+u02797	Versão %1MAJOR%.%2MINOR%.%3OTHER%
+u02798	Pressione %ABILITY_CONTEXTINTERACT% para girar a torreta.
+u02799	Angels of Redemption - Invertido
+u02800	[dev] S29: CL Intro
+u02801	VIDA
+u02802	Você não está conectado à sua conta da PlayStation®Network no momento.   Não será possível ganhar troféus nem salvar o progresso do jogo.  Deseja entrar agora?
+u02803	Nenhuma conexão de rede detectada.  É preciso estar conectado à sua conta da PlayStation®Network para acessar os recursos de jogo online.
+u02804	O serviço online está desativado na sua conta da PlayStation®Network devido às restrições do controle dos pais.
+u02805	É preciso estar conectado à PlayStation®Network para acessar os recursos de jogo online.
+u02806	Estatísticas e Créditos
+u02807	É preciso estar conectado à sua conta da PlayStation®Network para acessar este recurso.
+u02808	O chat está desativado na sua conta da PlayStation®Network devido às restrições de chat.
+u02809	Vamos jogar Warhammer 40,000: Space Marine!
+u02810	Auto-salvamento
+u02811	Capítulo: %1CHAPTER%\nDificuldade: %2DIFFICULTY%
+u02812	Conjunto de Troféus de Warhammer 40,000: Space Marine
+u02813	Há apenas a guerra...
+u02814	Coleção de Troféus Completa
+u02815	Obtenha todos os troféus de Warhammer 40,000: Space Marine.
+u02816	Salvando conteúdo. Não desligue o sistema.
+u02817	Angels Sanguine - Monocromático 1
+u02818	Angels Sanguine - Monocromático 2
+u02819	Black Templars - Branco
+u02820	Blood Angels - Branco
+u02821	Blood Ravens - Monocromático 1
+u02822	Blood Ravens - Monocromático 2
+u02823	Brazen Claws - Preto
+u02824	Brazen Claws - Branco
+u02825	Dark Angels - Preto
+u02826	Dark Hunters - Preto
+u02827	Dark Sons - Preto
+u02828	Dark Sons - Branco
+u02829	Imperial Fists - Alt.
+u02830	Iron Hands - Preto
+u02831	Knights of Gryphonne - Branco
+u02832	Marauders - Monocromático 1
+u02833	Marauders - Monocromático 2
+u02834	Novamarines - Invertido
+u02835	Omega Marines - Preto
+u02836	Raven Guard - Preto
+u02837	Red Scorpions - Monocromático 1
+u02838	Red Scorpions - Monocromático 2
+u02839	Red Templars - Preto
+u02840	Relictors - Preto
+u02841	Revilers - Monocromático 1
+u02842	Revilers - Monocromático 2
+u02843	Salamanders - Preto
+u02844	Sons of Medusa - Preto
+u02845	Space Wolves - Branco
+u02846	Storm Giants - Preto
+u02847	Storm Giants - Branco
+u02848	Storm Lords - Monocromático 1
+u02849	Storm Lords - Monocromático 2
+u02850	Taurans - Branco
+u02851	Ultramarines - Preto
+u02852	White Scars - Monocromático 1
+u02853	White Scars - Monocromático 2
+u02854	Confirmar
+u02855	Deseja sair do jogo?
+u02856	SAIR
+u02857	Chosen of Nemeroth
+u02858	PRESSIONE QUALQUER TECLA
+u02859	Correr
+u02860	Alternar Zoom
+u02861	Troque de arma com %ABILITY_SET_RANGED_FIRST%, %ABILITY_SET_RANGED_SECOND%, %ABILITY_SET_RANGED_THIRD%, %ABILITY_SET_RANGED_FOURTH%.
+u02862	Party Xbox LIVE
+u02863	Sem Emblema
+u02864	A Chainsword Mk XI Hell's Teeth é a arma de combate corpo a corpo preferida dos Space Marines, combinando poder aterrorizante e grande velocidade. Sua silhueta é um símbolo dos maiores guerreiros do Imperium.\n\nToque %ABILITY_MELEE% para Golpe Leve  -  Segure %ABILITY_MELEE% para Golpe Pesado
+u02865	Chainsword Desbloqueada
+u02866	Caveira e Louros - Preto
+u02867	Caveira e Louros - Branco
+u02868	Águia Dupla - Preto
+u02869	Águia Dupla - Branco
+u02870	Iron Halo - Preto
+u02871	Iron Halo - Branco
+u02872	Estrela - Preto
+u02873	Estrela - Branco
+u02874	Martelos Cruzados - Preto
+u02875	Martelos Cruzados - Branco
+u02876	Piloto
+u02877	Valkyrie Três
+u02878	Valkyrie Sete
+u02879	Valkyrie Seis
+u02880	Dano pesado + ganho de Fúria
+u02881	Ombrada
+u02882	Atordoamento pesado (cunha larga)
+u02883	Pisão
+u02884	Atordoamento superpesado (radial)
+u02885	Talho
+u02886	TOMAR TERRENO
+u02887	ANIQUILAÇÃO
+u02888	Recupere um pouco de Vida a cada golpe com a Power Sword.
+u02889	Zelo do Mestre da Power Sword
+u02890	TECLADO / MOUSE
+u02891	Ajuste as teclas do teclado e do mouse
+u02892	LIMPAR TECLA
+u02893	EDITAR TECLA
+u02894	Layout de Analógicos 1
+u02895	Layout de Analógicos 2
+u02896	Layout de Botões 1
+u02897	Layout de Botões 2
+u02898	Layout de Botões 3
+u02899	Não há jogadores suficientes para iniciar uma partida. Tente buscar novamente.
+u02900	Jogadores insuficientes.
+u02901	Este equipamento está disponível para compra na loja Steam.
+u02902	Golpe com Salto
+u02903	Pancada Superior
+u02904	Atordoamento superpesado (radial)
+u02905	Golpe Amplo
+u02906	Golpe Amplo Pesado
+u02907	Golpe Amplo Superpesado
+u02908	Dano muito pesado + ganho de Fúria
+u02909	Pancada de Martelo
+u02910	[dev] S03: At Bunker
+u02911	Golpe Atordoante
+u02912	[dev] S04: Inner Wall
+u02913	Pancada Trovejante
+u02914	Dano muito pesado e atordoamento (radial)
+u02915	%ABILITY_MELEE%

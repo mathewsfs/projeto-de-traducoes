@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=KOTOR 1 pt-BR - Instalar
+Comment=Instala a tradução pt-BR do Star Wars: Knights of the Old Republic
+Exec=kotor1-ptbr instalar --janela
+Icon=applications-games
+Terminal=false

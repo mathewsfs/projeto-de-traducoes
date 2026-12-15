@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Space Marine pt-BR - Instalar
+Comment=Instala a tradução pt-BR do Warhammer 40,000: Space Marine
+Exec=spacemarine-ptbr instalar --janela
+Icon=steam_icon_55150
+Terminal=false

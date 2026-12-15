@@ -1,0 +1,153 @@
+u33809	O ícone vermelho no topo da tela indica que você se inclinou para o Lado Sombrio.
+u33810	O ícone azul no topo da tela indica que você se inclinou para o Lado da Luz.
+u33811	O ícone azul de 'adição' no topo da tela indica que você ganhou um item.
+u33812	O ícone azul de 'subtração' no topo da tela indica que você perdeu um item.
+u33813	Mostrar
+u33814	Você precisa informar um nome.
+u33815	Seu nome pode ter no máximo 16 caracteres.
+u33816	+ especialização em arma <CUSTOM0>
+u33817	Ebon Hawk - Torreta
+u33818	Painel
+u33819	Centralizar Câmera DESLIGADO
+u33820	Terantanak
+u33821	Ataque 1 - Não traduzir este texto
+u33822	Grunhido de Dor 1
+u33823	Selecionado - Não traduzir este texto
+u33824	Ocultar Não Equipáveis DESLIGADO
+u33825	+ mod. de Destreza <CUSTOM0>
+u33826	O membro do grupo selecionado não pode entrar no grupo no momento.
+u33827	Parece muito fácil. O que você não está me contando?
+u33828	Há uma ameaça a mais. Os Sand People consideram os banthas sagrados. Tentar alimentar o rebanho nesta área provavelmente levará a um ataque.
+u33829	Estamos longe das tribos enfraquecidas perto de Anchorhead. Os Sand People desta região são fortes, ferozes e não pensarão duas vezes antes de matar você. Tenha cuidado.
+u33830	Tenho uma aliança com os Sand People.
+u33831	Você deve estar falando da tribo que tem atacado a Czerka Corporation. Estamos longe dessa região. Este grupo não respeitará essa aliança.
+u33832	Eles nunca representaram uma ameaça real para mim.
+u33833	Você deve estar falando da tribo que tem atacado a Czerka Corporation. Este grupo está acostumado ao deserto profundo. Parecem ser muito mais perigosos.
+u33834	Mais Sand People? Já lidei com a espécie deles antes.
+u33835	Se fosse tão simples assim, você mesmo já teria feito.
+u33836	Crítico x<CUSTOM0> para
+u33837	+ base <CUSTOM0>
+u33838	+ mod. <CUSTOM0>
+u33839	Acerto Automático!
+u33840	Erro Automático!
+u33841	Aposta
+u33842	Fim da Rodada de Combate
+u33843	Rodada de Combate
+u33844	Inimigo Avistado
+u33845	Membro do Grupo Caído
+u33846	Menu de Ações Horizontal Usado
+u33847	Menu de Ações Vertical Usado
+u33848	Você não pode entrar na Ebon Hawk durante o combate.
+u33849	Avistado
+u33850	Modo Solo\nBotão BACK para cancelar
+u33851	Você não pode cancelar nesta tela no momento. Aceite a composição de grupo exigida.
+u33852	Este personagem precisa ser membro do seu grupo no momento.
+u33853	Há novo conteúdo para download. Vá em Opções para baixar.
+u33854	<CUSTOM0> teve o atributo <CUSTOM1> reduzido em <CUSTOM2> por <CUSTOM3> segundos
+u33855	O personagem selecionado não pode usar o item nesta rodada de combate. Cada membro do grupo só pode usar um item por rodada durante o combate.
+u33856	[Você começa pela cabeça do droide, removendo-a e guardando-a na mochila. Uma descarga de energia percorre as partes restantes.]
+u33857	Defletido!
+u33858	Você não está em condições de conversar. Adeus.
+u33859	[Você se afasta. O droide parece sofrer algum tipo de trauma interno adicional.]
+u33860	Spikes de Computador
+u33861	Peças de Reparo
+u33862	Detalhe da Deflexão: <CUSTOM0> deflete projétil com <CUSTOM1> = <CUSTOM2> vs. ataque <CUSTOM3>
+u33863	+ bônus de ataque base <CUSTOM0>
+u33864	+ penalidade de armadura <CUSTOM0>
+u33865	Devolvido!
+u33866	Alvo Muito Perto
+u33867	A jaula está trancada com um estranho mecanismo. Provavelmente você precisará de uma chave especial.
+u33868	Sair agora será considerado desistência. Você realmente quer sair?
+u33869	Tem certeza de que quer desistir da partida?
+u33870	Sopro de Fogo
+u33871	+ penalidade de debilitação <CUSTOM0>
+u33872	Porta 1 do Mundo Desconhecido
+u33873	Uivo Sônico
+u33874	Você pode usar <xbutton> para executar uma ação no lugar de <abutton>. Assim, em vez de executar a ação na hora, você a coloca na sua fila de ações.
+u33875	Você pode usar <ybutton> para editar sua fila de ações. Ao pressionar <ybutton>, a ação mais à esquerda da fila será apagada.
+u33876	Vigor <CUSTOM0>
+u33877	Resistência Wookiee <CUSTOM0>
+u33878	Batalha na Arena - CORTADO
+u33879	Entrada Adicionada ao Diário
+u33880	Créditos Recebidos: <CUSTOM0>
+u33881	Pontos de Experiência (XP) Recebidos: <CUSTOM0>
+u33882	XP de Furtividade Recebido: <CUSTOM0>
+u33883	Pontos do Lado Sombrio Ganhos
+u33884	Pontos do Lado da Luz Ganhos
+u33885	Item(ns) Recebidos
+u33886	Item(ns) Perdidos
+u33887	Taris - Apartamentos do Norte
+u33888	LIGADO: O jogo pausa no fim de cada rodada de combate.\n\nDESLIGADO: O jogo não pausa no fim de cada rodada de combate. (Combate em Tempo Real)
+u33889	LIGADO: O jogo pausa sempre que um novo inimigo é avistado.\n\nDESLIGADO: O jogo não pausa quando inimigos são avistados.
+u33890	LIGADO: O jogo pausa sempre que um membro do grupo chega a 0 Pontos de Vitalidade.\n\nDESLIGADO: O jogo não pausa quando membros do grupo chegam a 0 Pontos de Vitalidade.
+u33891	LIGADO: Em combate, o jogo pausa cada vez que você percorre o Menu de Ações na horizontal.\n\nDESLIGADO: O jogo não pausa ao percorrer o Menu de Ações na horizontal.
+u33892	LIGADO: Em combate, o jogo pausa cada vez que você percorre o Menu de Ações na vertical.\n\nDESLIGADO: O jogo não pausa ao percorrer o Menu de Ações na vertical.
+u33893	Resumo de Status
+u33894	LIGADO: Sempre que um ícone de retorno aparecer, uma janela com um resumo de status também aparecerá. Ela traz detalhes sobre o ícone, como quantos créditos ou Pontos de Experiência (XP) foram ganhos.\n\nDESLIGADO: As janelas de resumo de status não aparecem quando os ícones de retorno aparecem.
+u33895	Inverter Eixo Y dos Minijogos
+u33896	LIGADO: Empurre o analógico para cima para girar a visão para baixo.\n\nDESLIGADO: Empurre o analógico para cima para girar a visão para cima.
+u33897	Ícones azuis representam poderes da Força que você usa em si mesmo ou no seu grupo. Eles não têm alvo.
+u33898	Ícones vermelhos representam poderes da Força que você usa contra seus inimigos. Todos eles exigem um alvo.
+u33899	Sempre que avistar um inimigo, pressione <abutton> uma vez para entrar no modo de combate. Isso trava a câmera no alvo selecionado e faz seu personagem atacar a cada rodada.
+u33900	Suas chances de acertar um alvo dependem das suas estatísticas e de rolagens de combate feitas nos bastidores. O combate não é afetado pela sua mira, pelos movimentos do seu personagem nem pelos movimentos do alvo.
+u33901	Lembre-se: pressione <abutton> UMA vez para engajar o inimigo. Você atacará o alvo automaticamente a cada rodada. Não precisa pressionar <abutton> de novo até escolher um novo alvo.
+u33902	Durante o combate, você pode usar o MENU DE AÇÕES para ativar itens, talentos e poderes da Força a cada rodada. Caso contrário, seu personagem fará automaticamente o ataque padrão a cada rodada.
+u33903	Pressionar <xbutton> executa ações de combate. Diferente de <abutton>, pressionar <xbutton> adiciona a ação a uma pilha de ações. Você pode pressionar <xbutton> várias vezes e adicionar várias ações à pilha, ou 'fila'. Elas serão executadas na ordem em que foram adicionadas.
+u33904	<ybutton> só deve ser usado em combate. Pressionar <ybutton> remove uma ação da sua fila de ações. Se houver várias ações na fila, <ybutton> remove a que foi adicionada por último.
+u33905	O jogo faz Salvamento Automático ao entrar numa transição de área, a menos que já tenha feito um nos últimos 15 minutos.
+u33906	Você não tem pontos de perícia suficientes para aumentar essa perícia.
+u33907	Tem certeza de que quer voltar ao esconderijo?
+u33908	Tem certeza de que quer voltar à Ebon Hawk?
+u33909	Tem certeza de que quer retornar ao local anterior?
+u33910	A alavanca está emperrada e não se move.
+u33911	Só o personagem principal pode escolher a perícia Persuasão.
+u33912	Só o personagem principal pode escolher este talento.
+u33913	Droides não podem distribuir pontos nesta perícia.
+u33914	Este é o punho da Lâmina Cerimonial de Bacca. A arma foi danificada pela arrogância do Chefe Rothrrrawr. Ele subestimou uma criatura das Shadowlands (mais tarde chamada de Grande Fera) e perdeu a lâmina cravada no couro dela. O punho permaneceu em sua corte, passando para outros chefes.
+u33915	Sombrio
+u33916	MODO DE COMBATE ativado. <bbutton> para desativar.
+u33917	Jogador em movimento. Cancelando ações de combate.
+u33918	Aproximando-se do alcance de ataque.
+u33919	MODO DE COMBATE já ativado.
+u33920	Novo Alvo Selecionado
+u33921	LIGADO: Sempre que você usar os gatilhos para trocar de alvo em combate, o jogo pausa automaticamente.\n\nDESLIGADO: O jogo não pausa automaticamente ao trocar de alvo em combate.
+u33922	Alvo Alterado
+u33923	Menu Usado
+u33924	Movimento em Combate
+u33925	LIGADO: Você pode mover o personagem durante o modo de combate.\n\nDESLIGADO: O controle do movimento do personagem fica desativado durante o modo de combate.\n
+u33926	Você não pode equipar itens pela tela INVENTÁRIO. Mude para a tela EQUIPAMENTO para fazer isso.
+u33927	Este não é um item utilizável nem equipável.
+u33928	Talento
+u33929	Poder
+u33930	Adicionar este aprimoramento impedirá que o personagem que usava este item o equipe de novo, pois ele não tem o talento adequado.
+u33931	O número máximo de jogos salvos foi atingido. Apague ou sobrescreva jogos salvos existentes.
+u33932	Você não tem jogos salvos.
+u33933	Carregando
+u33934	O jogo exige conteúdo baixado do Xbox Live que não está disponível: <CUSTOM0>
+u33935	Saúde Completa
+u33936	Este personagem não precisa usar um medpac, pois já está com a saúde completa.
+u33937	Yavin
+u33938	Estas coordenadas apontam para uma pequena estação espacial em órbita do gigante gasoso Yavin.
+u33939	Armadura Live 1
+u33940	Armadura Live 2
+u33941	Armadura Live 3
+u33942	Cinto Live 1
+u33943	Cinto Live 2
+u33944	Manoplas Live 1
+u33945	Manoplas Live 2
+u33946	Máscara Live 1
+u33947	Máscara Live 2
+u33948	Carabina Blaster Live
+u33949	Pistola Blaster Live
+u33950	Rifle Blaster Live
+u33951	Bowcaster Live
+u33952	Vibroespada Live 1
+u33953	Vibroespada Live 2
+u33954	Salvando
+u33955	Você escolheu todos os poderes disponíveis para este nível.
+u33956	Você escolheu todos os talentos disponíveis para este nível.
+u33957	<CUSTOM0> é imune ao medo
+u33958	Você conseguiu entrar no enclave, mas, sem alguém para traduzir, se comunicar com os Sand People seria inútil. Por sorte, você não chamou muita atenção e as torretas do lado de fora continuaram ignorando você quando saiu discretamente.
+u33959	Esta página lista as perícias do seu personagem. Cada perícia tem um número associado, o 'nível' da perícia, que determina o quanto o personagem é bom nela. Ao usar uma perícia para executar uma ação, o nível é comparado com uma Classe de Dificuldade (CD). Por exemplo, para abrir uma fechadura com CD 15, some seu nível em Segurança + modificador de Sabedoria + rolagem de d20. Se o total for 15 ou mais, a fechadura é aberta.
+u33960	Esta página lista seus talentos. Alguns talentos permitem usar itens especiais, como armadura pesada ou implantes. Outros modificam testes de resistência e testes de perícia durante o jogo. E alguns talentos (ATAQUE PODEROSO) são usados em combate. Veja a descrição para detalhes sobre um talento específico.
+u33961	Esta página lista seus poderes da Força. Usar um poder da Força exige Pontos de Força. Seu nível de Lado da Luz/Lado Sombrio afeta o custo em Pontos de Força de alguns poderes. Quanto mais você se desvia para o Lado Sombrio, mais caros ficam os poderes do Lado da Luz e mais baratos ficam os do Lado Sombrio, e vice-versa.

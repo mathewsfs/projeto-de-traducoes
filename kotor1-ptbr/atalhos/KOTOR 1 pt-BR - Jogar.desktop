@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=KOTOR 1 pt-BR - Jogar
+Comment=Abre o Star Wars: Knights of the Old Republic em tela cheia pelo gamescope
+Exec=kotor1-ptbr jogar --janela
+Icon=applications-games
+Terminal=false

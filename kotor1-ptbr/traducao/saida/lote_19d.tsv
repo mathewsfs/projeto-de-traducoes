@@ -1,0 +1,125 @@
+u14676	lev40_wpescape1
+u14677	lev40_wpescape2
+u14678	lev40_wpescape3
+u14679	lev40_wpescape4
+u14680	lev40_wpescape5
+u14681	lev40_wpescape6
+u14682	lev40_spmissioncs
+u14683	lev40_wpsptrl1
+u14684	lev40_wpsptrl2
+u14685	lev40_wptorturecs
+u14686	lev40_spzaalbarcell
+u14687	plev_wpnpcext
+u14688	lev40_wpjoleeout
+u14689	STATUS DO SISTEMA\nARSENAL TRANCADO\nDEPÓSITO TRANCADO\nPORTAS DA BAÍA DE ATRACAÇÃO LACRADAS
+u14690	[Falha]\nVIOLAÇÃO DE ACESSO!\nSÓ O COMPUTADOR DA PONTE PODE\nABRIR AS PORTAS DA BAÍA\n[CONTINUAR]
+u14691	[Sucesso]\nDEPÓSITO DESTRANCADO\nSTATUS DO SISTEMA PENDENTE\n[CONTINUAR]
+u14692	[Falha] CÓDIGO INVÁLIDO\nACESSO NEGADO\n[CONTINUAR]
+u14693	[Sucesso] ARSENAL DESTRANCADO\nSTATUS DO SISTEMA PENDENTE\n[CONTINUAR]
+u14694	STATUS DO SISTEMA\nARSENAL DESTRANCADO\nDEPÓSITO TRANCADO\nPORTAS DA BAÍA DE ATRACAÇÃO LACRADAS
+u14695	STATUS DO SISTEMA\nARSENAL TRANCADO\nDEPÓSITO DESTRANCADO\nPORTAS DA BAÍA DE ATRACAÇÃO LACRADAS
+u14696	STATUS DO SISTEMA\nARSENAL DESTRANCADO\nDEPÓSITO DESTRANCADO\nPORTAS DA BAÍA DE ATRACAÇÃO LACRADAS
+u14697	[Perícia de Computador] Abrir as portas da baía de atracação.
+u14698	[Perícia de Computador] Destrancar o depósito.
+u14699	[Perícia de Computador] Destrancar o arsenal.
+u14700	STATUS DO SISTEMA\nDROIDES DE SEGURANÇA DA PONTE ATIVOS\nTORRES DE ARMAS DA PONTE ATIVAS\nPORTAS DA BAÍA DE ATRACAÇÃO LACRADAS
+u14701	[Sucesso] \nCONTROLE DO SISTEMA ASSUMIDO\nALOJAMENTO PRINCIPAL DA GUARDA INUNDADO DE GÁS\nFORMAS DE VIDA INCAPACITADAS POR 60 SEGUNDOS\n[CONTINUAR]
+u14702	[Sucesso]\nARSENAL DESTRANCADO\nSTATUS DO SISTEMA PENDENTE\n[CONTINUAR]
+u14703	STATUS DO SISTEMA\nDROIDES DE SEGURANÇA DA PONTE INATIVOS\nTORRES DE ARMAS DA PONTE INATIVAS\nPORTAS DA BAÍA DE ATRACAÇÃO LACRADAS
+u14704	STATUS DO SISTEMA\nDROIDES DE SEGURANÇA DA PONTE ATIVOS\nTORRES DE ARMAS DA PONTE INATIVAS\nPORTAS DA BAÍA DE ATRACAÇÃO LACRADAS
+u14705	[Perícia de Computador] Invadir o sistema e inundar de gás o alojamento principal da guarda.
+u14706	[Perícia de Computador] Desativar as torres de armas da ponte.
+u14707	[Perícia de Computador] Desativar os droides de segurança da ponte.
+u14708	SISTEMA ATIVO\nSTATUS DO SISTEMA PENDENTE...\n
+u14709	STATUS DO SISTEMA\nROTA TRAÇADA\nDESTINO: STAR FORGE\nPORTAS DA BAÍA DE ATRACAÇÃO ABERTAS
+u14710	STATUS DO SISTEMA\nROTA TRAÇADA\nDESTINO: STAR FORGE\nPORTAS DA BAÍA DE ATRACAÇÃO LACRADAS\n
+u14711	[FALHA] ACESSO NEGADO!\nSPIKES REJEITADOS\nDESTINO NÃO PODE\nSER REPROGRAMADO\n
+u14712	PORTAS DA BAÍA DE ATRACAÇÃO ABERTAS\nAVISO: BAÍA DE ATRACAÇÃO INSEGURA!
+u14713	[Perícia de Computador] Invadir o sistema e programar novo destino. (10 spike(s))
+u14714	Abrir as portas da baía.
+u14715	Este droide inativo está aqui para reparos. Embora bem antigo, ainda parece totalmente funcional.
+u14716	[Falha] O novo programa não conseguiu iniciar!
+u14717	[Sucesso] Novo programa iniciado!
+u14718	Deixar o droide por enquanto.
+u14719	[Perícia de Droide] Reprogramar o droide para patrulhar os corredores e atacar qualquer Sith que ver.
+u14720	STATUS DO SISTEMA\nELEVADOR DA PONTE DESTRANCADO\nSISTEMAS DE SUPORTE DE VIDA ATIVOS
+u14721	STATUS DO SISTEMA\nELEVADOR DA PONTE TRANCADO\nSISTEMAS DE SUPORTE DE VIDA ATIVOS
+u14722	Guardas... zzzz... <ronco> socorro... guardas... <ronco>...
+u14723	Não atirem! Só os guardas estavam armados, eu não tenho arma nenhuma! Estou ferido! Eu me rendo! Eu me rendo!
+u14724	Sou o Major Hurka do Segundo Batalhão Sith. A maior parte da minha unidade foi sacrificada em nome de uma posição estratégica melhor na última batalha terrestre contra a República.
+u14725	Por sorte só meu braço foi ferido no ataque; ainda consegui fugir quando fomos dominados. Por ser oficial, fui trazido para cá, para a enfermaria, para tratamento.
+u14726	Claro que o Lorde Malak ordenou que qualquer soldado Sith alistado que fugisse da batalha fosse fuzilado por deserção. Sinto pena das minhas tropas, mas é preciso manter a disciplina.
+u14727	Socorro! Guardas! Os prisioneiros fugiram!
+u14728	Não precisa me matar! Só... só me dê uma injeção de kolto! Isso vai me apagar por horas! Por favor, não quero morrer assim, ferido e indefeso numa cama de hospital!
+u14729	Uau! Isso é coisa forte. Já estou... ficando... tonto...
+u14730	Vocês podem ter fugido da cela, mas nunca sairão do Leviathan. A sua nave está trancada na baía de atracação e só o computador principal da ponte pode abrir as portas da baía.
+u14731	Mas vocês nunca chegarão à ponte. Há segurança demais. Tem droides, soldados e torres de armas. Quem não estiver acompanhado de um oficial Sith será atacado assim que for visto!
+u14732	A menos que consigam respirar no espaço sideral. O único corredor da nave que leva à ponte passa direto pelo posto de segurança. Vocês não conseguirão.
+u14733	Por que eu iria querer ajudar você? Você é o inimigo!
+u14734	Não, não me torture! Farei o que você quiser!
+u14735	[Falha] Se eu ajudar você, o Almirante Karath me mata pessoalmente... depois de me torturar por dias! Acredite, tenho mais medo dele do que de você!
+u14736	[Sucesso] Se o Almirante Karath descobrir que ajudei você, estou morto... mas acho melhor do que você me matar agora. Só espero que ninguém nunca descubra o que fiz.
+u14737	Vou levar você além do posto de segurança da ponte, mas acho que o seu plano vai acabar matando nós dois!
+u14738	Pronto, digitei minha credencial de segurança. As portas estão destrancadas e você não precisa se preocupar com os droides nem com as torres de armas na sala seguinte.
+u14739	Mas na sala seguinte há meia dúzia de guardas. Não sei como você pretende passar por eles.
+u14740	Eu sabia que não se podia confiar em você! Guardas! Socorro! Os prisioneiros fugiram!
+u14741	Isto é loucura! Nunca vai dar certo! Os guardas vão me ver com você. Vão contar ao Almirante Karath que eu estava ajudando você. Ele vai mandar me esfolar vivo!
+u14742	Eu nunca devia ter concordado com isto! Você assinou minha sentença de morte!
+u14743	[Sucesso] Sim... somos amigos. Quero ajudar você. Venha, siga-me. Vou levar você além do posto de segurança.
+u14744	Pronto, aí está. Destranquei a porta e desativei os droides e as torres de armas e... hã... e... espere um pouco! O que está acontecendo aqui?
+u14745	Você usou algum truque mental Jedi em mim, não foi?
+u14746	A República é frouxa. Nem sequer tortura prisioneiros, quanto mais mata as próprias tropas. Por isso nós, Sith, estamos vencendo tantas batalhas.
+u14747	O medo do Lorde Malak mantém as tropas na linha. Facilita meu trabalho de oficial também. Ninguém jamais questiona as minhas ordens.
+u14748	Ferido ou não, você é um soldado Sith. Merece a morte!
+u14749	Se eu deixar você aqui, vai disparar o alarme assim que eu sair.
+u14750	Certo, vou usar o leito médico para aplicar uma injeção de kolto.
+u14751	Vou sair desta nave... e você vai me ajudar!
+u14752	Tem que haver outro jeito de chegar à ponte!
+u14753	Você é um oficial Sith. Poderia me levar além do posto de segurança.
+u14754	[Persuadir] Ótimo, que bom que você não vai falar. Agora tenho uma desculpa para torturar você!
+u14755	[Persuadir] Você não está em posição de me recusar.
+u14756	Isso não é da sua conta... já que vou matar você agora!
+u14757	Vou abrir caminho à bala. Vamos.
+u14758	Você pode nos levar além dos guardas. Vamos.
+u14759	[Dominar Mente] Não sou o inimigo. Sou seu amigo. Você quer me ajudar.
+u14760	Matar quem não segue ordens. Gosto dessa atitude.
+u14761	Como você pode matar suas próprias tropas? Você é um monstro!
+u14762	Carth... Carth....
+u14763	O Almirante, ele ainda está vivo!
+u14764	É hora de acabar com isso.
+u14765	Não, Carth, assim não! Não ceda ao ódio.
+u14766	Você não entende o que esse homem fez com a minha vida? Sabe a dor que ele me causou?
+u14767	Matá-lo não vai aliviar a dor, Carth. Não se torne aquilo que despreza.
+u14768	Carth... *tosse*... preciso lhe contar... *tosse* preciso lhe contar uma coisa... *tosse, tosse*... chegue mais perto....
+u14769	[Sussurro Ininteligível] Você não sabia, não é? *tosse* Ha-ha-ha.
+u14770	Lembre-se das minhas últimas palavras. *tosse* Lembre-se delas sempre que *tosse*... sempre que olhar para aqueles que você achava serem seus amigos!
+u14771	Ele se foi. Ele disse... não pode ser verdade, pode? Não. Não... não, não pode! Maldito seja, Saul! Maldito!
+u14772	Bastila, é verdade, não é? E... e você sabia! Você e todo aquele maldito Conselho Jedi. Vocês sabiam o tempo todo!
+u14773	Carth, não é o que você pensa. Não tínhamos outra escolha! Por favor, você não entende...
+u14774	Então me faça entender!
+u14775	Aqui não, Carth. Por favor... não há tempo. Malak está vindo. Este não é o lugar.
+u14776	Por favor, Carth, estou pedindo que confie em mim. Só mais um pouco.
+u14777	Eu confio em você, Bastila, mas assim que sairmos desta nave espero respostas!
+u14778	Claro, Carth. Assim que chegarmos à Ebon Hawk, explicarei tudo. Para vocês dois. Eu prometo.
+u14779	Muito engenhoso. Presumo que você teve alguma participação nisto; aprendeu bem as lições que lhe dei.
+u14780	A única coisa que você me ensinou foi traição e morte, Saul.
+u14781	Não seja tolo. Estou dando a você e aos seus companheiros uma chance de se render. Uma chance de viver. O próprio Darth Malak está a caminho e chegará a qualquer momento.
+u14782	Ele diz a verdade, Carth. Posso sentir a presença do Lorde Sombrio se aproximando.
+u14783	Malak vai destruir vocês, mas se largarem as armas agora, pedirei ao meu Mestre que seja misericordioso.
+u14784	Já vi misericórdia Sith suficiente!
+u14785	Você sempre gostou de fazer as coisas do jeito difícil. O Lorde Malak preferiria prisioneiros vivos, mas cadáveres terão de servir.
+u14786	Sem pressa, Carth. Faça-o sofrer pelo que ele fez a você!
+u14787	Pronto, ele está morto, sua família foi vingada. Podemos sair daqui agora?
+u14788	Esqueça, Carth. Seja o que for que ele disse, só queria magoar você.
+u14789	O que ele disse, Carth?
+u14790	Esqueça-o, Carth, temos de sair daqui antes que Malak chegue!
+u14791	Não, Carth, não ceda ao seu ódio!
+u14792	Fuzileiro Sith de Elite
+u14793	Velho Droide Mark II
+u14794	Oficial Sith Ferido
+u14795	Droide de Segurança
+u14796	Eclusa
+u14797	Porta de Segurança
+u14798	Painel de Computador
+u14799	Traje Espacial Danificado
+u14800	lev40_brdgcs

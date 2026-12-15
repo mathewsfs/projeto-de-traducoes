@@ -1,0 +1,75 @@
+u01027	Pré-requisitos: \nNível 4\n\nEste talento dá ao personagem um bônus de +3 em todas as jogadas de deflexão de disparos de blaster. Certos itens podem aplicar bônus ou penalidade a esta habilidade. Este talento substitui o bônus dado por Defesa Jedi.
+u01028	Pré-requisitos:\nAtaque base +3\n\nQuando ativado, este talento soma +2 à Defesa do personagem, dobra a recuperação de pontos de vitalidade e eleva a recuperação de Pontos de Força a 5% do total durante o combate. Um personagem no modo "Guarda Avançada" sofre -4 para acertar e não pode usar talentos ativados (Golpe Crítico, Ataque Poderoso, Saraivada).
+u01029	Pré-requisitos:\nNenhum\n\nEste talento reduz a penalidade de ataque de um personagem que empunha uma arma de lâmina dupla ou duas armas (uma em cada mão). As penalidades normais de -6 (mão principal)/-10 (mão secundária) são reduzidas em 0/4, para um total de -6/-6. Usar uma arma "balanceada" na mão secundária pode reduzir a penalidade em mais 2/0, para um total de -4/-6.
+u01030	Pré-requisitos:\nNenhum\n\nEste talento permite que o personagem use armadura pesada. Personagens sem este talento NÃO podem usar armadura pesada. Soldados recebem este talento de graça. Wookiees e droides não podem usar armaduras.
+u01031	Pré-requisitos:\nNenhum\n\nEste talento permite que o personagem use armadura leve. Personagens sem este talento NÃO podem usar armadura leve ou mais pesada. Soldados recebem este talento de graça. Wookiees e droides não podem usar armaduras.
+u01032	Pré-requisitos:\nNenhum\n\nEste talento permite que o personagem use armadura média. Personagens sem este talento NÃO podem usar armadura média ou mais pesada. Soldados recebem este talento de graça. Wookiees e droides não podem usar armaduras.
+u01033	Pré-requisitos:\nNenhum\n\nEste talento dá um bônus de +1 ponto de perícia em Demolições e em Furtividade.
+u01034	Pré-requisitos:\nNenhum\n\nEste talento dobra a margem de ameaça crítica dos ataques corpo a corpo (p. ex., se a arma precisa de 20 no dado, o acerto crítico ocorre com 19 ou 20). Se o ataque acerta, o alvo também fica atordoado por 6 segundos, a menos que passe em um teste de Fortitude com CD igual ao nível do atacante + o modificador de Força do atacante. Este talento aplica -5 à Defesa quando usado. Golpe Crítico só funciona com armas corpo a corpo.
+u01035	Pré-requisitos:\nNível 4\n\nEste talento reduz ainda mais a penalidade de ataque de um personagem que empunha uma arma de lâmina dupla ou duas armas (uma em cada mão). Ele reduz a penalidade de ataque em mais 2/2, para um total de -4 (mão principal)/-4 (mão secundária). Usar uma arma "balanceada" na mão secundária pode reduzir a penalidade em mais 2/0, para um total de -2/-4.
+u01036	Pré-requisitos:\nNenhum\n\nEste talento dá um bônus de +1 ponto de perícia em Persuasão, Percepção e Tratar Ferimentos.
+u01037	Pré-requisitos:\nNenhum\n\nEste talento permite que o personagem faça um ataque corpo a corpo extra durante a rodada. Os personagens sofrem -4 de Defesa enquanto usam este talento e por 3 segundos depois (ou seja, um ataque inimigo). Também sofrem uma penalidade de -4 em todos os ataques daquela rodada.
+u01038	Pré-requisitos:\nNenhum\n\nEste talento dá um bônus de +1 ponto de perícia em Reparo, Segurança e Uso de Computador.
+u01039	Pré-requisitos:\nNenhum\n\nEste talento dá um bônus de +1 em todos os testes de resistência, refletindo o excelente condicionamento físico do personagem.
+u01040	Pré-requisitos:\nNenhum\n\nEste talento permite usar implantes cibernéticos de nível um. Eles podem ser comprados em toda a galáxia e têm vários efeitos (modificar jogadas de ataque, valores de atributo etc.). Só um implante pode ser usado por vez. Batedores recebem este talento de graça no primeiro nível.
+u01041	Pré-requisitos: \nNível 4\n\nEste talento permite usar implantes cibernéticos de nível dois. Eles podem ser comprados em toda a galáxia e têm vários efeitos (modificar jogadas de ataque, valores de atributo etc.). Os implantes de nível dois são mais poderosos que os de nível um. Só um implante pode ser usado por vez. Batedores recebem este talento de graça no quarto nível.
+u01042	Pré-requisitos:\nNível 8\n\nEste talento permite usar implantes cibernéticos de nível três. Eles podem ser comprados em toda a galáxia e têm vários efeitos (modificar jogadas de ataque, valores de atributo etc.). Os implantes de nível três são muito mais poderosos que os de nível um ou dois. Só um implante pode ser usado por vez. Batedores recebem este talento de graça no oitavo nível.
+u01043	Pré-requisitos:\nNível 4\n\nUm personagem que usa Ataque Poderoso Aprimorado recebe +8 de dano no próximo ataque corpo a corpo, mas o ataque sofre uma penalidade de -3 para acertar. Serve para eliminar rapidamente grupos de oponentes fáceis de acertar.
+u01044	Pré-requisitos:\nNível 4\n\nUm personagem que usa Disparo Poderoso Aprimorado recebe +8 de dano no próximo ataque de blaster ou de míssil, mas o ataque sofre uma penalidade de -3 para acertar. Serve para eliminar rapidamente grupos de oponentes fáceis de acertar.
+u01045	Pré-requisitos:\nNível 4\n\nEste talento triplica a margem de ameaça crítica dos ataques corpo a corpo (p. ex., se a arma precisa de 20 no dado, o acerto crítico ocorre de 18 a 20). Se o ataque acerta, o alvo também fica atordoado por 6 segundos, a menos que passe em um teste de Fortitude com CD igual ao nível do atacante + o modificador de Força do atacante. Este talento aplica -5 à Defesa quando usado. Golpe Crítico Aprimorado só funciona com armas corpo a corpo.
+u01046	Pré-requisitos:\nNível 4\n\nEste talento triplica a margem de ameaça crítica dos ataques à distância (p. ex., se a arma precisa de 20 no dado, o acerto crítico ocorre de 18 a 20). Se o ataque acerta, o alvo também fica atordoado por 6 segundos, a menos que passe em um teste de Fortitude com CD igual ao nível do atacante + o modificador de Inteligência do atacante. Este talento aplica -5 à Defesa quando usado. Tiro de Precisão Aprimorado só funciona com armas de ataque à distância.
+u01047	Pré-requisitos:\nNível 4\n\nEste talento dá um bônus de +2 em todos os testes de resistência, refletindo o condicionamento físico extraordinário do personagem.
+u01048	Pré-requisitos:\nNível 8\n\nEste talento dá um bônus de +3 em todos os testes de resistência, refletindo o condicionamento físico quase perfeito do personagem.
+u01049	Pré-requisitos: \nNível 8\n\nEste talento dá ao personagem um bônus de +6 em todas as jogadas de deflexão de disparos de blaster. Certos itens podem aplicar bônus ou penalidade a esta habilidade. Este talento substitui o bônus dado por Defesa Jedi Avançada.
+u01050	Pré-requisitos:\nAtaque base +6\n\nQuando ativado, este talento soma +3 à Defesa do personagem, dobra a recuperação de pontos de vitalidade e eleva a recuperação de Pontos de Força a 5% do total durante o combate. Um personagem no modo "Guarda Mestre" sofre -3 para acertar e não pode usar talentos ativados (Golpe Crítico, Ataque Poderoso, Saraivada).
+u01051	Pré-requisitos:\nNível 8\n\nEste talento permite que o personagem faça um ataque extra com arma à distância durante a rodada. Os personagens sofrem -1 de Defesa enquanto usam este talento e por 3 segundos depois (ou seja, um ataque inimigo). Também sofrem uma penalidade de -1 em todos os ataques daquela rodada.
+u01052	Pré-requisitos:\nNenhum\n\nEste talento dá um bônus de +2 nas perícias Furtividade e Percepção.
+u01053	Pré-requisitos:\nNenhum\n\nAtaque Poderoso soma +5 de dano ao próximo ataque, mas também -3 para acertar. Serve para eliminar rapidamente grupos de oponentes fáceis de acertar. Só vale para armas corpo a corpo.
+u01054	Pré-requisitos:\nNenhum\n\nDisparo Poderoso soma +5 de dano ao próximo ataque, mas também -3 para acertar. Serve para eliminar rapidamente grupos de oponentes fáceis de acertar. Só vale para armas de ataque à distância.
+u01055	Pré-requisitos:\nNenhum\n\nEste talento permite que o personagem faça um ataque extra com arma à distância durante a rodada. Os personagens sofrem -4 de Defesa enquanto usam este talento e por 3 segundos depois (ou seja, um ataque inimigo). Também sofrem uma penalidade de -4 em todos os ataques daquela rodada.
+u01056	Pré-requisitos:\nNenhum\n\nEste talento dobra a margem de ameaça crítica dos ataques à distância (p. ex., se a arma precisa de 20 no dado, o acerto crítico ocorre com 19 ou 20). Se o ataque acerta, o alvo também fica atordoado por 6 segundos, a menos que passe em um teste de Fortitude com CD igual ao nível do atacante + o modificador de Inteligência do atacante. Este talento aplica -5 à Defesa quando usado. Tiro de Precisão só funciona com armas de ataque à distância.
+u01057	Pré-requisitos:\nNenhum\n\nSoma +1 de bônus de ataque com pistolas blaster.
+u01058	Pré-requisitos:\nNenhum\n\nSoma +1 de bônus de ataque com rifles blaster.
+u01059	Pré-requisitos:\nNenhum\n\nSoma +1 de bônus de ataque com granadas.
+u01060	Pré-requisitos:\nNenhum\n\nSoma +1 de bônus de ataque com armas pesadas.
+u01061	Pré-requisitos:\nSomente classes Jedi\n\nSoma +1 de bônus de ataque com sabres de luz.
+u01062	Pré-requisitos:\nNenhum\n\nSoma +1 de bônus de ataque com armas corpo a corpo.
+u01063	Pré-requisitos:\nNenhum\n\nSoma +1 de bônus de ataque com armas simples.
+u01064	Pré-requisitos:\nNenhum\n\nEste talento dá ao personagem treinamento básico no uso de armas do tipo pistola blaster padrão.
+u01065	Pré-requisitos:\nNenhum\n\nEste talento dá ao personagem treinamento básico no uso de armas do tipo rifle blaster.
+u01066	Pré-requisitos:\nNenhum\n\nEste talento dá ao personagem treinamento básico no uso de armas do tipo granada.
+u01067	Pré-requisitos:\nNenhum\n\nEste talento dá ao personagem treinamento básico no uso de armas pesadas, como blasters de repetição.
+u01068	Pré-requisitos:\nSomente classes Jedi\n\nEste talento dá ao personagem treinamento básico no uso de armas do tipo sabre de luz.
+u01069	Pré-requisitos:\nNenhum\n\nEste talento dá ao personagem treinamento básico no uso de armas corpo a corpo, como vibrolâminas e outros itens com ou sem energia.
+u01070	Pré-requisitos:\nNenhum\n\nEste talento dá ao personagem treinamento básico no uso de armas simples, como bastões atordoantes, cajados e espadas sem energia.
+u01071	Pré-requisitos:\nSoldado de Nível 4\n\nSoma +2 de bônus de dano com pistolas blaster.
+u01072	Pré-requisitos:\nSoldado de Nível 4\n\nSoma +2 de bônus de dano com rifles blaster.
+u01073	Pré-requisitos:\nSoldado de Nível 4\n\nSoma +2 de bônus de dano com granadas.
+u01074	Pré-requisitos:\nSoldado de Nível 4\n\nSoma +2 de bônus de dano com armas pesadas.
+u01075	Pré-requisitos:\nGuardião Jedi\n\nSoma +2 de bônus de dano com sabres de luz.
+u01076	Pré-requisitos:\nSoldado de Nível 4\n\nSoma +2 de bônus de dano com armas corpo a corpo.
+u01077	Pré-requisitos:\nSoldado de Nível 4\n\nSoma +2 de bônus de dano com armas simples.
+u01078	Pré-requisitos:\nNível 8\n\nEste talento permite que o personagem faça um ataque corpo a corpo extra durante a rodada. Os personagens sofrem -1 de Defesa enquanto usam este talento e por 3 segundos depois (ou seja, um ataque inimigo). Também sofrem uma penalidade de -1 em todos os ataques daquela rodada.
+u01079	Pré-requisitos:\nNenhum\n\nQuando ativado, este talento soma +2 à Defesa do personagem, dobra a recuperação de pontos de vitalidade e eleva a recuperação de Pontos de Força a 5% do total durante o combate. Um personagem no modo "Guarda" sofre -6 para acertar e não pode usar talentos ativados (Golpe Crítico, Ataque Poderoso, Saraivada).
+u01080	Pré-requisitos:\nSomente classes Jedi\n\nEste talento permite que um personagem com sabre de luz equipado desvie disparos de blaster a qualquer momento. Quando o personagem é alvo de tiros, faz-se uma jogada oposta contra o ataque. Se o resultado for maior que a jogada de ataque, o disparo é desviado. Se o ataque for superado por 10 ou mais, o disparo é rebatido contra o inimigo. As classes Jedi recebem este talento no 1º nível.
+u01081	Pré-requisitos:\nNenhum\n\nSoma um bônus de +2 na perícia Uso de Computador.
+u01082	Pré-requisitos:\nNenhum\n\nSoma um bônus de +2 na perícia Demolições.
+u01083	Pré-requisitos:\nNenhum\n\nSoma um bônus de +2 na perícia Furtividade.
+u01084	Pré-requisitos:\nNenhum\n\nSoma um bônus de +2 na perícia Percepção.
+u01085	Pré-requisitos:\nNenhum\n\nSoma um bônus de +2 na perícia Persuasão.
+u01086	Pré-requisitos:\nNenhum\n\nSoma um bônus de +2 na perícia Reparo.
+u01087	Pré-requisitos:\nNenhum\n\nSoma um bônus de +2 na perícia Segurança.
+u01088	Pré-requisitos:\nNenhum\n\nSoma um bônus de +2 na perícia Tratar Ferimentos.
+u01089	Pré-requisitos:\nNível 8\n\nEste talento quadruplica a margem de ameaça crítica dos ataques à distância (p. ex., se a arma precisa de 20 no dado, o acerto crítico ocorre de 17 a 20). Se o ataque acerta, o alvo também fica atordoado por 6 segundos, a menos que passe em um teste de Fortitude com CD igual ao nível do atacante + o modificador de Inteligência do atacante. Este talento aplica -5 à Defesa quando usado. Tiro de Precisão Mestre só funciona com armas de ataque à distância.
+u01090	Golpe Crítico Mestre
+u01091	Disparo Poderoso Mestre
+u01092	Ataque Poderoso Mestre
+u01093	Vigor
+u01094	Combate com Duas Armas Mestre
+u01095	Foco da Força: Alteração
+u01096	Foco da Força: Controle
+u01097	Foco da Força
+u01098	Foco da Força Aprimorado
+u01099	Foco da Força Mestre
+u01100	Saraivada Aprimorada
+u01101	Tiro Rápido Aprimorado

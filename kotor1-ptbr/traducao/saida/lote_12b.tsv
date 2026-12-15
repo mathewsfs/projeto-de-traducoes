@@ -1,0 +1,250 @@
+u08979	Certo, o droide de manutenção está aqui, mas também está danificado! Não se preocupe, você pode usar sua perícia Reparo e algumas peças de reparo para consertá-lo.
+u08980	Troque para mim e use minha perícia Reparo naquele droide desativado. Talvez eu consiga reprogramá-lo para arrombar a porta para nós.
+u08981	Talvez você possa usar sua perícia Reparo para reprogramar aquele droide desativado e fazê-lo arrombar a porta para nós.
+u08982	Para usar sua perícia Reparo em um droide desativado, escolha o droide como alvo e pressione "A". Isso abrirá uma lista de ações que você pode programar e o número de peças de reparo que cada escolha exigirá.
+u08983	Basta escolher o droide desativado como alvo e pressionar "A" para ver as opções de reparo. Consertar droides consome peças de reparo.
+u08984	Quanto mais difícil é consertar ou reprogramar algo, mais peças você precisa. Quanto maior sua perícia Reparo, menos peças você precisa.
+u08985	A porta está emperrada! Deve ter sido danificada durante o ataque; vamos ter que dar um jeito de passar por ela.
+u08986	Troque para mim e use minha perícia Uso de Computador naquele terminal para ver se consigo dominar o sistema e abrir a porta.
+u08987	Use aquele terminal de computador para ver se consegue invadir o sistema e chamar um droide de manutenção para consertar a porta para nós.
+u08988	Temos que chegar à ponte.
+u08989	Aqui é Carth Onasi: os Sith estão ameaçando invadir nossa posição! Não aguentaremos muito contra o poder de fogo deles! Todos à ponte!
+u08990	Era Carth entrando em contato pelos nossos comunicadores portáteis. Ele é um dos melhores pilotos da República! Já viu mais combate do que o resto da tripulação da Endar Spire junto.
+u08991	Se ele diz que a situação está feia, pode acreditar. Precisamos chegar à ponte para ajudar a defender Bastila!
+u08992	Agora que a porta está aberta, é melhor você assumir a frente de novo.
+u08993	Escolha a porta como alvo usando os analógicos ou os gatilhos. Quando o círculo de mira estiver na porta, você verá que os ícones do MENU DE AÇÕES, no canto inferior esquerdo da tela, mudaram.
+u08994	Se o personagem que você controla tem a perícia Segurança, ela aparecerá no menu de ações. Use o direcional para subir e descer até selecionar a opção SEGURANÇA, depois pressione "A". Se sua perícia for alta o bastante, a porta se abrirá.
+u08995	Use o direcional para percorrer as ações até SEGURANÇA ficar destacada, depois pressione <abutton>. Lembre-se: o ícone de SEGURANÇA só aparece se você estiver controlando um personagem com a perícia SEGURANÇA.
+u08996	Aquela porta está trancada. Não tenho os códigos para abri-la, mas me passe para líder do grupo e use minha perícia Segurança para invadir o painel de acesso e abrir a porta.
+u08997	Aquela porta está trancada e eu não tenho os códigos para abri-la. Você vai ter que usar sua perícia Segurança nela se quisermos passar.
+u08998	Para usar um item como um medpac, ou um talento, perícia ou poder da Força, você precisa saber usar seu MENU DE AÇÕES.
+u08999	O botão [START] abre as telas de menu que você usou antes. Use os gatilhos para percorrê-las até chegar à tela EQUIPAMENTO. Ela mostra o retrato do personagem que você está controlando.
+u09000	Use os gatilhos para abrir a tela de INVENTÁRIO compartilhado do grupo. Não há limite para o número de itens que seu grupo pode carregar. Itens especiais da trama ficam guardados em um inventário separado.
+u09001	Todo o seu grupo compartilha o mesmo inventário. Não há limite para o número de itens que você pode carregar. Se você descartar um item do inventário, ele some do jogo.
+u09002	Use o direcional para destacar um item do seu inventário e ver a descrição dele. Pressione "A" para usar esse item no personagem que você está controlando.
+u09003	Você só pode usar itens, como medpacs, no personagem que está controlando. Você pode percorrer os retratos do grupo com o botão preto para trocar o personagem que controla.
+u09004	Ao pressionar o botão [START], o jogo será retomado e voltará à tela principal. Os itens serão ativados na ordem em que você os escolheu no inventário.
+u09005	Tenho a impressão de que essa não será nossa última batalha contra os Sith. Ainda bem que temos medpacs para curar nossos ferimentos. Talvez seja boa ideia usar um agora, antes da próxima batalha.
+u09006	Você sempre controla o líder do grupo. Pode trocar quem é o líder pressionando <blbutton>.
+u09007	Pressione <blbutton> agora para me tornar o líder do grupo e depois me use para abrir a porta. Basta escolher a porta como alvo e pressionar <abutton> para abri-la.
+u09008	Certo, vamos andando.
+u09009	Por causa do ataque, esta sala está em bloqueio, mas não se preocupe: tenho os códigos de desativação. Você vai ter que me usar para destrancar a porta.
+u09010	Você pode acessar seu diário, o mapa e outros menus importantes pressionando o botão [START].
+u09011	Depois, puxe o gatilho esquerdo para percorrer os menus listados nas abas no topo da tela.
+u09012	A tela MISSÕES exibe as entradas do seu diário eletrônico, incluindo informações importantes das missões. Pressionar "A" mostra mais detalhes sobre a entrada destacada.
+u09013	Você ouvirá um alerta sonoro sempre que receber uma nova entrada no diário. Confira o mapa e as entradas do diário no seu datapad pessoal antes de continuarmos, depois fale comigo de novo.
+u09014	Carreguei algumas informações no seu diário eletrônico.
+u09015	Dê uma olhada no seu diário antes de continuarmos. Precisamos estar preparados para o que quer que os Sith joguem contra nós.
+u09016	Use a tela EQUIPAMENTO para equipar as armaduras e armas do seu inventário. Você acessa essa tela pressionando o botão [START] do controle.
+u09017	Use o direcional para percorrer os slots do inventário. O menu à direita mostra os itens que você pode equipar em cada slot.
+u09018	Pressione <abutton> para selecionar um slot, depois percorra os itens disponíveis e pressione <abutton> para equipar um deles.
+u09019	Lembre-se: pressione [START] para acessar a tela EQUIPAMENTO e pausar o jogo. Pressionar [START] de novo retoma o jogo e leva você de volta ao jogo principal. Fale comigo depois de equipar seus itens.
+u09020	Vamos, precisamos nos apressar! Os Sith podem já estar abordando a nave para tentar capturar Bastila.
+u09021	Vista seu equipamento para sairmos daqui.
+u09022	Agora que você tem seu equipamento, precisa falar comigo de novo. Use os gatilhos para mover o círculo de mira até mim e depois pressione "A".
+u09023	Criaturas e objetos não hostis exibem uma mira de seleção verde quando escolhidos como alvo. Criaturas hostis aparecem em vermelho. Pressione o botão "A" para iniciar o diálogo quando eu estiver selecionado.
+u09024	Use o analógico direito para controlar a câmera e o esquerdo para ir até seu baú pessoal. Pressione <abutton> para abrir o baú quando ele estiver selecionado.
+u09025	Ou você pode puxar os gatilhos esquerdo e direito para alternar entre os alvos até o baú pessoal ficar destacado e então pressionar <abutton> para abri-lo.
+u09026	Você pode escolher um objeto como alvo ficando de frente para ele, ou alternar a mira de seleção entre os alvos pressionando o direcional. A câmera se centraliza automaticamente no alvo selecionado.
+u09027	O direcional permite percorrer o conteúdo de um recipiente aberto. Pressione "A" para pegar o conteúdo. Tudo o que estiver dentro será transferido automaticamente para o seu inventário.
+u09028	Fomos emboscados por uma frota de batalha Sith! A Endar Spire está sob ataque! Depressa, não temos muito tempo!
+u09029	Você caiu da cama e bateu a cabeça? A Endar Spire é a nave em que estamos servindo, esta nave! Você provavelmente nem sabe quem eu sou, não é?
+u09030	Sou Trask Ulgo, alferes da Frota da República. Sou seu colega de beliche aqui na Endar Spire. Trabalhamos em turnos opostos; acho que por isso você nunca me viu antes.
+u09031	Agora depressa, precisamos encontrar Bastila! Temos que garantir que ela saia da nave com vida!
+u09032	Você fez um juramento de proteger Bastila quando entrou nesta missão, como todo o resto da tripulação! Agora é hora de honrar esse juramento.
+u09033	Sei que ela pode não ter uma patente oficial na frota, mas é ela quem comanda esta missão e é nosso dever protegê-la!
+u09034	Bastila é a oficial no comando da Endar Spire. Bem, não é bem uma oficial. Mas é ela quem comanda esta missão.
+u09035	Um de nossos deveres principais é garantir a sobrevivência dela em caso de ataque inimigo! Você fez um juramento como todo mundo nesta missão. Agora é hora de honrá-lo!
+u09036	Mas agora que você se alistou nesta missão, faz parte da frota da República. E Bastila precisa de todas as tropas ao seu lado durante este ataque!
+u09037	Sei que você é um batedor e não um soldado, mas Bastila precisa de todas as tropas ao seu lado durante este ataque!
+u09038	Somos soldados, treinados para o combate. Bastila vai precisar de homens e mulheres como nós ao seu lado durante este ataque!
+u09039	Não seja burro! Você não terá chance contra os Sith sozinho. Precisamos ficar juntos se quisermos sair daqui vivos.
+u09040	Então ande logo e pegue seu equipamento. Você precisa se equipar para sairmos daqui.
+u09041	A Endar Spire? [Pressione <abutton> para selecionar a resposta destacada.]
+u09042	Quem é você? [Pressione <abutton> para selecionar a resposta destacada.]
+u09043	Esqueça, eu vou cuidar do meu couro! [Pressione <abutton> para selecionar a resposta destacada.]
+u09044	Quem é Bastila? [Pressione <abutton> para selecionar a resposta destacada.]
+u09045	Com juramento ou sem juramento, estou indo para as cápsulas de fuga!
+u09046	Certo, vamos ajudar Bastila!
+u09047	Eu sou um computador \n(o diálogo a seguir é provisório)
+u09048	Você falhou. Sinto muito.
+u09049	Você conseguiu: a sala está cheia de um gás mortal.
+u09050	Vou dispersar o gás para você não morrer ao abrir a porta.
+u09051	Você conseguiu!
+u09052	Desconectar
+u09053	Sair
+u09054	Usar perícia para liberar o gás mortal?
+u09055	Usar perícia para ativar o droide?
+u09056	Acesso de segurança necessário.
+u09057	Você teve sucesso.
+u09058	Este computador está quebrado
+u09059	Isto é um texto provisório até a funcionalidade ficar disponível.
+u09060	Você consertou!
+u09061	Invadir sistema.
+u09062	Trask
+u09063	Ponte República
+u09064	Ponte Sith
+u09065	Painel de Segurança
+u09066	end01_trastk
+u09067	end_traskkill
+u09068	end_trig03
+u09069	end_trig05
+u09070	end_trig01
+u09071	end_trig02
+u09072	end_trig04
+u09073	end_trig06
+u09074	to_tar_m02aa
+u09075	end_wp_carth01
+u09076	end_wp_droid01
+u09077	end_wp_droid02
+u09078	POST_Carth
+u09079	testwp
+u09080	Davin
+u09081	Kotras
+u09082	Bindo
+u09083	Kashyyyk - Porto de Pouso da Czerka
+u09084	Observação: Você deveria ter trazido o Wookiee Zaalbar, apesar do cheiro. Ele conheceria este lugar, Mestre.
+u09085	Resposta: Concordo, mas ele é o mais familiarizado com Kashyyyk. É um fato simples.
+u09086	Réplica: "Há muito tempo" ainda é mais frequente do que "nunca", que é o número de vezes que o resto de nós já esteve aqui, Mestre.
+u09087	Hmph. Talvez devêssemos ter trazido o Wookiee. Este lugar parece... selvagem.
+u09088	Está com medo da natureza selvagem, Mandalore? É um covarde?
+u09089	Mandalorianos não são covardes! Somos apenas práticos.
+u09090	É sempre bom saber o máximo possível sobre um mundo e ter um guia confiável. Talvez devêssemos pedir a Zaalbar que nos acompanhe.
+u09091	Como quiser.
+u09092	Um guia confiável pelas complexidades intrincadas de outra cultura pode ser inestimável.
+u09093	Talvez você devesse reconsiderar deixar Zaalbar para trás. Afinal, este é o mundo natal dele.
+u09094	Então é uma questão de poder? Você prefere tomar uma decisão só por tomá-la a tomá-la com sabedoria?
+u09095	Estou apenas sugerindo que tanto nós quanto Zaalbar nos beneficiaríamos da companhia dele em Kashyyyk. Você quer encontrar o Mapa Estelar, não quer?
+u09096	Sabemos muito pouco sobre este planeta. Também sinto que Zaalbar tem muita coisa pendente aqui... pode ser benéfico ajudá-lo nesse sentido.
+u09097	O Wookiee parecia bem agitado lá na nave. Você acha sensato deixá-lo sem supervisão?
+u09098	Concordo, mas ele poderia ser útil. Com certeza conhece o lugar. E eu não me importaria de ficar de olho nele.
+u09099	Ele parecia ter algo que precisava fazer. Além disso, não conhecemos este planeta. Ele poderia ser útil.
+u09100	Bom ou ruim, ele deve ter algum interesse em Kashyyyk. Prefiro ter ele conosco.
+u09101	Zaalbar devia estar aqui. Ele não pode perder isso. Precisa saber que pode voltar para cá.
+u09102	Não estou dizendo que sei mais que você, mas este é o lar de Zaalbar. Não acha que ele saberia algumas coisas?
+u09103	Além disso, ele tem coisas aqui para resolver.
+u09104	Não posso falar pelo Big Z, mas acredite, ele devia estar com a gente. Ele tem... assuntos pendentes aqui.
+u09105	Kashyyyk... meu lar. Eu devia ter preparado você para vir aqui... mas não sei se eu mesmo me preparei.
+u09106	Não zombe de mim, isto é difícil. Mission pode ter dito a você que fui levado daqui por traficantes de escravos... mas há mais.
+u09107	Não deixei Kashyyyk por vontade própria. Mission deve ter contado que eu estava fugindo de traficantes de escravos... mas havia mais.
+u09108	Sou um exilado. Os traficantes de escravos de Kashyyyk só me pegaram depois que fui obrigado a deixar minha aldeia, há 20 anos.
+u09109	Então tropece às cegas. Não falarei disso de novo até que esteja bem na sua cara.
+u09110	Meu irmão fez acordos com os traficantes de escravos e permitiu que eles se instalassem. Eu descobri e o ataquei.
+u09111	A luta foi interrompida, mas meu pai não acreditou em mim quando contei o que meu irmão tinha feito.
+u09112	Fui feito exilado, renegado por meu lar e meu povo. Eu não deveria estar aqui. Eles não vão me aceitar de volta.
+u09113	Os traficantes de escravos ainda estão aqui... esta doca é deles. Duvido que alguém tenha se levantado para lutar. Nada mudou.
+u09114	Só espero poder me provar ao meu povo. Será difícil fazê-los me ouvir. Simplesmente não sei.
+u09115	Quando ataquei meu irmão, eu estava tão furioso... usei minhas garras. Você não entende o que isso significa para um Wookiee.
+u09116	Nossas garras são ferramentas, não armas. Usá-las em batalha é se tornar um animal. É loucura sem honra.
+u09117	Para o meu povo, serei sempre um garra-louca. Nada do que eu digo merece confiança. Eles tiveram razão em me expulsar.
+u09118	Não tenho muita esperança.
+u09119	Sou eu quem decide quem vem ou fica na nave.
+u09120	Ele ficou fora por muito tempo.
+u09121	É um pouco tarde para avisos, bola de pelo.
+u09122	Me preparar? O que você quer dizer?
+u09123	Não me importa, eu descubro o que preciso sozinho.
+u09124	Por que você foi obrigado a partir?
+u09125	Já chega. O resto eu descubro por conta própria.
+u09126	O tempo passou. As coisas devem ter mudado.
+u09127	Por que seu pai não acreditou em você?
+u09128	Lidaremos com isso se for preciso. Vamos.
+u09129	Não me incomode. Aqui você está por conta própria.
+u09130	Não me pagam para conversar. Fale com o capitão ou com os engravatados do escritório.
+u09131	Eu só carrego um blaster. Quem fala é o capitão.
+u09132	Fale com o capitão, não comigo.
+u09133	Ainda aqui? Por que continua me incomodando? Todos os nossos serviços ficam lá perto da área de atracação.
+u09134	Tudo bem, então, circulando.
+u09135	Seja rápido. Não sou balcão de informações. Fale com Janos no escritório da Czerka.
+u09136	Pare aí, viajante. A Czerka Corporation não recomenda viajar pelas áreas selvagens de Edean. Os ataques de Katarn estão especialmente ruins agora.
+u09137	Os caçadores Wookiee costumam manter a população deles sob controle, mas acho que deixam certas áreas infestadas, só na esperança de que um guarda da Czerka morra.
+u09138	Não vou impedir você, mas se sair desta área é por sua conta e risco. Estamos aqui para proteger a empresa, não você.
+u09139	Procure Janos para saber a política da empresa. Eu só vigio o portão para garantir que gente como você saiba que está por conta própria do outro lado.
+u09140	Não converso com amigos de Wookiee. Livre-se do seu tapete e talvez eu não mande atirar em você.
+u09141	Não gosto de ameaças. Não me teste, viajante: temos poder de fogo de sobra para enterrar você aqui.
+u09142	Isso mesmo, vai sim. Agora circule.
+u09143	Seja rápido. Estou ficando cansado de você.
+u09144	[Sucesso] Ah, você não é tão mal assim. Precisava de mais alguma coisa?
+u09145	[Falha] O que você está fazendo? Está zombando de mim? Não force a sorte, idiota.
+u09146	O que há para contar? São grandes, fortes, difíceis e valem mais quando enjaulados e despachados desta rocha coberta de floresta.
+u09147	Você não é nenhum antiescravagista, é? Se for, leve essa besteira para outro lugar. Já vi guardas rasgados em pedaços. São animais.
+u09148	Cuidado lá fora. Não haverá missão de resgate se você sumir.
+u09149	Não mais. Olhe, se quer saber por que os Wookiees estão se comportando de forma dócil, vá perguntar a eles.
+u09150	Quando eles arrancarem sua cabeça, vamos pescá-la nas Shadowlands e dar a ela um enterro decente. Que tal?
+u09151	Despachados como escravos para trabalhar como soldados e operários braçais nos campos da Czerka, sem dúvida. \n
+u09152	Que horror! Você não falaria assim se o Big Z estivesse aqui!
+u09153	Você é o amigo de Wookiee, por que não me conta sobre eles? Tenho certeza de que são amigos bem próximos.
+u09154	Grraarrr!
+u09155	Mantenha seu bichinho na coleira ou vai acabar vestindo ele. Não tenho carinho por esses animais. Já vi guardas rasgados em pedaços.
+u09156	Esqueça. Estou indo embora.
+u09157	Tenho perguntas para você.
+u09158	Vou passar por você. Eu paguei a taxa de pouso.
+u09159	Não fique no meu caminho. Você vai acabar morto.
+u09160	O que pode me dizer sobre a Czerka Corporation?
+u09161	Talvez eu devesse deixar ele arrancar seus braços.
+u09162	Sim, sim, você é grande e durão. Vou embora.
+u09163	Não foi por mal. Poderia responder às minhas perguntas?
+u09164	Eu deveria me importar? Você não é nada para mim.
+u09165	[Persuasão da Força] Você não me avisou. Sou uma boa pessoa. Você gosta de mim.
+u09166	[Persuadir] Só estou tentando me orientar. Não quero fazer mal a ninguém.
+u09167	O que você sabe sobre os Wookiees?
+u09168	É só isso. Adeus.
+u09169	Então os Wookiees estão revidando?
+u09170	Você deve estar aqui com as novas coleiras de contenção. Não vou cuidar de outra remessa sem elas.
+u09171	Três coleiras de contenção falharam na última remessa. O comprador não ficou satisfeito.
+u09172	Era de se esperar que fossem gratos por deixar este lugar bárbaro.
+u09173	Não sabia que agora oferecíamos passeios. Deixe-me em paz.
+u09174	Fale com o diretor se precisar de informações. Só trato com compradores de grande volume.
+u09175	Não tenho tempo para lidar com você.
+u09176	Não trato com compradores individuais. Vou pedir que meu corretor entre em contato com seu pessoal.
+u09177	Por favor, deixe-me. Tenho contratos para decifrar.
+u09178	Olá de novo. A Czerka Corporation anda recebendo muitos clientes recorrentes ultimamente. Somos a única empresa que oferece Wookiees.
+u09179	Bem-vindo a Edean. Creio que você verá que nossas instalações passam em qualquer inspeção. A Czerka Corporation é muito eficiente.
+u09180	Por favor, leve qualquer dúvida ao diretor Janos. Preciso continuar meu trabalho.
+u09181	Adeus.
+u09182	Sinto muito, mas o diretor Janos cuidará de suas perguntas. Preciso continuar meu trabalho.
+u09183	Estou realizando experimentos com várias amostras da flora nativa. Pode haver recursos farmacêuticos inexplorados aqui.
+u09184	Claro, isso levará algum tempo, e os Wookiees são uma fonte de renda mais imediata. Por favor, preciso voltar ao trabalho.
+u09185	Não há necessidade disso. Sou só um técnico de laboratório glorificado. Por favor, a tarefa já é difícil o bastante.
+u09186	Leve suas preocupações a Janos. É ele quem manda aqui. Não eu.
+u09187	Você não tem nada de que se orgulhar, tolo.
+u09188	Sinto muito, não entendo a língua dos Wookiees. Shyriiwook, acho que se chama? O que o Wookiee disse?
+u09189	Eu não disse isso!
+u09190	O que você está fazendo? Pare com isso!
+u09191	Chame-o de volta! Não tenho nada a ver com o que acontece neste planeta. Sou só um técnico de laboratório glorificado!
+u09192	O que foi isso? Não gosto de ser usado para sua diversão.
+u09193	Grrr... eu me lembro.
+u09194	Não tenho muita esperança disso.
+u09195	Suponho que sim... mas a presença deles aqui não é brincadeira.
+u09196	Não sei se posso responder. Janos é o porta-voz da Czerka Corporation neste posto avançado.
+u09197	Eu só trabalho aqui no laboratório. Eu... não tenho nada a ver com a captura de escravos.
+u09198	Não preciso me justificar a você. Faço um bom trabalho aqui. Se está procurando encrenca, vá para outro lugar.
+u09199	Sou apenas um funcionário. Você terá de levar suas preocupações a Janos. Ele é a voz da Czerka Corporation neste posto avançado.
+u09200	A Czerka Corporation chama o planeta de Edean e não, não entendo a língua. O líder Wookiee local fez com que não precisemos entender.
+u09201	Os Wookiees não conseguem falar o Básico, mas na última década os moradores de todas as aldeias locais foram treinados para entendê-lo.
+u09202	Pelo que entendo, ele trabalha em estreita colaboração com a Czerka Corporation. Quer que seu povo trabalhe bem conosco. Isso alivia as tensões.
+u09203	Ajuda a aliviar as tensões. Eles são menos hostis conosco se entendem o que dizemos.
+u09204	E isso torna meu povo mais desejável como escravos.
+u09205	O que ele disse? Normalmente não tenho um tradutor a quem perguntar.
+u09206	Apenas me deixe em paz. Não quero problemas. Os guardas já são de gatilho fácil.
+u09207	Não posso conversar agora. Preciso fazer as malas. Logo estarão em cima de nós!
+u09208	Até logo.
+u09209	Quero fazer perguntas sobre este planeta.
+u09210	Estou perguntando a você. Responda às minhas perguntas, peão!
+u09211	Qual é o seu trabalho aqui?
+u09212	Você vai falar enquanto eu mandar, entendeu?
+u09213	Ele quer arrancar suas pernas e bater em você com elas.
+u09214	Viu? Ele está furioso. Mal consigo controlá-lo.
+u09215	Não me questione. Lembre-se da sua dívida de vida.
+u09216	Só estou assustando ele. Talvez aprenda alguma coisa.
+u09217	O quê? Você não quer que esses tolos temam você?
+u09218	Ignore ele. Tenho algumas perguntas para você.
+u09219	Ele disse que você não tem do que se orgulhar trabalhando para a Czerka.
+u09220	Como você quiser. Tenho algumas perguntas.
+u09221	Que conveniente. Todos os benefícios, sem culpa.
+u09222	Por que você não faz nada para impedir isso?
+u09223	Você trabalha em Kashyyyk e não entende a língua?
+u09224	Por que um líder Wookiee faria isso?
+u09225	De que adiantaria isso?
+u09226	Que saber o Básico só torna o povo dele melhores escravos.
+u09227	Cuidado. Não precisamos de ninguém agitando os locais.
+u09228	Dê uma volta, viajante. Você não parece um grande comprador.

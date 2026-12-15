@@ -1,0 +1,40 @@
+u05538	Escudo de Energia
+u05539	Deflexão: Energia, Elétrico 20pts\n\nDuração: 200 segundos,\nou o dano máximo absorvido\n\nCargas: usar este item consome uma carga. Este item é descartado automaticamente quando todas as cargas disponíveis são consumidas. Itens com cargas não se acumulam no inventário.\n\nQuando equipados e ativados, estes itens projetam um escudo de energia ao redor de quem os usa. A pequena fonte de energia pode queimar quando submetida a esforço repetido, exigindo a substituição da unidade inteira.
+u05540	Escudo de Energia Sith
+u05541	Deflexão: Energia, Sônico, Elétrico 30pts no total\n\nDuração: 200 segundos,\nou o dano máximo absorvido\n\nCargas: usar este item consome uma carga. Este item é descartado automaticamente quando todas as cargas disponíveis são consumidas. Itens com cargas não se acumulam no inventário.\n\nOs Sith fizeram muitas melhorias nos escudos pessoais de antebraço, para desgosto dos Jedi. Embora eficiente, a unidade precisa ser substituída com frequência, pois queima quando ativada repetidamente.
+u05542	Escudo de Energia Arkanian
+u05543	Deflexão: Energia, Sônico, Frio, Calor, Elétrico 40pts no total\n\nDuração: 200 segundos,\nou o dano máximo absorvido\n\nCargas: usar este item consome uma carga. Este item é descartado automaticamente quando todas as cargas disponíveis são consumidas. Itens com cargas não se acumulam no inventário.\n\nMesmo 2000 anos depois de os projetos serem criados, a tecnologia Arkanian continua desejada. Quando equipado e ativado, este escudo de antebraço protege contra uma variedade de condições de combate, mas precisa ser substituído com frequência por causa do desgaste.
+u05544	Escudo Echani
+u05545	Deflexão: Energia, Sônico, Elétrico 50pts no total\n\nDuração: 200 segundos,\nou o dano máximo absorvido\n\nCargas: usar este item consome uma carga. Este item é descartado automaticamente quando todas as cargas disponíveis são consumidas. Itens com cargas não se acumulam no inventário.\n\nOs Echani dedicaram muito esforço ao desenvolvimento de um escudo de antebraço que, depois de ativado, permitisse a um mercenário se aproximar de um inimigo armado com blaster relativamente ileso. Esta unidade é descartada quando suas células de energia se esgotam.
+u05546	Escudo de Corpo a Corpo Mandaloriano
+u05547	Deflexão: Contundente, Perfurante, Cortante, 20pts no total\n\nDuração: 200 segundos,\nou o dano máximo absorvido\n\nCargas: usar este item consome uma carga. Este item é descartado automaticamente quando todas as cargas disponíveis são consumidas. Itens com cargas não se acumulam no inventário.\n\nOs Mandalorianos não temem o combate corpo a corpo, mas tudo o que absorve dano físico os aproxima um passo da vitória, e estes escudos de antebraço são um dos favoritos. As unidades são descartadas quando suas ativações máximas se esgotam.
+u05548	Escudo de Poder Mandaloriano
+u05549	Deflexão: Energia, Contundente, Perfurante, Cortante, Elétrico 30pts no total\n\nDuração: 200 segundos,\nou o dano máximo absorvido\n\nCargas: usar este item consome uma carga. Este item é descartado automaticamente quando todas as cargas disponíveis são consumidas. Itens com cargas não se acumulam no inventário.\n\nUm aprimoramento feito pelos Mandalorianos sobre seu escudo de antebraço básico, esta variante foi decisiva em várias batalhas contra a República. As unidades são descartadas quando o número máximo de ativações se esgota.
+u05550	Escudo de Duelo Echani
+u05551	Deflexão: Energia, Elétrico 60pts\n\nDuração: 200 segundos,\nou o dano máximo absorvido\n\nCargas: usar este item consome uma carga. Este item é descartado automaticamente quando todas as cargas disponíveis são consumidas. Itens com cargas não se acumulam no inventário.\n\nBem mais potente que a maioria dos escudos de antebraço, esta unidade, quando ativada, absorve parte da energia recebida para dar boa proteção sem a necessidade de geradores volumosos. Ainda assim, a unidade precisa ser substituída após uso repetido.
+u05552	Escudo de Duelo de Yusanis
+u05553	Deflexão: Energia, Elétrico 100pts\n\nDuração: 200 segundos,\nou o dano máximo absorvido\n\nCargas: usar este item consome uma carga. Este item é descartado automaticamente quando todas as cargas disponíveis são consumidas. Itens com cargas não se acumulam no inventário.\n\nYusanis patrocinou muitos dos avanços pelos quais o povo Echani é conhecido. Produzidos em sua homenagem, estes escudos de antebraço não têm igual no campo de batalha. A unidade deve ser substituída quando o número máximo de ativações se esgota.
+u05554	Escudo Protótipo Verpine
+u05555	Deflexão: Energia, Sônico, Frio, Calor, Elétrico 70pts no total\n\nDuração: 200 segundos,\nou o dano máximo absorvido\n\nCargas: usar este item consome uma carga. Este item é descartado automaticamente quando todas as cargas disponíveis são consumidas. Itens com cargas não se acumulam no inventário.\n\nEmbora fabricados pelos Verpine, estes escudos de antebraço se baseiam em projetos Arkanian muito modificados. São itens indispensáveis para o soldado profissional, mas precisam ser substituídos quando o número máximo de ativações se esgota.
+u05556	Este dispositivo permite o Modo Furtivo, um campo de camuflagem que esconde o usuário. Os oponentes precisam passar num teste de Percepção contra a perícia Furtividade do usuário ou continuarão sem notá-lo. O usuário deve ter investido pontos na perícia Furtividade para usar o Modo Furtivo. O combate rompe o campo, mas tarefas comuns não.
+u05557	Indutor de Imagem Holográfica
+u05558	Este dispositivo cria uma holoimagem do usuário que pode ser usada para enganar atacantes ou observadores. Um campo de camuflagem esconde o usuário enquanto a imagem está em uso, permitindo que ele escape sem ser detectado.
+u05559	Indutor de Reflexo Holográfico
+u05560	Esta unidade desorienta os oponentes criando 3 holoprojeções do usuário. Um ataque bem-sucedido a uma das projeções interrompe o fluxo de energia e faz aquela imagem falhar.
+u05561	Indutor de Reflexo Avançado
+u05562	Esta unidade desorienta os oponentes criando 5 holoprojeções do usuário. Um ataque bem-sucedido a uma das projeções interrompe o fluxo de energia e faz aquela imagem falhar.
+u05563	Indutor de Reflexo Verpine
+u05564	Este indutor dos laboratórios de P&D Verpine desorienta os oponentes com 7 holoprojeções do usuário. É uma grande vantagem em combate, mesmo que as imagens falhem quando atacadas com sucesso.
+u05565	Manoplas de Força
+u05566	Desenvolvidas pela Mephilis Corporation, estas manoplas usam pulsos de energia para estimular os músculos nos pontos de alavanca essenciais das ações de combate, aumentando de fato a força.
+u05567	Amplificador de Força de Eriadu
+u05568	Este dispositivo usa microrrajadas de energia repulsora para auxiliar as ações em combate, dando a impressão de que o usuário é mais forte que o normal.
+u05569	Manoplas de Poder Sith
+u05570	Baseados em projetos de Eriadu roubados, itens deste tipo usam surtos de energia repulsora quase desconfortáveis para auxiliar o movimento. Raramente são vistos fora do poder dos Sith.
+u05571	Manoplas Estabilizadoras
+u05572	Estas manoplas são bem rígidas, reduzindo ações que possam atrapalhar o manuseio de materiais voláteis. O usuário deve ter conhecimento básico de Demolições (pontos investidos na perícia) para se beneficiar deste item.
+u05573	Luvas "Maquinista" Bothan
+u05574	Este item usa microrrajadas de energia de contracorrente para acalmar nervos instáveis, aumentando a precisão no manuseio de materiais voláteis. O usuário deve ter conhecimento básico de Demolições (pontos investidos na perícia) para se beneficiar deste item.
+u05575	Manoplas de Ligação Verpine
+u05576	A malha tensora enrijece o antebraço para um manuseio firme de materiais voláteis. Os Verpine, parecidos com insetos, não usam esses itens pessoalmente, alegando que eles apenas imitam seus próprios exoesqueletos. O usuário deve ter conhecimento básico de Demolições (pontos investidos na perícia) para se beneficiar deste item.
+u05577	Esta é uma fonte de luz portátil e barata, de alcance limitado.

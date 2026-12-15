@@ -1,0 +1,127 @@
+u00900	Tatooine
+u00901	Korriban
+u00902	Kashyyyk
+u00903	Manaan
+u00904	Dantooine
+u00905	Taris
+u00906	Endar Spire
+u00907	Obrigado
+u00908	Finalmente, minha busca terminou! Eu começava a temer que outro tivesse matado você e me privado do prazer.
+u00909	Você pode ter derrotado o patético caçador de recompensas que meu Mestre enviou atrás de você, mas não é páreo para mim! Estudei aos pés do próprio Lorde Sombrio!
+u00910	Suas palavras nada significam para mim... a menos que queira implorar pela própria vida. Não? Então farei com que isto seja rápido e doloroso!
+u00911	Você acredita que aqueles submarinos da República são o único meio de chegar ao fundo do oceano? Malak e Revan encontraram um caminho até aqui muito antes de a estação Hrakert ser construída.
+u00912	Consegui uma nave e segui a mesma rota que Revan e meu Mestre usaram na jornada deles. Depois bastou esperar que você voltasse para buscar o Mapa Estelar.
+u00913	Você é um tolo se acha que pode me derrotar.
+u00914	Quando Malak vai aprender? Vou matar você assim como matei Calo Nord!
+u00915	Você é aprendiz do Malak? Não posso dizer que estou impressionado.
+u00916	Como você chegou até aqui embaixo?
+u00917	Tenho que reconhecer... você me fez correr bastante. Mas ninguém escapa de Calo Nord no fim!
+u00918	Você teve sorte em Taris; o ataque Sith livrou você de uma morte rápida e horrível. Mas eu prometo: desta vez os Sith não vão se meter no meu caminho!
+u00919	Vamos, rapazes... é hora do espetáculo!
+u00920	Desculpe, não estou nessa pelos créditos. Vocês são os únicos que já escaparam de mim, e eu tenho uma reputação a zelar!
+u00921	Bônus 10
+u00922	Bônus 12
+u00923	Bônus 28
+u00924	Bônus 30
+u00925	Bônus 32
+u00926	Andar de Zumbi
+u00927	80%
+u00928	60%
+u00929	40%
+u00930	20%
+u00931	5 lb
+u00932	10 lb
+u00933	15 lb
+u00934	30 lb
+u00935	50 lb
+u00936	100 lb
+u00937	Insetos Zumbindo
+u00938	Ventilador de Esgoto Quebrado
+u00939	Hostil Um
+u00940	Amigável Um
+u00941	Hostil Dois
+u00942	Amigável Dois
+u00943	Insano
+u00944	Terminal de Computador Rakatan
+u00945	<CUSTOM0> recupera <CUSTOM1> Pontos de Força.
+u00946	Ataque Furtivo I
+u00947	Ataque Furtivo II
+u00948	Ataque Furtivo III
+u00949	Ataque Furtivo IV
+u00950	Ataque Furtivo V
+u00951	Ataque Furtivo VI
+u00952	Ataque Furtivo VII
+u00953	Ataque Furtivo VIII
+u00954	Ataque Furtivo IX
+u00955	Ataque Furtivo X
+u00956	Foco em Perícia: Demolições
+u00957	Foco em Perícia: Furtividade
+u00958	Foco em Perícia: Percepção
+u00959	Foco em Perícia: Persuasão
+u00960	Foco em Perícia: Reparo
+u00961	Foco em Perícia: Segurança
+u00962	Foco em Perícia: Tratar Ferimentos
+u00963	Tiro de Precisão Mestre
+u00964	Melhoria de Droide Classe 1
+u00965	Melhoria de Droide Classe 2
+u00966	Melhoria de Droide Classe 3
+u00967	Deflexão de Disparos: Aumento
+u00968	Deflexão de Disparos: Redução
+u00969	Talento Necessário
+u00970	Defesa
+u00971	Força
+u00972	Vitalidade
+u00973	Personagem
+u00974	Experiência
+u00975	Necessário
+u00976	Scripts
+u00977	Y = Perícias
+u00978	Wh = Talentos
+u00979	Bl = Poderes
+u00980	Subir de Nível
+u00981	Poderes
+u00982	Aceitar
+u00983	Poderes Restantes
+u00984	Este é o cadáver de Crattis Yurkal, o Twi'lek que administrava a loja de droides em Dantooine. Os Sith devem tê-lo capturado durante o ataque ao enclave Jedi e depois o largado aqui para morrer dos ferimentos.
+u00985	Bastão Gaffi
+u00986	Lâmina de Guerra Wookiee
+u00987	Machado de Batalha Gamorrean
+u00988	Arma de Criatura Cortante
+u00989	Arma de Criatura Perfurante
+u00990	Arma de Criatura Cortante Perfurante
+u00991	Item de Couro de Criatura
+u00992	Morte Instantânea
+u00993	100% por 3 Rodadas
+u00994	100% por 4 Rodadas
+u00995	CD 10
+u00996	CD 14
+u00997	CD 18
+u00998	CD 22
+u00999	CD 100
+u01000	Paralisia
+u01001	Agressivo
+u01002	Defensivo
+u01003	Passivo
+u01004	Seguir de Perto
+u01005	Seguir à Distância
+u01006	Kit de Reparo de Droide
+u01007	Medpac I
+u01008	Medpac II
+u01009	Medpac III
+u01010	Kit de Antídoto
+u01011	Acertos Críticos
+u01012	O personagem usará a arma que estiver equipada no momento durante o combate. Personagens com poderes da Força os usarão de forma apropriada. Os personagens não usarão itens especiais, como escudos ou medpacs. Droides não usarão itens utilitários de droide.
+u01013	O personagem usará apenas armas de ataque à distância.
+u01014	O personagem usará apenas armas corpo a corpo.
+u01015	O personagem usará granadas em combate quando for apropriado. Ele tentará evitar atingir outros membros do grupo com a explosão e não gastará uma granada se houver só um alvo. Fora isso, o personagem se comporta como na configuração 'Ataque padrão'.
+u01016	Sempre que possível, o personagem usará poderes da Força e kits médicos para curar membros do grupo com menos de 50% dos pontos de vitalidade. Fora isso, o personagem se comporta como na configuração 'Ataque padrão'.
+u01017	Personagens Jedi usarão poderes da Força até acabarem os Pontos de Força; depois, se comportarão como na configuração 'Ataque padrão'. Personagens droides usarão os itens utilitários de droide equipados.
+u01018	O personagem só seguirá o líder, sem atacar nem curar.
+u01019	Ataque padrão
+u01020	Ataque à distância
+u01021	Ataque corpo a corpo
+u01022	Auxílio
+u01023	Granadeiro
+u01024	Apoio Jedi/Droide
+u01025	Sem Script
+u01026	Traje Ambiental: Melhoria Sônica

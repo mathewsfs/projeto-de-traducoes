@@ -1,0 +1,133 @@
+u30543	Os testes de resistência são a capacidade de um personagem de evitar alguns ataques graças aos atributos básicos.
+u30544	Uma criatura precisa fazer um 'teste de resistência' para evitar os efeitos nocivos de poderes da Força e granadas.
+u30545	A Destreza modifica os testes de Reflexos. A Constituição modifica os testes de Fortitude. A Sabedoria modifica os testes de Vontade.
+u30546	Personagens com armas à distância ficam vulneráveis no combate corpo a corpo. Use armas de corpo a corpo se os inimigos se aproximarem.
+u30547	As escolhas nas conversas podem levar você para o Lado Sombrio ou para o Lado da Luz. Escolha bem as suas palavras.
+u30548	Salve o jogo em qualquer lugar pressionando "Start" e alternando para a esquerda ou a direita até a página de Opções.
+u30549	Conforme os personagens sobem de Nível, Talentos e Poderes melhores podem substituir as versões inferiores exigidas como pré-requisito.
+u30550	O botão "Voltar a" (página de Mapa) leva você à área segura inicial do planeta atual.
+u30551	Ajuste o comportamento padrão do grupo ao seu estilo de jogo. Selecione os "Scripts" de I.A. na página do Personagem.
+u30552	Para mudar quem está no seu grupo, use o botão de Seleção de Grupo (<abutton>) na página de Mapa.
+u30553	Você pode adicionar e remover membros do grupo na tela de Seleção de Grupo.
+u30554	O XP é concedido a todo o grupo, então os personagens ativos e os não utilizados sobem de nível no mesmo ritmo.
+u30555	Cada membro do grupo tem perícias distintas a oferecer. Troque com frequência para aproveitar melhor os talentos deles.
+u30556	Pergunte aos membros do grupo sobre planetas e tramas. Eles podem ter ideias valiosas.
+u30557	Pergunte aos membros do grupo sobre eles mesmos. As histórias pessoais deles podem levar a tramas extras.
+u30558	Granadas são excelentes contra vários oponentes. Mire no centro de um grupo para obter o efeito máximo.
+u30559	O Modo Furtivo exige pontos na perícia Furtividade e um gerador de campo de camuflagem equipado.
+u30560	Personagens no Modo Furtivo só podem ser detectados por uma jogada de Percepção contra a perícia Furtividade deles.
+u30561	O combate cancela o Modo Furtivo, mas tarefas como invadir computadores e abrir portas não.
+u30562	Lembre-se: use a função Voltar ao Esconderijo na tela de MAPA para retornar instantaneamente à sua base.
+u30563	Use o modo "Solo" (botão "BACK") para explorar com um único personagem. <blbutton> troca de personagem.
+u30564	A perícia Uso de Computador permite invadir as defesas de computadores inimigos usando spikes de computador.
+u30565	Uma perícia alta de Uso de Computador reduz o número de spikes necessários para invasões difíceis.
+u30566	A perícia Reparo permite que um personagem use Peças para consertar droides danificados que encontrar.
+u30567	Droides consertados podem lutar por você ou fornecer informações, conforme a situação.
+u30568	Personagens podem ser influenciados nos diálogos pelo uso da perícia Persuasão ou de poderes da Força.
+u30569	Opções de diálogo de Persuasão aparecem com frequência. Uma perícia maior aumenta as chances de sucesso.
+u30570	Influenciar Mente e Dominar Mente fazem aparecer opções extras de persuasão nas conversas.
+u30571	Influenciar Mente e Dominar Mente não garantem sucesso. Comandos extremos podem ser resistidos.
+u30572	O uso bem-sucedido de Persuasão ou de poderes da Força pode aumentar recompensas ou evitar situações perigosas.
+u30573	Usar Persuasão ou poderes da Força para manipular os outros com crueldade pode levar a uma guinada para o Lado Sombrio.
+u30574	Ao andar, a perícia Percepção busca perigos ocultos o tempo todo. Correr impõe uma penalidade.
+u30575	Minas são difíceis de ver quando se corre. Andando, a perícia Percepção consegue localizá-las.
+u30576	Uma mina localizada pela perícia Percepção é destacada por um campo que mostra o raio de detonação.
+u30577	Se o personagem tem a perícia Demolições, a ação padrão ao selecionar uma mina é Desarmar.
+u30578	Alguns poderes da Força só afetam seres orgânicos. Por exemplo, droides são imunes a poderes que afetam a mente.
+u30579	Algumas armas e armaduras podem ser modificadas com aprimoramentos especiais. Isso exige uma bancada de trabalho.
+u30580	Componentes de aprimoramento podem ser comprados em muitas lojas ou, às vezes, encontrados como espólio de oponentes.
+u30581	Use uma bancada de trabalho para aprimorar armas de corpo a corpo ou à distância, armaduras e sabres de luz.
+u30582	Na bancada, selecione uma categoria de item para listar os itens e componentes disponíveis.
+u30583	Para uma arma ou armadura ser "Aprimorável", ela precisa ser de qualidade muito alta desde o início.
+u30584	Sabres de luz podem ser personalizados em uma bancada trocando até 3 cristais de foco.
+u30585	Sabres de luz podem ter 3 cristais: 2 que alteram a qualidade da lâmina e 1 que define a cor da lâmina.
+u30586	Um sabre de luz só pode ter um cristal de foco de cada tipo.
+u30587	Os Pontos de Força (PF) medem o quanto o seu personagem é forte na Força.
+u30588	Poderes da Força consomem PF. Um poder da Força que custe mais que os PF restantes não pode ser usado.
+u30589	Os Pontos de Força se regeneram devagar enquanto o personagem luta, mas voltam rápido após o combate.
+u30590	Alguns poderes da Força só afetam certos alvos. Por exemplo, droides são imunes a poderes que afetam a mente.
+u30591	Alguns poderes da Força se baseiam, por natureza, no Lado da Luz ou no Lado Sombrio da Força.
+u30592	O custo em Pontos de Força aumenta para personagens que usam poderes da Força contrários ao seu próprio alinhamento.
+u30593	O custo em Pontos de Força diminui para personagens que usam poderes da Força em sintonia com o seu próprio alinhamento.
+u30594	Medpacs curam e estimulantes melhoram habilidades. Eles sempre atingem o personagem que você controla no momento.
+u30595	Alguns Talentos precisam ser ativados no combate. Não se esqueça de usar todas as habilidades do seu personagem.
+u30596	Implantes melhoram habilidades e perícias. Para usá-los, o personagem precisa do nível certo do talento Implante.
+u30597	Droides também ganham experiência. A programação deles fica mais adaptável conforme sobem de nível.
+u30598	Conforme sobem de nível, os droides passam a poder equipar equipamentos mais complexos, exclusivos para droides.
+u30599	Para usar um item exclusivo de droides, troque para o droide com o botão <blbutton> e equipe normalmente.
+u30600	O fim da Guerra Mandaloriana veio há 4 anos e deveria ter trazido uma era de paz. Não trouxe.
+u30601	A República estava enfraquecida após a Guerra Mandaloriana, e antigos aliados se aproveitaram disso.
+u30602	A Guerra Sith começou há 2 anos e meio, quando os heróis da Guerra Mandaloriana tomaram a frota da República.
+u30603	A República agora enfrenta forças Sith de poder impressionante. Os recursos do inimigo parecem ilimitados.
+u30604	Como Jedi, Revan e Malak conduziram as forças da República à vitória na Guerra Mandaloriana.
+u30605	As batalhas finais da guerra ocorreram na Orla Galáctica. Revan e Malak voltaram transformados.
+u30606	Revan e Malak voltaram da Guerra Mandaloriana como Sith, usando a frota para conquistar.
+u30607	Ninguém sabe como Revan e Malak reuniram uma força poderosa o bastante para desafiar a República.
+u30608	Dos dois Sith traidores, Revan era o mais forte. Malak assumiu a contragosto o papel de aprendiz.
+u30609	Com mais de 2 anos de Guerra Sith, os Jedi armaram uma armadilha para Revan e Malak. Só Malak escapou.
+u30610	Para combater Darth Revan, os Jedi usaram a Meditação de Batalha de Bastila para abordar a nau capitânia Sith.
+u30611	Quando os Jedi emboscaram Revan, Malak atacou a nave de seu mestre e usurpou o manto de Lorde Sombrio.
+u30612	A nau capitânia de Revan foi destruída quando Malak se voltou contra o aliado. O aprendiz se tornou o mestre.
+u30613	Malak agora controla a frota Sith. Ele caça Bastila sem descanso, temendo a Meditação de Batalha dela.
+u30614	As forças Sith sob o comando de Malak parecem ter recursos infinitos. Como ele ergueu uma frota assim continua sendo um mistério.
+u30615	Antes um polo galáctico, Taris foi deixada quase obsoleta por novas rotas comerciais. Está em rápida decadência.
+u30616	A vasta capital de Taris cobre a maior parte do planeta. Foi construída ao longo de um século de prosperidade.
+u30617	A Czerka Corporation é uma das várias empresas que se espalham pela galáxia. Tem postos avançados em muitos mundos.
+u30618	Empresas como a Czerka Corporation se autofiscalizam. São grandes demais para as autoridades vigiarem.
+u30619	Há milênios, uma ruptura na Ordem Jedi levou ao exílio dos seguidores do Lado Sombrio do espaço da República.
+u30620	Os Jedi exilados se estabeleceram no mundo natal dos Sith e, ao longo de milênios, os dois povos se tornaram um só.
+u30621	Há 1000 anos os Sith, há muito esquecidos, voltaram à República, e começou a Grande Guerra do Hiperespaço.
+u30622	Os Jedi se uniram para derrotar os Sith na Grande Guerra do Hiperespaço, mas a vitória custou muito caro.
+u30623	Os verdadeiros Sith se extinguiram há séculos. Os Sith desta era não são uma espécie, e sim seguidores de um ideal.
+u30624	A República existe desde a descoberta da viagem pelo hiperespaço, há quase 20.000 anos.
+u30625	Acredita-se que a viagem pelo hiperespaço foi trazida a esta galáxia por uma raça avançada, hoje extinta.
+u30626	As viagens na galáxia se limitam às rotas de hiperespaço. Explorar novas rotas é extremamente perigoso.
+u30627	Por causa do perigo de explorar novas rotas de hiperespaço, grandes partes da galáxia continuam inexploradas.
+u30628	A República reúne milhares de sistemas pela galáxia, embora nem todos estejam totalmente documentados.
+u30629	A República é uma associação frouxa de mundos que aceitaram leis de comércio e moeda comuns.
+u30630	Os Jedi desta era são muito ativos nos assuntos cotidianos de governo e segurança planetários.
+u30631	Os Jedi gozam de confiança em muitos mundos e costumam ser chamados para arbitrar desavenças.
+u30632	Algumas pessoas desconfiam dos Jedi quase tanto quanto dos Sith. Não entendem nenhum dos dois grupos.
+u30633	Cristais colocados no punho de um sabre de luz afetam seu poder, suas habilidades e sua cor.
+u30634	Mesmo que não o falem, a maioria dos alienígenas entende o Básico galáctico. É a língua comercial da República.
+u30635	As corridas de swoop são muito populares, apesar das raízes na cultura do submundo de muitos planetas.
+u30636	Ambiente de Vento Leve
+u30637	Ambiente Interno de Dantooine
+u30638	[A tela do computador muda para uma visão em olho de peixe, vinda de algum tipo de pequeno dispositivo de vigilância em uma parede.]
+u30639	A memória embaralhada do droide defeituoso encontrado nas Shadowlands revela os últimos momentos violentos de seus companheiros. Alguém chamado Eli emboscou o grupo, e as vítimas também mencionaram um companheiro ausente chamado Matton. Você recuperou a cabeça do droide, caso alguém se interesse por ela.
+u30640	A memória embaralhada do droide defeituoso encontrado nas Shadowlands revela os últimos momentos violentos de seus companheiros. Eles foram emboscados, mas identificaram o agressor como Eli, o mercador que você conheceu no anel de atracação. Parece que ele não disse a verdade sobre esses credores que supostamente fugiram sem pagá-lo. Você recuperou a cabeça do droide. Matton provavelmente se interessaria muito por ela.
+u30641	O chefe Wookiee Chuundar tomou de você o irmão dele, Zaalbar, e exige que você mate um Wookiee louco nas Shadowlands. Gorwooken levou você até as Shadowlands para que possa começar a busca.
+u30642	Sem Música
+u30643	Tenho interesse em correr.
+u30644	Tenho certeza. Aceitamos todos os pilotos, independentemente do status profissional. Estamos tentando manter um grid completo de competidores.
+u30645	Restos
+u30646	Perícia de Classe
+u30647	Perícia de Outra Classe
+u30648	Selecione o Item a Equipar
+u30649	[Com a ajuda de um mapa, você segue até o Mar de Dunas Oriental. Mais adiante há uma área relativamente protegida que mostra sinais de atividade recente.]
+u30650	[Depois de longas horas de viagem, você encontra o caminho de volta ao Mar de Dunas Central.]
+u30651	Bandeira Rakata - Vermelha
+u30652	Bandeira Rakata - Preta
+u30653	Ter o recluso Jolee Bindo no grupo permitiu que você acessasse as Shadowlands Inferiores e continuasse a busca pelo Mapa Estelar.
+u30654	Você matou a Grande Fera. Vasculhe os restos em busca da lâmina de que Freyyr falou.
+u30655	Você matou uma criatura temível que foi atraída para fora do esconderijo pelo ritual Wookiee em que você tropeçou.
+u30656	Grito de Guerra 1 - Não traduzir este texto.
+u30657	Grunhido de Ataque 1 - Não traduzir este texto.
+u30658	Grunhido de Dor 1 - Não traduzir este texto.
+u30659	Morte - Não traduzir este texto.
+u30660	Selecionado - Não traduzir este texto.
+u30661	Grito de Guerra 2 - Não traduzir este texto.
+u30662	Grunhido de Ataque 2 - Não traduzir este texto.
+u30663	Grunhido de Ataque 3 - Não traduzir este texto.
+u30664	Grunhido de Dor 2 - Não traduzir este texto.
+u30665	Tem certeza de que esta é a configuração de grupo que você quer?
+u30666	Você tem menos de 3 personagens no grupo.  Tem certeza de que deseja continuar?
+u30667	Você tem algo à venda ou para troca?
+u30668	Talvez eu tenha algo. Não seria muito um alojamento se eu não conseguisse abastecer os caçadores.
+u30669	Grito de Guerra 1 - Não traduzir este texto
+u30670	Grunhido de Ataque 1 - Não traduzir este texto
+u30671	Grunhido de Dor 1 - Não traduzir este texto
+u30672	Morte - Não traduzir este texto
+u30673	Seleção - Não traduzir este texto
+u30674	De qualquer forma, ele não parece grande coisa como pai, expulsando o filho desse jeito.
+u30675	De qualquer forma, ele não parece grande coisa como pai. Hmpf! Zaalbar se machucou feio com o que quer que tenha acontecido aqui.

@@ -1,0 +1,257 @@
+u28766	k37_enc_tukata
+u28767	Ativar Cena
+u28768	Cena do Corsoven
+u28769	Obelisco Corsoven
+u28770	Desativar Cena
+u28771	Rochas Caindo
+u28772	Cena do Therangen
+u28773	Cena da Alavanca
+u28774	Obelisco Coberto de Runas
+u28775	Obelisco Therangen
+u28776	Gatilho Inicial de Ajunta Pall
+u28777	Gatilho de Ativação do Droide
+u28778	Gatilho Inicial de Shaardan
+u28779	Gatilho de Surgimento de Shaardan
+u28780	Gatilho da Rocha 2
+u28781	Gatilho da Rocha 1
+u28782	Ponto de Passagem de Freedon Nadd 2
+u28783	Ponto de Passagem do Jogador 1
+u28784	Ponto de Passagem do Jogador 2
+u28785	[Porta bloqueada por causa dos tiros de blaster.]
+u28786	[Esta porta está sendo mantida fechada por alguma força e não abrirá agora.]
+u28787	STATUS DO SISTEMA\nPORTA DE ACESSO #44: ABERTA
+u28788	FECHANDO PORTA DE ACESSO #44\nTRANCANDO PORTA DE ACESSO #44
+u28789	STATUS DO SISTEMA\nPORTA DE ACESSO #44: FECHADA
+u28790	[Vapores nocivos envolvem você.]
+u28791	[Seu grupo se engasga e desaba.]
+u28792	Esta grossa tábua de pedra está coberta de runas antigas de um idioma desconhecido. É extremamente fria ao toque e tem uma aura quase sinistra.\nGravado recentemente na lateral da tábua há o que parece ser uma cartilha... sem dúvida destinada a fornecer um meio de traduzir as runas.
+u28793	Gás Nocivo
+u28794	Gatilho de Jorak
+u28795	Gatilho de Jorak 1
+u28796	Ponto de Passagem do Gás
+u28797	Ponto de Passagem de Jorak 1
+u28798	Patrulha de Droides 2
+u28799	Patrulha de Droides 3
+u28800	Patrulha de Droides 4
+u28801	Patrulha de Droides 5
+u28802	Patrulha de Droides 1
+u28803	Ponto de Passagem do Fim do Predador
+u28804	Ponto de Passagem do Início do Predador
+u28805	[Tarde demais, você percebe que os vapores são venenosos.]
+u28806	[Um dia se passa em preparação. Uthar então leva você e Yuthura à tumba Sith. Seus companheiros não têm permissão para ir com você.]
+u28807	[Esta porta está trancada e não abrirá no momento.]
+u28808	[Um dia se passa em preparação. Uthar então leva você e Yuthura à tumba Sith.]
+u28809	Sabre de Luz Sith
+u28810	Este sabre de luz tem um design bastante intrincado, com o punho coberto de runas delicadas e incrustado de marcas negras. Sem dúvida, a finalidade da arma é principalmente cerimonial, embora ela certamente funcione como um sabre de luz deve funcionar.
+u28811	Esta é uma versão incrivelmente grande e poderosa de uma granada de frio comum. Quando usada, a explosão provavelmente atingirá uma área bem grande.
+u28812	Esta é uma versão incrivelmente grande e poderosa de uma granada incendiária comum. Quando usada, a explosão provavelmente atingirá uma área bem grande.
+u28813	Este datapad parece ser o diário de um Sith que, bem obviamente, não passou desta parte do teste final. A maior parte do diário é o relato do Sith sobre como ganhou prestígio suficiente com o Mestre Uthar para fazer este teste... só a última entrada parece tratar do teste em si:\n\n"Parece que preciso atravessar a poça de ácido na câmara central para completar meu teste, mas isso não será fácil. As runas chamam um obelisco de 'Pilar de Fogo'... e o outro de 'Pilar de Gelo'. Só posso supor que um dos pilares leva a um jeito de remover a poça de ácido. Fogo ou gelo... o fogo não criaria vapores tóxicos? Não tenho certeza. Talvez congelar a poça seja mais seguro. Bem... vou me preocupar com isso depois que passar pelas feras terentatek. Se conseguir. Acho que é agora ou nunca."
+u28814	Mochila OOC
+u28815	Nuvem de Gás
+u28816	Poça de Ácido
+u28817	Teto
+u28818	Gatilho Inicial do Fim do Jogo
+u28819	Gatilho Inicial da Poça de Ácido
+u28820	Ponto de Passagem de Recuo
+u28821	Ponto de Passagem da Nuvem de Gás
+u28822	Ponto de Passagem da Granada
+u28823	Ponto de Passagem de Saída de Yuthura
+u28824	Leviathan - Bloco Prisional
+u28825	[FALHA] ACESSO NEGADO!\nSPIKES REJEITADOS\nAS PORTAS DO HANGAR SÓ PODEM\nSER ABERTAS PELA PONTE\nDIGITE O COMANDO\n\n
+u28826	CELAS DESTRANCADAS\nATENÇÃO!\nPRISÃO DE POPA SEM SEGURANÇA!
+u28827	[Computador] Abrir as portas da baia do hangar. (<CUSTOM34> spike(s))\n
+u28828	[Computador] Liberar gás nos alojamentos da guarda de popa. (<CUSTOM32> spike(s))
+u28829	Destrancar as celas de detenção e o depósito de equipamentos da popa.
+u28830	[Computador] Liberar gás nos alojamentos da guarda de bombordo. (<CUSTOM32> spike(s))
+u28831	[SUCESSO] SOBRECARGA NO CONDUTO\nMUDANDO PARA CÂMERA DE SEGURANÇA
+u28832	CELAS DESTRANCADAS\nATENÇÃO: PRISÃO DE\nESTIBORDO SEM SEGURANÇA!\n
+u28833	[Computador] Sobrecarregar o conduto elétrico nos alojamentos de estibordo. (<CUSTOM32> spike(s))
+u28834	[Computador] Destrancar as celas da prisão de estibordo. (<CUSTOM31> spike(s))
+u28835	SAINDO DO SISTEMA...
+u28836	[Seria boa ideia resgatar o resto do seu grupo antes de usar este elevador para deixar o nível.]
+u28837	Droide Desativado
+u28838	Torturador
+u28839	Depósito de Itens Apreendidos
+u28840	AftGas
+u28841	Portgas
+u28842	starboardgas
+u28843	Bandoleira
+u28844	Aprimoramentos de Droide
+u28845	Jaula de Tortura
+u28846	Controle da Tortura
+u28847	Cilindro de Armazenamento
+u28848	Caixa de Armazenamento
+u28849	lev40_gas04
+u28850	lev40_gas10
+u28851	lev40_gas11
+u28852	Leviathan - Ponte
+u28853	[Estas portas de segurança estão seladas por causa do bloqueio contra intrusos. Você terá de achar outro caminho para chegar à ponte.]
+u28854	ATENÇÃO! INTRUSOS DETECTADOS\nACESSO À PONTE PRINCIPAL SELADO\nDIGITE O COMANDO
+u28855	[FALHA] ACESSO NEGADO!\nSPIKES REJEITADOS\nNÃO É POSSÍVEL ANULAR A PORTA\nDE SEGURANÇA POR TERMINAL REMOTO\nDIGITE O COMANDO
+u28856	CASCO DA PONTE DANIFICADO\nCORREDOR DE MANUTENÇÃO PODE OFERECER ACESSO ALTERNATIVO
+u28857	CORREDOR DE MANUTENÇÃO ACESSÍVEL\nPOR CAMINHADA ESPACIAL PELA ECLUSA DO DEPÓSITO
+u28858	[SUCESSO] TRANCAS DO DEPÓSITO\nANULADAS\nACESSO CONCEDIDO\nDIGITE O COMANDO
+u28859	[SUCESSO] TRANCAS DO ARSENAL ANULADAS\nACESSO CONCEDIDO\nDIGITE O COMANDO
+u28860	[Computador] Destrancar a porta de segurança da ponte. (<CUSTOM33> spike(s))
+u28861	[Computador] Abrir as portas da baia do hangar. (<CUSTOM33> spike(s))
+u28862	[Computador] Procurar acesso alternativo à ponte. (1 spike)
+u28863	[Computador] Destrancar o depósito. (<CUSTOM32> spike(s))
+u28864	[Computador] Destrancar o arsenal. (<CUSTOM32> spike(s))
+u28865	CARREGANDO...\nCOMANDO AUXILIAR DA PONTE\nSISTEMA ONLINE
+u28866	[FALHA] ACESSO NEGADO!\nSPIKES REJEITADOS\nAS PORTAS DO HANGAR SÓ PODEM\nSER ABERTAS PELA PONTE\nDIGITE O COMANDO
+u28867	[FALHA] ACESSO NEGADO!\nSISTEMAS DE MIRA DOS DROIDES\nCONTROLADOS PELO SISTEMA\nDA PONTE PRINCIPAL\nDIGITE O COMANDO\n
+u28868	[FALHA] ACESSO NEGADO!\nSISTEMAS DE SUPORTE DE VIDA DA PONTE\nNÃO PODEM SER ANULADOS\nDIGITE O COMANDO\n
+u28869	[SUCESSO] DROIDES DESATIVADOS\nNÃO É POSSÍVEL MUDAR PARA A VISÃO DA CÂMERA\nCÂMERA DE SEGURANÇA CONTROLADA\nPELO SISTEMA DA PONTE PRINCIPAL\nDIGITE O COMANDO
+u28870	[SUCESSO] TORRES DESATIVADAS\nNÃO É POSSÍVEL MUDAR PARA A VISÃO DA CÂMERA\nCÂMERA DE SEGURANÇA CONTROLADA\nPELO SISTEMA DA PONTE PRINCIPAL\nDIGITE O COMANDO
+u28871	[Computador] Liberar gás na ponte. (<CUSTOM32> spike(s))
+u28872	[Computador] Desativar as torres de blaster. (<CUSTOM33> spike(s))
+u28873	Este droide inativo precisa de reparos. Embora bem antigo, ainda parece totalmente funcional.
+u28874	[Sucesso] O droide sai para cumprir suas instruções.
+u28875	O droide está ocupado cumprindo as instruções que você programou antes. Ele não pode ser reprogramado de novo.
+u28876	Programar o droide para investir contra as portas do depósito. (<CUSTOM45> peça(s) de reparo)
+u28877	Você não precisa me matar! Só... só me dê uma dose de kolto! Isso me apaga por horas! Por favor, não quero morrer assim... ferido e indefeso numa cama de hospital!
+u28878	Droide Desativado
+u28879	Anotação do datapad: \nMontamos uma estação de reparo na eclusa do depósito para consertar os danos ao casco da ponte. Peguem os trajes espaciais no arsenal e enviem uma equipe o quanto antes.
+u28880	static
+u28881	Depósito da Ponte
+u28882	Arsenal
+u28883	Equipamento de Segurança
+u28884	Armário de Armaduras
+u28885	Granadas
+u28886	Armário de Armas
+u28887	Traje Espacial
+u28888	lev40_gas23
+u28889	Leviathan - Hangar
+u28890	STATUS DA ECLUSA: FECHADA.
+u28891	SEQUÊNCIA DA ECLUSA INICIADA, 9 SEGUNDOS PARA A DESCOMPRESSÃO.
+u28892	SEQUÊNCIA DA ECLUSA ATIVADA.
+u28893	SEQUÊNCIA DA ECLUSA ENCERRADA.
+u28894	*Grunhido*
+u28895	lev40_combattalk
+u28896	lev40_ambush
+u28897	lev40_finalfight
+u28898	lev40_malfight
+u28899	lev40_bdgunlock
+u28900	lev40_spacewalk
+u28901	Espero que sim.
+u28902	Prisão de Ahto City
+u28903	Pátio Centro-Oeste
+u28904	Shealas Inicia
+u28905	Nilko Inicia
+u28906	Recrutador Sith
+u28907	Alto Tribunal de Ahto
+u28908	Enclave dos Mercenários
+u28909	Para o Centro de Ahto City
+u28910	Droide de Limpeza
+u28911	Somente Pilotos de Swoop
+u28912	Loja de Usados de Yortal
+u28913	Embaixada Sith
+u28914	Pátio Centro-Leste
+u28915	Loja
+u28916	man_yortal
+u28917	from26e
+u28918	WP_man_litedrd01_01
+u28919	WP_man_litedrd01_02
+u28920	WP_man_litedrd01_03
+u28921	WP_man_litedrd02_01
+u28922	WP_man_litedrd02_02
+u28923	WP_man_litedrd02_03
+u28924	WP_man_litedrd02_04
+u28925	WP_man_litedrd02_05
+u28926	WP_man_litedrd02_06
+u28927	Registro da Pista de Swoop
+u28928	Para Ahto City Centro-Leste
+u28929	Chave do Enclave da República
+u28930	Uma chave de acesso às portas externas do Enclave da República em Ahto City.
+u28931	Área de Visitantes
+u28932	Centro de Distribuição de Kolto
+u28933	Pátio Oeste
+u28934	Ahto City
+u28935	Kolto Bruto
+u28936	wp_repkol_end
+u28937	wp_sithkol_end
+u28938	wp_sithkol_start
+u28939	wp_repkol_start
+u28940	WP_man26c_litedrd01_01
+u28941	WP_man26c_litedrd01_02
+u28942	WP_man26c_litedrd01_03
+u28943	WP_man26c_litedrd02_01
+u28944	WP_man26c_litedrd02_02
+u28945	WP_man26c_litedrd02_03
+u28946	Para a Baia de Atracação
+u28947	Oficial do Porto
+u28948	Para Ahto Oeste
+u28949	Mal, para dizer a verdade. Começo a achar que não teremos espécie alguma em nossa exposição zoológica. *suspiro*
+u28950	Entrando na zona de segurança de Ahto City. Câmeras ativadas.
+u28951	Em que a Companhia de Provisões de Ahto City pode ajudar você hoje?
+u28952	Pode ter certeza de que, enquanto Manaan existir, a Companhia de Provisões de Ahto City estará aqui para atender às suas necessidades. Bom dia, senciente.
+u28953	Claro. A Banca de Provisões para Visitantes de Ahto City está aqui para atender você, o cliente.
+u28954	Manaan é o mundo natal de nós, Selkath. Foi aqui que nossa raça viveu e prosperou por incontáveis milênios. Com nosso valioso suprimento de kolto, nos tornamos um ator importante na política intragaláctica.
+u28955	Adotamos uma postura neutra na atual guerra galáctica entre os Sith e a República, pois acreditamos que a violência não é uma solução permanente.
+u28956	Posso ajudar você de outra forma?
+u28957	Ahto City é o centro de comércio de toda Manaan. Na verdade, de todo este setor! É a única fonte conhecida de kolto na galáxia e, portanto, um de seus mundos mais importantes.
+u28958	Esta cidade foi construída por nós, Selkath, para que outras raças e culturas pudessem conhecer as maravilhas que Manaan tem a oferecer.
+u28959	Saudações, humano, e bem-vindo à Banca de Provisões para Visitantes de Ahto City. Estamos aqui para oferecer aos visitantes todo tipo de iguarias e produtos nativos feitos aqui mesmo em Manaan.
+u28960	Temos todo tipo de alimentos e provisões e contatos com revendedores do mundo todo para oferecer a você, o cliente, a melhor experiência de compra possível.
+u28961	Gostaria de vender algo a você.
+u28962	Fale-me sobre Manaan.
+u28963	Vou indo agora.
+u28964	Mercador
+u28965	Baia de Atracação 1
+u28966	Baia de Atracação 2
+u28967	Baia de Atracação 3
+u28968	Baia de Atracação 4
+u28969	camera4
+u28970	camera5
+u28971	camera6
+u28972	camera7
+u28973	Entrada/Saída de Manaan 5
+u28974	Entrada/Saída de Manaan 4
+u28975	Entrada/Saída de Manaan 6
+u28976	Entrada/Saída de Manaan 7
+u28977	man_merch
+u28978	WP_man26_reparg_01
+u28979	WP_man26_reparg_02
+u28980	WP_man26_reparg_03
+u28981	[FALHA] ACESSO NEGADO\nSPIKES INSUFICIENTES\nCONSULTA DE COMANDO?
+u28982	[Este submersível pode ser usado para descer até a Estação de Pesquisa Hrakert, no oceano profundo.]
+u28983	[Afastar-se do submersível.]
+u28984	[Usar o submersível.]
+u28985	Elassa
+u28986	Chave da Baia de Submersíveis
+u28987	Chave da Baia de Submarinos no Enclave da República em Ahto City.
+u28988	Gravação de Assassinato
+u28989	Uma gravação de um homem mais velho assassinando uma jovem Sith.
+u28990	Um cartão de acesso usado para entrar na Base Sith em Ahto City.
+u28991	Chave do Hangar Sith
+u28992	Um cartão-chave do Hangar Reservado dos Sith em Ahto City.
+u28993	Hotel dos Visitantes
+u28994	Embaixada da República
+u28995	Acesso Restrito
+u28996	Pátio Leste
+u28997	Submersível
+u28998	man_tyvark
+u28999	from28a
+u29000	man26_wp_myst03
+u29001	WP_man26_litedrd01_01
+u29002	WP_man26_litedrd01_02
+u29003	WP_man26_litedrd02_01
+u29004	WP_man26_litedrd02_02
+u29005	WP_man26_litedrd02_03
+u29006	WP_man26_litedrd02_04
+u29007	WP_man26_litedrd02_05
+u29008	WP_man26_litedrd03_02
+u29009	WP_man26_litedrd03_03
+u29010	WP_man26_litedrd03_04
+u29011	WP_man26_litedrd03_05
+u29012	WP_man26_litedrd03_06
+u29013	WP_man26_litedrd03_01
+u29014	Manaan - Base Sith
+u29015	CONTROLE DE TROCA DE PRESSÃO
+u29016	ATENÇÃO!\nINUNDAR UMA SALA OCUPADA PODE CAUSAR MORTE!\nCONFIRMAR MUDANÇA DE PRESSÃO?
+u29017	MUDANÇA DE PRESSÃO ABORTADA
+u29018	MUDANÇA DE PRESSÃO INICIANDO...
+u29019	Confirmar.
+u29020	[FALHA] ACESSO NEGADO\nBLOQUEIO FÍSICO EM VIGOR\nSPIKES REJEITADOS
+u29021	COMANDO?
+u29022	[SUCESSO] CONDUTOS SOBRECARREGADOS\nMUDANDO PARA CÂMERA DE SEGURANÇA

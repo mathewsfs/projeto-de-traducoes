@@ -1,0 +1,180 @@
+u29641	[SUCESSO] TRAVA DO ELEVADOR ANULADA\nACESSO CONCEDIDO\nDIGITE O COMANDO
+u29642	FALHA NA BUSCA NO BANCO DE DADOS!\nCÓDIGOS DE LANÇAMENTO PLANETÁRIOS\nNÃO ESTÃO NO SISTEMA
+u29643	[Computador] Sobrecarregar o conduto de energia do alojamento. (<CUSTOM32> spike(s))
+u29644	[Computador] Abrir o elevador de segurança. (<CUSTOM31> spike(s))\n
+u29645	Buscar códigos de lançamento planetário no banco de dados.
+u29646	Sentinela Enferrujado
+u29647	Este datapad contém os códigos necessários para lançar uma nave da superfície do planeta sem ser destruída pelos canhões de mira automática dos Sith.
+u29648	Seg - 1 Energia
+u29649	Seg - 2 Energia
+u29650	Seg - 3 Energia
+u29651	Seg - 4 Energia
+u29652	Terminal de Controle
+u29653	tar09_gasarea
+u29654	tar09_govtlk
+u29655	Taris - Base dos Black Vulkars
+u29656	[FALHA] ACESSO NEGADO!\nSPIKES REJEITADOS\nO SISTEMA DE SEGURANÇA TÉRMICA\nNÃO PODE SER DESATIVADO\nDE UM TERMINAL REMOTO\n\n\n
+u29657	[SUCESSO] TRAVAS DO ELEVADOR ANULADAS\nACESSO CONCEDIDO\nDIGITE O COMANDO
+u29658	[Computador] Desligar os sistemas de segurança térmica. (5 spike(s))
+u29659	[Computador] Sobrecarregar o conduto de energia do alojamento principal. (<CUSTOM32> spike(s))
+u29660	[Computador] Desligar o sistema de segurança do elevador da garagem. (<CUSTOM34> spike(s))
+u29661	[Sucesso] O droide sai para cumprir as instruções que você programou nele.
+u29662	O droide está ocupado cumprindo as instruções que você programou antes. Não pode ser reprogramado agora.
+u29663	Programar o droide para entrar rastejando na piscina e se autodestruir. (<CUSTOM44> peça(s) de reparo)\n
+u29664	SISTEMA ONLINE\nSTATUS DO SISTEMA PENDENTE...
+u29665	FALHA NO SISTEMA\nTEMPERATURA DA SALA \nEXCEDE OS LIMITES TOLERÁVEIS
+u29666	Eu me rendo! Eu me rendo! Por favor, não me mate. Não sou como os outros. Não sou como Brejik e seus novos Vulkars!
+u29667	Sou um Vulkar, mas estava aqui muito antes de Brejik assumir. Fui Vulkar quando isso significava alguma coisa. Quando tínhamos honra.
+u29668	Aí Brejik e seus seguidores assumiram e transformaram nossa gangue num bando de bandidos violentos e delinquentes sedentos de sangue. Agora tratam todos nós, os Vulkars originais, como cidadãos de segunda classe.
+u29669	Eu, por exemplo. Eu era um dos Vulkars de mais alta patente da gangue. Agora estou preso na guarda aqui nos fundos, tudo graças a Brejik!
+u29670	Bem, não vou simplesmente me entregar e deixar você me matar!
+u29671	Claro, claro. O que você quiser saber. Não é como se eu devesse alguma coisa àquele lorde da escória, Brejik.
+u29672	Obrigado. Muito obrigado. E não se preocupe, não vou dar trabalho no caminho de saída. Aliás, espero que você derrube Brejik e seus Vulkars!
+u29673	Sei. Você acha que Brejik deixaria um troféu desses aqui com esta escória? Deve tê-la escondida em algum lugar seguro, imagino. Em algum lugar fora desta base.
+u29674	Ah, sim - aquele aparelho que Brejik roubou dos Beks. Ele guarda o acelerador na garagem do porão. A única descida é pelo elevador de segurança nos fundos da base.
+u29675	Mas o elevador de segurança é protegido por canhões laser de mira automática. Você será vaporizado antes de chegar perto, a menos que consiga um cartão de acesso.
+u29676	Acho que talvez seja possível invadir o banco de computadores principal perto da frente da base e anular o sistema de segurança, mas eu com certeza não conseguiria.
+u29677	Se eu tivesse um, daria a você. Mas Brejik só os entrega aos seus tenentes. Você teria que conseguir um cartão de acesso com um deles, mas duvido que simplesmente o entregariam.
+u29678	Venho tentando juntar coragem para ir embora, mas não é tão fácil. Os seguidores de Brejik caçam quem deixa a gangue Vulkar. Ele diz que não deixa traidores viverem. Ha!
+u29679	Brejik e seus seguidores são os verdadeiros traidores. Eles se voltaram contra Gadon e agora massacram os Beks nas ruas... e quem mais cruzar o caminho.
+u29680	Brejik sabe que ninguém de caráter seguiria de bom grado um líder como ele, então usa brutalidade e violência para se manter no poder.
+u29681	Desculpe - só luto até a morte!
+u29682	Do que você está falando? Você é um Vulkar, não é?
+u29683	Sinto muito, mas é arriscado demais deixar você viver.
+u29684	Vou deixar você viver. Vá, saia daqui!
+u29685	Se odeia tanto Brejik, por que não deixa a gangue?
+u29686	Cartão-chave do Elevador
+u29687	Este é um cartão de acesso usado para liberar acesso a terminais de segurança.
+u29688	tar10_turrettrig
+u29689	ENCERRANDO SESSÃO...
+u29690	[Computador] Desativar as torretas. (<CUSTOM33> spike(s))
+u29691	[Computador] Inundar de gás a sala de recreação dos soldados. (<CUSTOM32> spike(s))
+u29692	Este velho droide foi deixado aqui para aguardar conserto de um dos mecânicos Vulkar.
+u29693	Spice Embalado
+u29694	Este é um pequeno pacote de spice processado.
+u29695	Crachá de Mecânico
+u29696	Este cartão é usado pelos mecânicos para ter acesso aos vários níveis da base Vulkar.
+u29697	Esta bateria de uso industrial é surpreendentemente pesada.
+u29698	Encontro com Vulkars
+u29699	Armário Pessoal
+u29700	Chega de lengalenga! Entregue esse acelerador.
+u29701	Você tem razão, não sou um dos Beks. Meu nome é <FullName>.
+u29702	[Parece que você precisará de um passe especial para abrir esta porta.]
+u29703	O droide está ocupado cumprindo as instruções que você programou antes. Não é possível reprogramá-lo agora.
+u29704	Reprogramar o droide para arrombar as portas da doca de carga. (<CUSTOM45> peça(s) de reparo)
+u29705	Embora não seja muito grande, o acelerador protótipo de swoop é surpreendentemente pesado. Sem ser especialista em construção de swoops, é difícil imaginar como este dispositivo tão simples pode valer tanto.
+u29706	Este cartão-chave dá acesso à maior parte das áreas restritas da garagem Vulkar.
+u29707	Doca de Carga
+u29708	Escudos de Radiação
+u29709	Swoop
+u29710	tar10_radtrap
+u29711	Taris - Base dos Hidden Beks
+u29712	Aquela... humana! Estou... fora de mim com a arrogância dela. Você! Todos da sua espécie se colocam em pedestais tão irritantes?!
+u29713	Viu, essa mesma atitude! Aquele olhar de "nem fale comigo" que ela tinha! Juro que "Helena" deve ser a palavra de vocês para rancor de fosso.
+u29714	Saia do seu caminho, saia do caminho dela. Já saí da cantina e agora nem posso andar na rua. Humanos arrogantes! Todos vocês!
+u29715	O quê? Não... mas você não entende. Aquela mulher, acho que não gostava que respirássemos o mesmo ar. Parecia a rainha do planeta.
+u29716	Acho que não quero ser tão rude. Foi tão frustrante lidar com ela. Se ela se achava boa demais para a cantina, por que não foi embora?
+u29717	Sem ofensa, mas sua companheira aqui se parece especialmente com ela.
+u29718	Se aquela mulher é sua mãe, meus pêsames. Ela está expulsando os clientes habituais da cantina neste exato momento.
+u29719	Se a vi? Humano, você não a perderia de vista nem se tentasse. Ela entrou na cantina como se fosse a dona do lugar.
+u29720	Provavelmente. Acho que ninguém superaria a atitude dela, então não vai embora. Eu não volto enquanto ela estiver lá, porém.
+u29721	Você está mesmo procurando por ela? Vocês, humanos, estão todos loucos.
+u29722	Você devia sentir vergonha de dividir a espécie com aquela... aquela criatura. Juro que "Helena" deve ser a palavra de vocês para rancor de fosso.
+u29723	Para trás, tolo! Não gosto do seu tom!
+u29724	Só saia da minha frente.
+u29725	Você parece ter muito ódio de outras espécies.
+u29726	Helena? Bastila, esse não é o nome da sua mãe?
+u29727	Ela ainda está lá?
+u29728	Como? Do que você está falando?
+u29729	Um típico droide utilitário.
+u29730	Maana
+u29731	Demknot
+u29732	Um Duros agitado, claramente de péssimo humor.
+u29733	Espaçoporto
+u29734	Alojamento de Caça
+u29735	Escritório da Czerka
+u29736	Cantina de Anchorhead
+u29737	Conversa de Maana Demknot
+u29738	Gatilho de Maana Demknot
+u29739	Ponto de Passagem de Manna Demknot
+u29740	tat18aa_tat17aa
+u29741	Olá, capitão. Vejamos... ah, sim. Aqui está. Parece que a remessa foi entregue na sua nave, como pedido.
+u29742	De qualquer modo, os gizka são seus. Um dos carregadores disse que o caixote se abriu quando o colocou no seu porão... alguns bichinhos podem ter escapado.
+u29743	Vire para cá, fassa para gammenda! Os clientes voltaram e precisamos ver bem eles! Aí está você, de volta para economizar seus créditos.
+u29744	Quem aquele? Vire, seu gunda fasca, os clientes estão falando! Assim é melhor. Olá, cliente! Compre de Mic'Tunan'Jus e economize seus créditos!
+u29745	E como dizíamos, não vendemos nada se você não pedir, então chegue perto e veja o que Mic'Tunan'Jus pode, nós dois, fazer por você.
+u29746	E não seja tímido. É só pedir para ver o que quer. Se você não olhar bem, não vendemos a mercadoria.
+u29747	Você vai querer guardar seu dinheiro para a sua swoop, apostamos. Sim, tem cara de campeão. Teremos o que precisa.
+u29748	Sim, economize, porque nunca se sabe quando virão tempos difíceis. A galáxia é perigosa, dizemos, mesmo antes de sabermos dos problemas dos Sith em Korriban.
+u29749	Sim, economize, porque nunca se sabe quando as coisas se viram de ponta-cabeça. Veja a Czerka. Ouvimos... bem, as coisas não vão bem no posto de Kashyyyk, temos certeza de que você sabe.
+u29750	Muito importante economizar hoje em dia, Thuursa sabe que é verdade. Os preços do kolto tornam a cura cara, mas não dá para ficar sem, temos certeza.
+u29751	Esperamos seu retorno. Quem tem créditos é sempre bem-vindo.
+u29752	Estamos aqui para servir. O que precisa saber?
+u29753	Só o que todo mundo comenta: Taris, os Sith e o vento de mudança. Pode ser bom para os negócios, pode ser ruim.
+u29754	Tudo o que sabemos é que gente sábia fica na sua e sai do caminho. Algo para sempre lembrar à sua outra metade. Er... se você tiver uma.
+u29755	Não saímos do lugar desde que você perguntou da última vez. A poeira de Tatooine maltrata nosso couro, e o sol é mais cruel do que precisava ser.
+u29756	Não tanto quanto deveríamos. Se soubéssemos mais, teríamos negócios melhores. Viajantes gostam mais de nós. Colonos não têm muito para trocar.
+u29757	Não viajamos longe pela própria Tatooine, entende. O clima não é como o do nosso lar. Seco demais. Seco demais mesmo.
+u29758	Sempre confie nos locais, mesmo que eles não confiem em você. São eles que realmente sabem o que está acontecendo. Vale em qualquer mundo.
+u29759	De novo você pergunta, mas não mudamos. Só um mercador honesto da Orla.
+u29760	Mic'Tunan'Jus é só um humilde mercador da Orla. O que gostaria de saber sobre nós?
+u29761	Perdoamos a pergunta porque você só conhece uma mente... ou ao menos uma de cada vez. Somos um agora, mas nem sempre fomos.
+u29762	Crescemos juntos, unidos desde a idade da escolha, quando nos tornamos inteiros. Não como você. Você é metade do que deveria ser, como um brood-squeeler.
+u29763	Er, não que queiramos ofender você. Não queremos perder negócio. É só o nosso jeito de ser Paaerduag.
+u29764	Só porque *você* não ouve, não quer dizer que não esteja lá.
+u29765	Supomos que as rotas comerciais tiveram de nos chamar de alguma coisa. Com uma boca só, o mundo é Sorjus, bem longe da Rota Comercial Perlemiana.
+u29766	É uma parada sem importância, admitimos. Partimos para a vida de comércio porque somos fortes e bons de conversa. Nos demos bem.
+u29767	Sim, claro. Não queremos atrapalhar seus assuntos importantes. Por favor, dê uma olhada.
+u29768	Preciso ir agora.
+u29769	Ouviu algum boato de fora do planeta?
+u29770	Sabe algo sobre Tatooine?
+u29771	A quem eu poderia perguntar para obter mais informações?
+u29772	Você é uma criatura ou duas?
+u29773	Sua outra metade não fala muito.
+u29774	De onde você vem?
+u29775	Só me mostre o que tem à venda.
+u29776	Mic'Tunan'Jus
+u29777	Orgu
+u29778	Um mercador incomum. Ou um par de mercadores.
+u29779	Saída para Anchorhead
+u29780	Gatilho de JorUl
+u29781	Quiosque de Orgultoovak
+u29782	[Este droide não responde. Obviamente precisa de reparos extensos. Pelo que você sabe, pode estar largado no deserto há anos.]
+u29783	Droide Inoperante
+u29784	Um droide de protocolo danificado. Não foi mantido em bom estado de conservação.
+u29785	Loja de Droides de Yuka Laka
+u29786	Depósito de Fazza
+u29787	Hã? O que é isto? Uma caixa? Ah... *aquela* caixa.
+u29788	Sim, sei de que caixa você está falando. Achei que ela devia ter chegado há um mês. Fez um desvio, é?
+u29789	Ah, deixa para lá. Você abriu a caixa?
+u29790	Não, não faz diferença. Sei o que tem na caixa e isso me basta.
+u29791	Suponho que esteja esperando algum pagamento agora, é? Dou 2000 créditos pela caixa, e você pode seguir seu caminho.
+u29792	Boa decisão. Aqui está. Dê um alô a Lurze por mim.
+u29793	Acha, é? Lembro que você não é dono da caixa. É só um entregador. Se tem problema com o pagamento, fale com Lurze.
+u29794	[Falha] Não, quero que você vá embora. Ofereci meu melhor preço e é isso que vai aceitar. Contrabandistas não são difíceis de achar.
+u29795	[Sucesso] Hmm... Pagarei mais... mas não gosto disso. Pegue seu dinheiro e deixe-me voltar aos negócios da corrida.
+u29796	[Falha] E eu espero que minhas mercadorias sejam entregues no prazo. Se tem problema com o preço, fale com Lurze.
+u29797	Vou mandar alguns dos meus funcionários do espaçoporto descarregarem a caixa da sua nave, então pegue os créditos e vá. Tenho outras coisas para resolver aqui.
+u29798	[Sucesso] A caixa não é perigosa, a menos que você seja tolo o bastante para abri-la. Mas gosto da sua coragem, humano. Darei 2500 créditos.
+u29799	Vou mandar alguns dos meus funcionários do espaçoporto descarregarem a caixa da sua nave. Pegue os créditos e vá. Dê um alô a Lurze por mim.
+u29800	Hã? Você abriu e ainda está vivo para me entregar? Impressionante. Mais provável que esteja mentindo, mas não me importo.
+u29801	Talvez sim, talvez não. Acho que não abriu, ou não estaria aqui me entregando.
+u29802	Esperteza sua. Assim se vive mais.
+u29803	Tenho uma caixa para você. Enviada por Lurze.
+u29804	Faz diferença?
+u29805	Aceito.
+u29806	Só isso? Talvez eu fique com a caixa até conseguir um preço melhor.
+u29807	[Persuasão da Força] Você quer me pagar um pouco mais.
+u29808	[Persuadir] Espero um pouco mais por transportar mercadorias perigosas.
+u29809	Abri. Foi... muito interessante.
+u29810	Claro que abri. Você não abriria?
+u29811	Coordenador da Pista
+u29812	Loja da Cantina
+u29813	Armazém da Czerka
+u29814	Recompensas de Gaffi
+u29815	PowerUp
+u29816	Engine01
+u29817	Engine02
+u29818	Engine03
+u29819	Engine04
+u29820	Engine05

@@ -1,0 +1,140 @@
+u26905	[Computador] Reprogramar os droides sentinela para atacar tudo. (<CUSTOM34> spike(s))
+u26906	[Computador] Desativar os droides sentinela. (<CUSTOM33> spike(s))
+u26907	[Computador] Desativar as torretas sentinela. (<CUSTOM33> spike(s))
+u26908	[Computador] Liberar gás em [sala] ou sobrecarregar o conduto de energia. (<CUSTOM32> spike(s)) (Só uma destas opções deve aparecer.)
+u26909	[Computador] Abrir todas as portas de segurança. (<CUSTOM31> spike(s))\n(Isto não abre as portas da trama)
+u26910	Destrancar as celas de detenção. \n(Este é um exemplo de opção do caminho crítico que não exige spikes de computador. Aparece antes da tela de invasão.)
+u26911	Este droide está danificado e inativo.
+u26912	O droide ativa o modo de patrulha e sai para cumprir as instruções que você programou.
+u26913	Você deixa o droide em paz por enquanto.
+u26914	[Falha] Você não tem peças de reparo. Você deixa o droide em paz por enquanto.
+u26915	O droide agora está ativo. Ele atacará quaisquer inimigos que entrem em alcance.
+u26916	[Falha] Você não tem peças de reparo suficientes.
+u26917	[Sucesso] Modo de patrulha ativado. Quando você encerrar esta sessão, o droide começará a patrulha e destruirá os inimigos que encontrar.
+u26918	AVISO: Quando você encerrar esta sessão, o programa do droide ficará travado. Você não poderá mais modificar o droide.
+u26919	[Sucesso] O droide ativa seu programa e sai para cumprir as suas instruções.
+u26920	[Sucesso] Os escudos do droide agora estão ativos.
+u26921	[Sucesso] O droide agora está configurado para precisão máxima.
+u26922	[Sucesso] O droide agora está configurado para poder de fogo máximo.
+u26923	O droide está em plena rota de patrulha. Você não pode mais reprogramá-lo.
+u26924	Deixar em paz.
+u26925	Reativar o droide. (1 peça de reparo)
+u26926	Ativar o modo de patrulha do droide. (<CUSTOM45> peça(s) de reparo)
+u26927	Programar o droide para se chocar contra o campo de força. (<CUSTOM46> peça(s) de reparo)\n[Este é um exemplo de opção da trama que o jogador pode escolher para superar um obstáculo específico. Isto deve fazer o droide ser destruído]\n
+u26928	Ativar os escudos do droide. (<CUSTOM44> peça(s) de reparo)
+u26929	Otimizar os sistemas de mira do droide. (<CUSTOM43> peça(s) de reparo)
+u26930	Otimizar o armamento do droide. (<CUSTOM42> peça(s) de reparo)
+u26931	A Star Forge está sendo atacada por toda a frota da República! Se eu não usar minha Meditação de Batalha para virar a maré, as naves capitais do Almirante Dodonna destruirão a Star Forge.
+u26932	Preciso ficar aqui no centro de comando para usar minha Meditação de Batalha da melhor forma contra o nosso inimigo. Se eu não ficar, a Star Forge estará perdida!
+u26933	Você deve enfrentar Malak sem mim. Encontre-o, mate-o e reivindique o título de Lorde Sombrio dos Sith!
+u26934	Você sabe se dá para fazer alguma coisa sobre todos esses gizka a bordo?
+u26935	Pode me ajudar com o meu probleminha com clandestinos?
+u26936	Você me conta depois. Quero perguntar outra coisa.
+u26937	Talvez outra hora. Quero perguntar outra coisa.
+u26938	Você viu todos esses gizka na nave?
+u26939	Pode nos ajudar com o nosso probleminha com clandestinos?
+u26940	Você sabe se dá para fazer alguma coisa sobre todos esses gizka?
+u26941	Tem algum conselho sobre o nosso pequeno clandestino?
+u26942	Desembuche logo.
+u26943	Eu não pedi seu conselho, nem preciso dele.
+u26944	Isso resolve a questão, acho.
+u26945	Bip bip bip-up!
+u26946	Com licença, por favor, mas sou necessário em outro lugar.
+u26947	Não posso prestar assistência, cidadão. Siga seu caminho.
+u26948	Temos um probleminha com clandestinos. Pode ajudar?
+u26949	Você sabe alguma coisa sobre esses gizka, HK?
+u26950	Você viu todos esses gizka que temos a bordo?
+u26951	Temos um clandestino na nave. Tem algum conselho para mim?
+u26952	Eu... eu a idolatrava, e as histórias que contavam sobre ela. Ela era tudo o que eu sonhava que um Jedi pudesse ser. Ainda acredito que era assim.
+u26953	Eu queria saber se você poderia me ajudar com o nosso probleminha com clandestinos.
+u26954	Você sabe alguma coisa sobre essas criaturas, os gizka?
+u26955	Tem alguma dica sobre o nosso pequeno clandestino?
+u26956	Desculpe, mas não temos tempo para isso agora.
+u26957	Uip-bup-bip-bip!
+u26958	Bip-bup.
+u26959	Bip-uup-uu.
+u26960	Você não fala muito, não é?
+u26961	É só se manifestar se tiver algum conselho.
+u26962	Você nem sabe o que eu ia perguntar!
+u26963	Você sabe alguma coisa sobre como lidar com gizka?
+u26964	Na verdade, tenho um probleminha com clandestinos.
+u26965	Guerreiro de Elite Rakatan
+u26966	Guerreiro Ancião
+u26967	Guerreiro de Elite Ancião
+u26968	Rancor Jovem
+u26969	Rakata
+u26970	Camponês Sand People
+u26971	Roupas
+u26972	Manto de Jedi Sombrio
+u26973	Manto de Cavaleiro Jedi Sombrio
+u26974	Manto de Mestre Jedi Sombrio
+u26975	Sonda de Sensor
+u26976	Sonda de Demolições Verpine
+u26977	Sonda de Demolições Bothan
+u26978	Peças
+u26979	Baralho de Pazaak
+u26980	Este é um baralho de Pazaak padrão, com as cartas do baralho auxiliar incluídas.
+u26981	Mina de Clarão, Menor
+u26982	Mina de Clarão, Média
+u26983	Mina de Clarão, Mortal
+u26984	Mina de Fragmentação, Menor
+u26985	Mina de Fragmentação, Média
+u26986	Mina de Fragmentação, Mortal
+u26987	Mina de Plasma, Menor
+u26988	Mina de Plasma, Média
+u26989	Mina de Plasma, Mortal
+u26990	Mina de Gás Venenoso, Menor
+u26991	Mina de Gás Venenoso, Média
+u26992	Mina de Gás Venenoso, Mortal
+u26993	Mira
+u26994	Célula de Energia Aprimorada
+u26995	Divisor de Feixe
+u26996	Gatilho Sensível
+u26997	Reforço de Armadura
+u26998	Forro de Malha
+u26999	Célula de Vibração
+u27000	Liga de Fixação de Durasteel
+u27001	Projetor de Energia
+u27002	Pistola Instamorte
+u27003	A arma mais comum entre valentões e contrabandistas, a pistola blaster dispara um feixe de partículas de alta energia projetado para combate a curta distância.
+u27004	Estas armas exóticas são raras e, na maioria das vezes, associadas a Jedi atraídos pelo Lado Sombrio da Força, para quem a agressividade temerária é, às vezes, considerada uma vantagem.
+u27005	Blaster de Repetição Médio
+u27006	Cristal, Azul
+u27007	Especial:\nItem de Aprimoramento, Sabre de Luz\n\nCor da Lâmina: Azul\n\nUm cristal lapidado usado na construção de um sabre de luz. Brilha tenuemente com uma luz azul interior.
+u27008	Cristal, Amarelo
+u27009	Especial:\nItem de Aprimoramento, Sabre de Luz\n\nCor da Lâmina: Amarelo\n\nUm cristal lapidado usado na construção de um sabre de luz. Brilha tenuemente com uma luz amarela interior.
+u27010	Cristal, Verde
+u27011	Especial:\nItem de Aprimoramento, Sabre de Luz\n\nCor da Lâmina: Verde\n\nUm cristal lapidado usado na construção de um sabre de luz. Brilha tenuemente com uma luz verde interior.
+u27012	Cristal, Violeta
+u27013	Especial:\nItem de Aprimoramento, Sabre de Luz\n\nCor da Lâmina: Violeta\n\nUm cristal lapidado usado na construção de um sabre de luz. Brilha tenuemente com uma luz violeta interior.
+u27014	Cristal, Vermelho
+u27015	Especial:\nItem de Aprimoramento, Sabre de Luz\n\nCor da Lâmina: Vermelho\n\nUm cristal lapidado usado na construção de um sabre de luz. Brilha tenuemente com uma luz vermelha interior.
+u27016	Os sabres de luz podem vir em estilos mais curtos, muitas vezes usados na mão secundária durante o combate com duas armas. Como nas versões maiores, diferentes cristais de foco podem produzir efeitos adicionais.
+u27017	Mapa Estelar
+u27018	Limite de criaturas hostis
+u27019	Iniciar Predador
+u27020	K_LAST_LOCATION
+u27021	wp_homebase
+u27022	Uma Caçada no Deserto
+u27023	O caçador Twi'lek Komad rastreou um dragão krayt até a toca e quer ajuda para fazer a criatura sair.
+u27024	Komad sustenta que a única maneira de atrair o dragão krayt para fora da toca é tentá-lo com bantha. Será preciso levar os bantha até a posição com ração de bantha. Alguns Sand People podem carregar ração, e também pode haver um pouco no enclave. O vendedor do espaçoporto de Anchorhead também pode ter.
+u27025	Komad está morto, mas já lhe disse como atrair o dragão krayt para fora da toca. Você terá de levar os bantha até a posição, tentando-os com ração de bantha. Alguns Sand People podem carregar ração, e também pode haver um pouco no enclave. O vendedor do espaçoporto de Anchorhead também pode ter.
+u27026	Como Komad disse para fazer, vários bantha estão seguindo você, atraídos pelo cheiro da ração. Você deve levá-los até a entrada da toca do dragão krayt.
+u27027	A caçada foi um sucesso e o dragão krayt está morto. O que quer que esteja escondido nas profundezas da toca agora é seu para reivindicar.
+u27028	Como Komad disse, você agora tem a ração de bantha de que precisa para atrair os bantha do Mar de Dunas Leste até a toca do dragão krayt.
+u27029	Os bantha estão posicionados na entrada da toca do dragão krayt. A fera pode surgir a qualquer momento.
+u27030	Um Sith em Dúvida
+u27031	Você encontrou um aluno chamado Kel Algwinn, um aluno incomum da academia Sith que confessou ter fortes dúvidas de que este seja o lugar certo para ele. Tal informação seria perigosa se caísse em mãos erradas.
+u27032	Você encontrou um Sith chamado Kel Algwinn que realmente não pertencia à academia... e disse isso a ele. Embora os Sith possam discordar do seu conselho, Kel o levou a sério e foi embora imediatamente. Talvez seja o melhor.
+u27033	Você encontrou um Sith chamado Kel Algwinn que realmente não pertencia à academia... na verdade, você o aconselhou a pensar em se juntar aos Jedi. Kel levou o conselho a sério e decidiu deixar os Sith e pensar no assunto. Quem sabe? Talvez um dia você o encontre nas fileiras da Ordem?
+u27034	Você contou a Lashowe sobre as dúvidas de Kel Algwinn em permanecer na academia Sith. Há pouco motivo para crer que ela hesitaria em repassar essa informação ao Mestre Uthar. Provavelmente você não verá mais Kel Algwinn.
+u27035	O Mestre Uthar foi informado das dúvidas de Kel Algwinn. Ficou muito impressionado com a sua crueldade e comentou que Kel seria "chamado para uma conversa" em breve.
+u27036	Você encontrou um aluno Sith chamado Kel Algwinn, cheio de dúvidas sobre se pertencia ou não à academia. Sem surpresa, foi fácil provocá-lo até a fúria e matá-lo. Agora não há mais dúvidas.
+u27037	Uma Busca pela Star Forge
+u27038	O Conselho Jedi ordenou que você procure os antigos Mapas Estelares espalhados pela galáxia, na esperança de descobrir a localização da misteriosa Star Forge, como Revan e Malak fizeram antes de você.
+u27039	Você descobriu outro antigo Mapa Estelar nas Tumbas Sith de Korriban. Como antes, o mapa está incompleto. Mas cada mapa que você encontra preenche mais peças que faltam no quebra-cabeça. Com sorte, quando encontrar todos os Mapas Estelares, eles lhe darão a localização da Star Forge.
+u27040	Você descobriu outro antigo Mapa Estelar no Mar de Dunas de Tatooine. Como antes, o mapa está incompleto. Mas cada mapa que você encontra preenche mais peças que faltam no quebra-cabeça. Com sorte, quando encontrar todos os Mapas Estelares, eles lhe darão a localização da Star Forge.
+u27041	Você descobriu outro antigo Mapa Estelar na superfície sem sol de Kashyyyk. Como antes, o mapa está incompleto. Mas cada mapa que você encontra preenche mais peças que faltam no quebra-cabeça. Com sorte, quando encontrar todos os Mapas Estelares, eles lhe darão a localização da Star Forge.
+u27042	Você descobriu outro antigo Mapa Estelar sob os oceanos de Manaan. Como antes, o mapa está incompleto. Mas cada mapa que você encontra preenche mais peças que faltam no quebra-cabeça. Com sorte, quando encontrar todos os Mapas Estelares, eles lhe darão a localização da Star Forge.
+u27043	Você descobriu o último dos Mapas Estelares e agora tem as coordenadas de hiperespaço que levarão você à Star Forge e a um confronto final com Malak. Só resta torcer para não ser tarde demais, pelo bem de Bastila... e de toda a galáxia.
+u27044	Ao se aproximar da Star Forge, a Ebon Hawk foi vítima de um campo disruptor e caiu em um planeta não mapeado. Para escapar deste mundo, você precisará encontrar um modo de desativar o campo disruptor, além de achar as peças necessárias para consertar sua nave.

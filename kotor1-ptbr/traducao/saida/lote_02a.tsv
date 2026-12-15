@@ -1,0 +1,230 @@
+u01203	Habilidades Padrão:\n\nDado de Vida: d8\n\nProficiências:\nProficiência em armas simples\nProficiência em pistolas blaster\nProficiência em rifles blaster\nProficiência em armadura (leve)\nProficiência em armadura (média)\n\nPontos de Perícia (*4 no 1º nível): (6 + mod. de Int) / 2
+u01204	Habilidades Padrão:\n\nDado de Vida: d10\n\nProficiências:\nProficiência em armas simples\nProficiência em pistolas blaster\nProficiência em rifles blaster\nProficiência em armas pesadas\nProficiência em armas corpo a corpo\nProficiência em armadura (leve)\nProficiência em armadura (média)\nProficiência em armadura (pesada)\n\nPontos de Perícia (*4 no 1º nível): (2 + mod. de Int) / 2
+u01205	Esta será minha última ação.
+u01206	Habilidades Padrão:\n\nDado de Vida: d6\n\nProficiências:\nProficiência em armas simples\nProficiência em pistolas blaster\nProficiência em rifles blaster\n\nPontos de Perícia (*4 no 1º nível): (8 + mod. de Int) / 2
+u01207	Habilidades Padrão:\n\nDado de Vida: d10\nDado de Força: d8\n\nProficiências:\nProficiência em armas simples\nProficiência em pistolas blaster\n\nPontos de Perícia (*2 no 1º nível): (2 + mod. de Int) / 2
+u01208	Habilidades Padrão:\n\nDado de Vida: d8\nDado de Força: d10\n\nProficiências:\nProficiência em armas simples\nProficiência em pistolas blaster\n\nPontos de Perícia (*2 no 1º nível): (2 + mod. de Int) / 2
+u01209	Habilidades Padrão:\n\nDado de Vida: d6\nDado de Força: d10\n\nProficiências:\nProficiência em armas simples\nProficiência em pistolas blaster\n\nPontos de Perícia (*4 no 1º nível): (4 + mod. de Int) / 2
+u01210	Habilidades Padrão:\n\nDado de Vida: d10\n\nProficiências:\nProficiência em pistolas blaster\nProficiência em rifles blaster\nProficiência em armas pesadas\nProficiência em armadura (leve)\nProficiência em armadura (média)\nProficiência em armadura (pesada)\n\nPontos de Perícia (*4 no 1º nível): (2 + mod. de Int) / 2
+u01211	Habilidades Padrão:\n\nDado de Vida: d6\n\nProficiências:\nO Droide Especialista não pode equipar armas. Em vez disso, ele tem uma arma instalada.\n\nPontos de Perícia (*4 no 1º nível): (8 + mod. de Int) / 2
+u01212	Talentos Bônus
+u01213	Talentos Padrão
+u01214	Porta de Manaan 1
+u01215	Difícil
+u01216	Impossível
+u01217	Fácil
+u01218	Muito Fácil
+u01219	Porta de Manaan 2
+u01220	Porta de Korriban 1
+u01221	Porta de Korriban 2
+u01222	Porta Rakata 1
+u01223	Porta Rakata 2
+u01224	Porta de Taris 1
+u01225	Porta de Taris 2
+u01226	Porta de Taris 3
+u01227	Porta de Taris 4
+u01228	Porta de Tatooine 1
+u01229	Loop de Firaxa
+u01230	Porta Sith 1
+u01231	Porta Sith 2
+u01232	Porta de Kashyyyk 1
+u01233	1 / Minuto
+u01234	1 / 2 Minutos
+u01235	1 / 3 Minutos
+u01236	1 / 4 Minutos
+u01237	1 / 5 Minutos
+u01238	Disfarce de Sand People
+u01239	Roupas Simples
+u01240	Porta de Dantooine 1
+u01241	Porta de Korriban 3
+u01242	Porta de Tatooine 2
+u01243	Porta de Tatooine 3
+u01244	Você me subestima. Existem outros caminhos até aqui embaixo além dos submarinos da República. Uma nave pequena com as armas certas abre caminho à força por entre aqueles tubarões firaxianos.
+u01245	Quando cheguei ao fundo do oceano, só me restou vir para cá e esperar. Eu sabia que você acabaria voltando por este caminho.
+u01246	Vejo que trouxe reforços, Calo. Percebeu que éramos demais para você sozinho, é?
+u01247	Você veio de muito longe só para morrer, Calo!
+u01248	Acha que tive sorte da última vez? Tudo bem, vamos fazer de novo!
+u01249	Espere, Calo... talvez a gente possa chegar a um acordo.
+u01250	Voz Desconhecida
+u01251	Sem Esforço
+u01252	Moderado
+u01253	Desafiador
+u01254	Muito Difícil
+u01255	Avassalador
+u01256	acerto
+u01257	morto
+u01258	erro
+u01259	Teste de Reflexos
+u01260	Teste de Fortitude
+u01261	Teste de Vontade
+u01262	Energia
+u01263	golpe crítico
+u01264	sucesso
+u01265	falha
+u01266	Minas
+u01267	vs.
+u01268	falha crítica
+u01269	sucesso impossível
+u01270	Efeito Mental
+u01271	Eletricidade
+u01272	<CUSTOM0>: <CUSTOM1>
+u01273	<CUSTOM0> sofreu dano: <CUSTOM2>
+u01274	<CUSTOM0> causa <CUSTOM2> de dano a <CUSTOM1>
+u01275	<CUSTOM0> ataca <CUSTOM1> : *<CUSTOM2>* : (<CUSTOM3> <CUSTOM4> <CUSTOM5> = <CUSTOM6><CUSTOM7>)
+u01276	<CUSTOM0> tenta <CUSTOM1> em <CUSTOM2> : *<CUSTOM3>* : (<CUSTOM4> <CUSTOM5> <CUSTOM6> = <CUSTOM7><CUSTOM8>)
+u01277	<CUSTOM0> <CUSTOM1>. <CUSTOM2>! <CUSTOM3> (rolagem <CUSTOM4><CUSTOM5>) vs. CD <CUSTOM6>
+u01278	<CUSTOM0> matou <CUSTOM1>: <CUSTOM2> XP
+u01279	<CUSTOM0> <CUSTOM1> <CUSTOM2>: <CUSTOM3> (rolagem <CUSTOM4> <CUSTOM5> <CUSTOM6> <CUSTOM7>) vs. CD <CUSTOM8>
+u01280	Escolher 20
+u01281	Ataque de Toque à Distância
+u01282	Ataque de Toque Corpo a Corpo
+u01283	<CUSTOM0> : Rolagem de Iniciativa : <CUSTOM1> : (<CUSTOM2> <CUSTOM3> <CUSTOM4> = <CUSTOM5>)
+u01284	resistiu
+u01285	falhou
+u01286	sucesso automático
+u01287	acerto automático
+u01288	: Rolagem de Ameaça: <CUSTOM0>
+u01289	chance de erro do atacante: <CUSTOM0>%
+u01290	alvo oculto: <CUSTOM0>%
+u01291	usa
+u01292	Mina
+u01293	<CUSTOM0> universal
+u01294	<CUSTOM0> físico
+u01295	<CUSTOM0> saiu do grupo.
+u01296	<CUSTOM0> entrou no grupo.
+u01297	<CUSTOM0> agora é o líder do grupo.
+u01298	O objeto está ocupado e não pode falar com você agora.
+u01299	O alvo precisa notar você para que use esta habilidade.
+u01300	Essa ação não é permitida no seu estado atual.
+u01301	Esse objeto não está trancado.
+u01302	Este objeto não pode ser aberto por meios convencionais.
+u01303	Você usou uma chave.
+u01304	Você não pode escolher como alvo uma criatura que não vê ou que está fora da sua linha de visão.
+u01305	Você não pode usar esse item.
+u01306	Você não pode usar esta perícia.
+u01307	Você não poderá usar esta perícia por mais <CUSTOM0> segundo(s).
+u01308	Este objeto está trancado.
+u01309	Seu personagem ganhou experiência suficiente para subir de nível.
+u01310	Trancado
+u01311	<CUSTOM0> de ácido
+u01312	<CUSTOM0> de frio
+u01313	<CUSTOM0> do Lado da Luz
+u01314	<CUSTOM0> de eletricidade
+u01315	<CUSTOM0> de fogo
+u01316	<CUSTOM0> do Lado Sombrio
+u01317	<CUSTOM0> sônico
+u01318	<CUSTOM0> de íons
+u01319	<CUSTOM0> de energia
+u01320	Item obtido: <CUSTOM0>
+u01321	Item perdido: <CUSTOM0>
+u01322	O objeto está longe demais e não pode falar com você.
+u01323	Você não pode entrar em modo furtivo durante o combate.
+u01324	<CUSTOM0> tem Imunidade a Dano, <CUSTOM1> ponto(s) de<CUSTOM2> absorvidos
+u01325	<CUSTOM0> resiste a <CUSTOM1> de dano
+u01326	<CUSTOM0> : Redução de Dano absorve <CUSTOM1> de dano
+u01327	<CUSTOM0> : Resistência a Dano absorve <CUSTOM1> de dano : <CUSTOM2> pontos restantes
+u01328	<CUSTOM0> : Redução de Dano absorve <CUSTOM1> de dano : <CUSTOM2> pontos restantes
+u01329	<CUSTOM0> é imune a <CUSTOM1>
+u01330	Ataque Furtivo!
+u01331	Subiu de Nível!
+u01332	Você ativou uma Mina!
+u01333	Modo de Detecção Ativado (Corrida Desativada)
+u01334	Modo de Detecção Desativado (Corrida Ativada)
+u01335	Modo Furtivo Ativado (Corrida Desativada)
+u01336	Modo Furtivo Desativado (Corrida Ativada)
+u01337	Modo de Postura de Guarda Ativado
+u01338	Modo de Postura de Guarda Desativado
+u01339	Um item foi largado para liberar espaço no seu inventário.
+u01340	Item largado
+u01341	Você não atingiu o nível necessário para equipar este item.
+u01342	Você se moveu <CUSTOM0> <CUSTOM1>.
+u01343	Salvamento automático
+u01344	Você não consegue causar dano ao alvo com a arma equipada!
+u01345	Arma Ineficaz!
+u01346	Você não tem as proficiências necessárias para equipar esse item.
+u01347	Arma equipada como arma de duas mãos.
+u01348	Arma equipada como arma de uma mão.
+u01349	O item equipado foi trocado.
+u01350	<CUSTOM0> é imune a doenças
+u01351	<CUSTOM0> é imune a golpes críticos
+u01352	<CUSTOM0> é imune a Medo
+u01353	<CUSTOM0> é imune a Derrubada
+u01354	<CUSTOM0> é imune a Paralisia
+u01355	<CUSTOM0> é imune a Níveis Negativos
+u01356	<CUSTOM0> é imune a Efeitos Mentais
+u01357	<CUSTOM0> é imune a Veneno
+u01358	<CUSTOM0> é imune a Ataques Furtivos
+u01359	<CUSTOM0> é imune a Sono
+u01360	<CUSTOM0> é imune a Confusão
+u01361	<CUSTOM0> é imune a Atordoamento
+u01362	<CUSTOM0> é imune a Enredamento
+u01363	<CUSTOM0> é imune a Lentidão
+u01364	Obteve <CUSTOM0> créditos
+u01365	Perdeu <CUSTOM0> créditos
+u01366	<CUSTOM0> : Recuperou <CUSTOM1> pontos de vida.
+u01367	Script <CUSTOM1>, <CUSTOM0>
+u01368	Estouro da Lista de Ações: <CUSTOM0>
+u01369	Estouro da Lista de Efeitos: <CUSTOM0>
+u01370	Estouro do Tempo de Atualização da IA: <CUSTOM0>
+u01371	Lista de Ações Apagada: <CUSTOM0>
+u01372	Lista de Efeitos Apagada: <CUSTOM0>
+u01373	Você equipou dois ou mais itens que dão Bônus de Defesa Natural, e os efeitos não se acumulam.
+u01374	Você equipou dois ou mais itens que dão Bônus de Defesa de Armadura, e os efeitos não se acumulam.
+u01375	Você equipou dois ou mais itens que dão Bônus de Defesa de Escudo, e os efeitos não se acumulam.
+u01376	Você equipou dois ou mais itens que dão Bônus de Defesa de Deflexão, e os efeitos não se acumulam.
+u01377	Você não pode equipar nem remover armadura durante o combate!
+u01378	Você não pode remover armadura durante o combate!
+u01379	PAUSADO
+u01380	RETOMADO
+u01381	Você não tem mais usos deste talento!
+u01382	Golpe Crítico!
+u01383	Você não tem o alinhamento necessário para equipar este item.
+u01384	Você não tem a classe necessária para equipar este item.
+u01385	Você não é da raça correta para equipar este item.
+u01386	Este contêiner está cheio.
+u01387	Não é possível alcançar o alvo!
+u01388	Esta mina parece ser: <CUSTOM0>
+u01389	Nível de Dificuldade: <CUSTOM0>
+u01390	Perícia Muito Baixa
+u01391	Difícil
+u01392	Raça inválida.
+u01393	Alcance de visibilidade inválido.
+u01394	Número de multiclasses inválido.
+u01395	Classe de personagem inválida.
+u01396	Nível de classe inválido.
+u01397	Recuperar Mina
+u01398	Examinar Mina
+u01399	Porta Rakata 3
+u01400	Porta de Kashyyyk 2
+u01401	Porta Czerka 1
+u01402	Pontos de Experiência Ganhos:
+u01403	Pontos de Experiência Perdidos:
+u01404	<CUSTOM0> <CUSTOM1> <CUSTOM2>
+u01405	Porta de Dantooine 2
+u01406	Porta de Dantooine 3
+u01407	Porta de Dantooine 4
+u01408	Porta de Taris 5
+u01409	Porta do Mundo Sem Nome 1
+u01410	Porta Sith 3
+u01411	Propriedades Especiais
+u01412	Armadura Sith
+u01413	Teste
+u01414	Ambiente Principal da Estação de Kolto
+u01415	Ambiente Subaquático
+u01416	Droide Mark IV
+u01417	Droide de Guerra
+u01418	Droide Torreta
+u01419	O som de morte de uma torreta
+u01420	Som de morte do droide de guerra
+u01421	Som de morte do Mark IV
+u01422	Espaço
+u01423	Excluir
+u01424	Mensagens
+u01425	Vagas Disponíveis
+u01426	Selecionar Membros do Grupo
+u01427	Selkath
+u01428	Grito de Guerra Selkath 1
+u01429	Grito de Guerra Selkath 2
+u01430	Grunhido de Ataque Selkath 1
+u01431	Grunhido de Ataque Selkath 2
+u01432	Grunhido de Ataque Selkath 3

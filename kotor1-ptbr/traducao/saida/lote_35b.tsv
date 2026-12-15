@@ -1,0 +1,150 @@
+u25781	Mas, por mais torturas que infligimos a eles, não revelam seus segredos para nós. Temem o conhecimento que eles mesmos guardam e jamais o entregarão de bom grado.
+u25782	Nada sei desse campo disruptor, mas, ao longo da história da nossa tribo, naves caíram do céu. Sempre foi assim, embora nas últimas gerações aconteça com mais frequência.
+u25783	Entendemos pouco dessa magia de fazer o metal voar, mas meus batedores correm para levar o que conseguirem carregar dos locais das quedas, na esperança de um dia desvendar esses segredos.
+u25784	Foi assim que conseguimos nossas feras de guerra rancor. Vários exemplares muito jovens foram recuperados de uma nave caída. Nós os criamos até a idade adulta, treinando-os e cruzando-os para serem feras de guerra leais.
+u25785	Achamos que as feras de guerra nos permitiriam destruir a tribo dos Rakata Vermelhos, mas nosso inimigo tem uma arma contra o rancor. Por isso precisávamos que você destruísse os Rakata Vermelhos para nós.
+u25786	Eles usam granadas cheias de gás que mata nossas feras, mas não faz mal a quem as conduz. Os Rakata Vermelhos têm muitas armas poderosas, embora sejam guerreiros inferiores.
+u25787	É essa tecnologia, as armas dos nossos ancestrais, que você deve trazer para mim da tribo dos Rakata Vermelhos. Com ela, enfim poderemos varrê-los da face do nosso planeta.
+u25788	Há pouco que eu possa dizer sobre o Templo. Sei que os segredos dos nossos ancestrais estão lá dentro, mas o próprio Templo está fechado para nós.
+u25789	Mas só os Anciões sabem como contornar a barreira que o cerca. Destrua-os e traga os segredos deles para nós, e ajudaremos você a entrar no Templo. Esse foi o nosso acordo.
+u25790	Se você achou outro jeito de entrar no Templo, não sei dizer. O que importa para mim é que você não cumpriu seu voto. Os Rakata Vermelhos ainda vivem.
+u25791	Foi o único tomo que encontrei no complexo dos Anciões.
+u25792	Então você vai me ajudar a entrar no Templo?
+u25793	Parece que ainda precisamos um do outro.
+u25794	[Persuadir/Mentir] Trarei de volta conhecimento do Templo para vocês.
+u25795	Vejo que não tenho escolha. Certo, entrarei sozinho no Templo.
+u25796	Entrarei sozinho no Templo.
+u25797	Não posso partir antes de desligar o campo disruptor dentro do Templo.
+u25798	Ainda preciso desligar o campo disruptor ao redor deste planeta.
+u25799	Não, ainda não estou pronto.
+u25800	Estou pronto para entrar no Templo agora.
+u25801	[Persuasão da Força] Você quer me ajudar. Sou seu amigo.
+u25802	[Persuadir/Mentir] Destruirei seu inimigo em breve. Mas antes preciso fazer algumas perguntas.
+u25803	Não sou mais Revan. Essa parte de mim se foi. Agora sou <FullName>.
+u25804	Não faço ideia do que você está falando.
+u25805	Sinto muito, mas não me lembro de nada disso.
+u25806	Minha mente foi destruída. Minhas memórias se perderam.
+u25807	Você não pode me obrigar a matar seus inimigos!
+u25808	Vou ajudar você, mas antes precisa responder às minhas perguntas.
+u25809	Templo dos Antigos? Eu ainda não me lembro de nada.
+u25810	Vou precisar de informações se quiser que eu tenha sucesso.
+u25811	Talvez seja melhor começar pela última vez que estive aqui.
+u25812	[Persuadir/Mentir] Matarei os Anciões e trarei os segredos deles para você!
+u25813	Voltarei depois de matar os Anciões.
+u25814	Não vejo outra escolha, então vou ajudar você.
+u25815	Preciso de peças para consertar minha nave.
+u25816	Fale-me mais sobre os Anciões.
+u25817	Você diz que minha nave caiu. Foi por causa do campo disruptor?
+u25818	Que tipo de arma pode deter um rancor?
+u25819	O Único
+u25820	Rastrilho
+u25821	Alavanca da Jaula
+u25822	unk41_goto41ac09
+u25823	unk43_oneatk
+u25824	unk43_onespk
+u25825	unk43_sw43aa01
+u25826	unk43_sw43aa08
+u25827	Este droide está inativo no momento.
+u25828	[Sucesso] Iniciando novo programa: Procurar e destruir Jedi Sombrios.\nPrograma iniciado.
+u25829	[Sucesso] Iniciando novo programa: Procurar e destruir fuzileiros Sith.\nPrograma iniciado.\n
+u25830	[Falha] Perícia de Reparo insuficiente. Novo programa não iniciado.
+u25831	[Sucesso] Iniciando novo programa: Procurar e destruir droides de patrulha.\nPrograma iniciado.
+u25832	[Reparo de Droide] Reprogramar para procurar e destruir Jedi Sombrios.
+u25833	[Reparo de Droide] Programar o droide para procurar e destruir fuzileiros Sith.
+u25834	[Reparo de Droide] Programar o droide para procurar e destruir droides de patrulha.
+u25835	Quem ousa interromper nossas meditações? Você conhece a punição para... Revan, você voltou!
+u25836	Juramos lealdade a Malak. Ele levou os Sith à conquista e à vitória. Seu tempo acabou, Revan!
+u25837	Malak nos contou o que aconteceu com você. O Conselho Jedi arrancou seu poder. Você é uma casca do que já foi!
+u25838	Você não está mais apto a governar os Sith, Revan. Darth Malak nos recompensará regiamente por destruir você!
+u25839	Sim, o verdadeiro Lorde Sith voltou! Agora curvem-se diante de mim!
+u25840	Não sou mais Revan. Agora sirvo à luz e ao Conselho Jedi!
+u25841	Zzzz...
+u25842	De novo por aqui? Sei que meu Mestre mandou você, mas eu devia estar descansando e me recuperando. O kolto leva tempo para curar os danos. *suspiro* O que você quer?
+u25843	Como posso servir você, Lorde Revan?
+u25844	Por favor, não me machuque! Estou ferido e desarmado! Nem consigo sair desta cama!
+u25845	NÃO! Por favor, alguém me ajude!
+u25846	Sou apenas um dos aprendizes Sith, ninguém importante. Me feri quando meu Mestre mandou eu e outros dois aprendizes investigarem uma nave que caiu aqui recentemente.
+u25847	Não achamos a nave, mas demos de cara com um daqueles rancors. Nem estava adulto, mas precisou dos três para derrubá-lo.
+u25848	Nenhum de nós saiu ileso, mas eu fiquei pior. A fera quebrou minha coluna na batalha... nem consigo mais andar!
+u25849	Tenho as costas quebradas, lembra? Não consigo andar. Mas, se quiser, pode aumentar minha dose de kolto. Isso me apaga por pelo menos seis horas. Não precisa me machucar nem nada.
+u25850	Já que meu Mestre mandou você, acho que posso responder às suas perguntas. O que quer saber?
+u25851	Lembre-se: diga ao meu Mestre que respondi a todas as suas perguntas. Quero continuar nas boas graças dele.
+u25852	Ótimo. A dor nas costas já está bem forte, de qualquer jeito. Você vai estar me fazendo um favor.
+u25853	Lorde Revan, só segui Malak porque achei que você estava morto. Mas você é o Mestre a quem jurei lealdade. Não vou trair você!
+u25854	Não vou trair você, Lorde Revan. De qualquer modo, é fisicamente impossível. Meus ferimentos são tão graves que levarei semanas para sair desta cama.
+u25855	Acha que vou contar todos os segredos dos Sith só porque estou aleijado? Você não vai arrancar nada de mim!
+u25856	[Sucesso] Meu Mestre mandou você? Acho que então não tem problema responder às suas perguntas. O que quer saber?
+u25857	Não sei muito sobre a Star Forge, mas ouvi dizer que tem a ver com este templo. Talvez haja informações na biblioteca, no andar de baixo.
+u25858	Eu... eu não sei. Juro. Sou só um aprendiz. Por que me contariam algo assim?
+u25859	[Falha] Acha que sou idiota? Revan está morto, todo mundo sabe! O Conselho Jedi o matou.
+u25860	[Sucesso] L-L-Lorde Revan? Perdoe-me, Mestre. Não reconheci você. Lorde Malak nos disse que você estava morto!
+u25861	Por favor, Lorde Revan, poupe-me! Eu não sabia que você ainda vivia.
+u25862	[Sucesso] Não! Por favor, tenha piedade!
+u25863	Eu conto tudo o que quiser saber! Só não me machuque, por favor. Já não sofri o bastante?
+u25864	[Falha] Acha que me assusta? Já vi a tortura que meu Mestre usa com espiões. Você não faria nada pior. Por que não me deixa em paz?
+u25865	[Sucesso] Eu conto tudo o que quiser saber! Só não me machuque, por favor. Já não sofri o bastante?
+u25866	Lorde Revan, você é o verdadeiro Mestre. O que você ordenar, eu farei. Faça suas perguntas, Mestre. Estou aqui para servir.
+u25867	Então vai ser fácil matar você!
+u25868	Se eu for embora, o que impede você de dar o alarme?
+u25869	Sinto muito, é arriscado demais. Vou matar você.
+u25870	Certo, vou aumentar sua dose de kolto para apagar você.
+u25871	Confio na sua lealdade. Mas, se der o alarme, você vai sofrer!
+u25872	[Persuasão da Força] Seu Mestre me mandou fazer algumas perguntas a você.
+u25873	Você não me serve mais. Hora de morrer!
+u25874	Onde posso conseguir informações sobre a Star Forge?
+u25875	Como desligo os escudos ao redor do Templo?
+u25876	Como desligo o campo disruptor que protege a Star Forge?
+u25877	[Persuadir] Não me reconhece, tolo? Sou Darth Revan!
+u25878	É óbvio que Malak mentiu para vocês!
+u25879	Malak me traiu, e todos os que o seguem vão sofrer!
+u25880	[Persuadir] Você não está em condições de se defender agora.
+u25881	[Persuadir] Preciso de informações. Não torne isto desagradável para nós dois.
+u25882	É óbvio que você nunca vai falar. Acho que vou ter de matar você.
+u25883	Revan! Lorde Malak nos disse que você ainda vivia. Enfim, um desafio digno das minhas habilidades. Estou tão entediado de massacrar estes droides de treino sem mente.
+u25884	Intensifiquei meu treino dez vezes na esperança de ter a chance de enfrentar você em combate mortal! Fico feliz em ver que meu treino não foi em vão.
+u25885	[Esta porta está lacrada e não há meio visível de destrancá-la.]
+u25886	Revan! Darth Malak me avisou que você poderia voltar. Parece que o Lorde Sombrio tinha razão.
+u25887	*Risinho* Você nem se lembra de mim, não é, Revan? O Conselho Jedi realmente enganou você, não foi? Fui um dos primeiros a aderir à sua causa.
+u25888	Estou surpreso que o Conselho Jedi tenha deixado você viver depois de tudo o que fez. Mas não cometerei o mesmo erro; meus bichos vão acabar com você rapidinho!
+u25889	Eu sou o Lorde Sombrio, não Malak! Curvem-se diante de mim!
+u25890	Droide de Assalto Protótipo
+u25891	Droide Assassino Enferrujado
+u25892	Mestre Sith
+u25893	Fuzileiro Sith Ferido
+u25894	Droide de Treino
+u25895	Tratador de Wraid
+u25896	Soro Frio
+u25897	Gema Estelar
+u25898	Esta pedra preciosa incomum parece ser uma espécie de chave.
+u25899	Porta do Templo
+u25900	Armário
+u25901	unk44_drdatk
+u25902	unk44_goto41aa03
+u25903	unk44_goto44ab26
+u25904	unk44_goto44ac31
+u25905	unk44_masttk
+u25906	unk44_sthtlk
+u25907	unk44_sw44aa01
+u25908	unk44_sw44aa23
+u25909	unk44_sw44aa24
+u25910	unk44_wpptla
+u25911	unk44_wpptlb
+u25912	unk44_wpptlc
+u25913	unk44_wpptld
+u25914	[BIBLIOTECA ACESSADA]
+u25915	SAIR
+u25916	OBTER GEMA ESTELAR
+u25917	Droide de Guarda
+u25918	Computador Rakata Antigo
+u25919	unk44_coldoff
+u25920	unk44_goto44aa23
+u25921	unk44_tmpgem
+u25922	unk44_sw44ab26
+u25923	ARQUIVOS ACESSADOS. SELECIONE UM TÓPICO PARA OBTER INFORMAÇÕES:
+u25924	ESCUDO DE ENERGIA DESATIVADO
+u25925	CAMPO DISRUPTOR DESATIVADO
+u25926	Sair do computador.
+u25927	Acessar Arquivos
+u25928	História dos Rakata
+u25929	Desligar o escudo de energia do Templo.
+u25930	Desligar o campo disruptor do planeta.

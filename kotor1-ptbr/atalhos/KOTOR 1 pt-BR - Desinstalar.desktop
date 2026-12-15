@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=KOTOR 1 pt-BR - Desinstalar
+Comment=Volta o Star Wars: Knights of the Old Republic para o inglês original
+Exec=kotor1-ptbr desinstalar --janela
+Icon=applications-games
+Terminal=false

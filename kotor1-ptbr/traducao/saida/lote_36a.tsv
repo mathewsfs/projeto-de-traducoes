@@ -1,0 +1,119 @@
+u26443	Bônus de Atributo: Destreza +6\nVelocidade: Movimento +30%\nDuração: 120 seg\n\nEste modelo de estimulante de velocidade usa uma mistura de substâncias muito potente, que produz um aumento incrível na destreza de quem o usa. Bônus de estimulantes que afetam o mesmo valor não se acumulam.
+u26444	Bônus de Atributo: Constituição +6\nDuração: 120 seg\n\nFortalecendo quem o usa contra a dor, este estimulante dá um aumento muito grande na constituição. Bônus de estimulantes que afetam o mesmo valor não se acumulam.
+u26445	Bônus: Vitalidade máx. +16pts\nAtaque: +2\nDano: +2\nDuração: 120 seg\n\nEste estimulante elimina todas as distrações, permitindo que o usuário se concentre apenas na batalha. Quem o usa fica quase alheio ao dano sofrido. Bônus de estimulantes que afetam o mesmo valor não se acumulam.
+u26446	Bônus: Vitalidade máx. +25pts\nAtaque: +3\nDano: +3\nDuração: 120 seg\n\nEste estimulante produz um coquetel químico que lança uma onda de adrenalina pelo corpo, focando a mente e reforçando a tolerância do usuário ao dano. Bônus de estimulantes que afetam o mesmo valor não se acumulam.
+u26447	Inclui um conjunto melhorado de ferramentas e peças de que um droide precisa para se reparar depois de ser danificado em combate. Este kit não pode ser usado por seres vivos. Kits avançados reparam 25 pontos de vitalidade + mod. de INT + (2 x perícia de Reparo do usuário).
+u26448	Este kit contém todas as peças necessárias para um droide se reparar depois de ser danificado em combate, incluindo reguladores elétricos projetados para isolar defeitos. Este kit não pode ser usado por seres vivos. Kits de construção reparam 35 pontos de vitalidade + mod. de INT + (3 x perícia de Reparo do usuário).
+u26449	Estas hastes são usadas para gravar registros de áudio. São populares entre pesquisadores e políticos.
+u26450	Dano: Nenhum\nSecundário:\nEnredar por 15s\nÁrea de Efeito: 4m\nAlcance: Longo\n\nEstas granadas cobrem a área-alvo com um bioadesivo viscoso que prende quem estiver no efeito. Ele se degrada depressa, permitindo que os aliados passem logo sem obstáculos.
+u26451	O mercenário Zabrak Jurgan Kalta encomendou este rifle, uma arma que ele gostava de chamar de "divertidamente destrutiva".
+u26452	Esta é uma variante versátil de blaster, possivelmente de origem Arkanian antiga. Os Arkanian têm muito orgulho de que esses primeiros esforços continuem sendo valorizados por colecionadores e soldados.
+u26453	O bowcaster é uma invenção dos Wookiees de Kashyyyk. Também chamado de besta a laser, na verdade usa um acelerador magnético para lançar um virote de energia explosiva contra o alvo.
+u26454	Dano: Frio, 20pts\nSecundário:\nParalisia por 6s\nÁrea de Efeito: 4m\nAlcance: Longo\nResistência:\nCD15 para metade do dano, anula a paralisia\n\nA granada CryoBan libera um líquido super-resfriado que congela ao contato, causando dor intensa e dano às vítimas atingidas pelo efeito.
+u26455	Uma arma semelhante a este lançador de projéteis movido a energia pertencia a Jigger Wraith, um caçador de recompensas que atormentou a República anos atrás. Trinta e sete Mandalorianos foram executados por serem confundidos com ele, até que os avistamentos diminuíram. Por ser um tipo de disruptor, esta arma ignora a maioria dos escudos de energia pessoais.
+u26456	Dano: Calor, 36pts\nÁrea de Efeito: 4m\nAlcance: Longo\nResistência:\nCD15 para metade do dano\n\nEstas granadas liberam uma rápida descarga de um agente incendiário que entra em ignição imediatamente, ferindo todos os inimigos dentro da área de efeito.
+u26457	Dano: Perfurante, 20pts\nÁrea de Efeito: 4 metros\nAlcance: Longo\nResistência:\nCD15 para metade do dano\n\nAs granadas de fragmentação são bem simples. Explodem quando arremessadas, cobrindo o inimigo de estilhaços. Não é elegante, mas é definitivamente eficaz.
+u26458	Esta arma amplia mais uma vez o poder de fogo à disposição do soldado de infantaria ou do mercenário, mas não é para quem usa armadura leve e quer ter agilidade.
+u26459	Com esta arma, os Mandalorianos demonstram de novo uma completa falta de sutileza. Pelo visto, a única coisa melhor que um blaster grande é um que atira mais rápido.
+u26460	Dano: Íon, 15pts\n(45pts contra droides)\nÁrea de Efeito: 4m\nAlcance: Longo\nResistência:\nCD15 para metade do dano\n\nEstas granadas emitem uma descarga de energia extremamente forte, devastadora para quaisquer droides ou escudos pessoais que tenham o azar de ser atingidos pelo efeito.
+u26461	Droides podem ser obstáculos difíceis para um espião, mas estas armas eliminam qualquer dúvida sobre como lidar com eles, causando dano mínimo também aos orgânicos.
+u26462	Dano: Especial\n\nSecundário:\nVeneno, 4pts a cada 3s\nDuração: 30s\nÁrea de Efeito: 4m\nAlcance: Longo\nResistência:\nCD25 para anular o efeito\n\nEsta granada libera uma rajada de gás venenoso que afeta o sistema nervoso e permanece no ar, para que o efeito não seja evitado com facilidade.
+u26463	O canhão blaster é o favorito entre capitães ricos o bastante para contratar tripulações experientes e perigosas, e que podem precisar de um jeito de eliminá-las rápido se as coisas saírem do controle.
+u26464	Atribuída à Imperatriz Teta, esta lâmina fala de seu passado de guerreira e de sua disposição de ficar na linha de frente da Grande Guerra do Hiperespaço, mil anos atrás.
+u26465	Dano: Sônico, 20pts\nSecundário:\n-6 de Destreza por 30 segundos\nÁrea de Efeito: 4m\nAlcance: Longo\nResistência:\nCD15 para metade do dano,\nanula a penalidade de destreza\n\nEstas granadas explodem com estrondo, mas a maior parte do efeito é transmitida em frequências desorientadoras que o ouvido mal percebe, mesmo enquanto é lesado.
+u26466	Às vezes chamadas de "gritadeiras", estas armas emitem um choque de alta frequência nos sentidos que pode ferir e possivelmente desorientar o oponente.
+u26467	Especial:\nAprimorável, Corpo a Corpo\n\nBalanceado para caber em uma empunhadura Rakatan, este item é parecido com um bastão atordoante. Parece mais adaptável que um modelo da República, mas células de alta densidade semelhantes o tornam difícil de manejar e impedem seu uso com armas na mão secundária.
+u26468	Dano: Nenhum\nSecundário: Atordoamento por 9s\nÁrea de Efeito: 4m\nAlcance: Longo\nResistência:\nCD15 para anular o efeito\n\nEste tipo de granada explode em uma onda de força concussiva que perturba os sentidos de alvos orgânicos e inorgânicos na área de efeito.
+u26469	Dano: Energia, 60pts\nSecundário: Derrubada\nÁrea de Efeito: 4m\nAlcance: Longo\nResistência:\nCD15 para metade do dano\n\nEste dispositivo da República contém um composto de baradium que produz uma pequena explosão de energia de fusão de grande força. A posse civil destes itens é proibida em quase todo lugar.
+u26470	Vibrações ultrassônicas tornam esta espada de lâmina dupla excepcionalmente letal. Uma rara trama de cortosis Echani a protege contra o dano de duelos com sabres de luz, garantindo eficácia até contra Jedi e Sith. A espada de lâmina dupla é capaz de causar mais dano - mas também é menos precisa - que a versão de lâmina simples.
+u26471	O excesso de energia do gerador desta vibroespada é conduzido diretamente pelas lâminas. Com uma rara trama de cortosis que desvia sabres de luz, esta arma é uma letal obra-prima Echani.
+u26472	Especial:\nAprimorável, Corpo a Corpo\n\nYusanis foi o mais famoso dos guerreiros Echani, lutando contra a opressão e a vilania até encontrar Darth Revan. Ao descobrir que Revan havia matado um senador Echani, Yusanis tentou avisar as autoridades, mas sucumbiu aos poderes do Lorde Sith apesar de suas próprias habilidades impressionantes e da trama de cortosis presente em todas as vibrolâminas Echani.
+u26473	Especial:\nAprimorável, Corpo a Corpo\n\nO grande Bacca caçava nas Shadowlands, eras atrás, quando uma nave alienígena atravessou a floresta e caiu. Ele viu naquele primeiro contato um aviso da destruição que os forasteiros poderiam trazer. Feita com os destroços, esta espada é um lembrete para o seu povo de que a confiança deve ser dada com cautela, e apenas a quem a mereceu.
+u26474	Dantooine - Encontro com Droides de Guerra
+u26475	Dantooine - Encontro com Droides de Assalto
+u26476	Encontro com Droides de Assalto
+u26477	Encontro com Droides Assassinos
+u26478	Endar Spire - Encontro com Sith
+u26479	Endar Spire - Encontro com Droides de Guerra
+u26480	Encontro com Gamorrean
+u26481	Kashyyyk - Encontro com Kinrath Menores
+u26482	Kashyyyk - Encontro com Kinrath Maiores
+u26483	Kashyyyk - Encontro com Katarn Machos
+u26484	Encontro com Kataarn
+u26485	Encontro com Kath Hounds
+u26486	Encontro com Kinrath
+u26487	Korriban - Encontro com Shyrack
+u26488	Korriban - Encontro com Gizka
+u26489	Korriban - Encontro com Tuk'ata
+u26490	Korriban - Encontro com Jedi Sombrios
+u26491	Korriban, Leviathan, Mundo Desconhecido - Encontro com Droides de Assalto Mark IV
+u26492	Korriban, Leviathan - Encontro com Fuzileiros Sith
+u26493	Korriban - Encontro com Droides de Assalto Mark I
+u26494	Korriban - Encontro com Wraid
+u26495	Leviathan - Encontro com Jedi Sombrios
+u26496	Leviathan - Encontro com Droides Assassinos
+u26497	Manaan - Encontro com Fuzileiros Sith
+u26498	Manaan - Encontro com Aprendizes de Jedi Sombrio
+u26499	Manaan - Encontro com Droides de Guerra
+u26500	Manaan - Encontro com Droides Sentinela
+u26501	Encontro com Rakghoul
+u26502	Encontro com Selkath
+u26503	Star Forge - Encontro com Droides de Assalto
+u26504	Encontro com Tach Raivosos
+u26505	Taris - Encontro com Gangue Black Vulkar
+u26506	Taris - Encontro com Gangue Hidden Bek
+u26507	Taris - Encontro com Fuzileiros Sith
+u26508	Taris - Encontro com Droides de Guerra
+u26509	Taris - Encontro com Mandalorianos
+u26510	Taris - Encontro com Gamorrean de Davik
+u26511	Taris - Encontro com Droides Sentinela
+u26512	Taris - Encontro com Droides de Assalto
+u26513	Taris - Encontro com Sith e Jedi Sombrios
+u26514	Tatooine - Encontro com Dragão Krayt
+u26515	Encontro com Sand People
+u26516	Mundo Desconhecido - Encontro com Rakatan
+u26517	Mundo Desconhecido - Encontro com Rakatan Negro
+u26518	Mundo Desconhecido - Encontro com Rakatan Vermelho
+u26519	Mundo Desconhecido - Encontro com Rancor
+u26520	Mundo Desconhecido - Encontro com Fuzileiros Sith
+u26521	Mundo Desconhecido, Star Forge - Encontro com Jedi Sombrios
+u26522	Mundo Desconhecido, Star Forge - Encontro com Droides Assassinos Avançados
+u26523	Encontro com Veerkal
+u26524	Encontro com Wookiee
+u26525	C8-42
+u26526	Shari
+u26527	dan13_wp_exit
+u26528	POST_dan14_c8692
+u26529	Havia uma amostra de sangue na arma, que foi enviada para análise pouco antes de você chegar. Talvez você possa perguntar ao droide de informações sobre isso.
+u26530	[Você adquiriu um cristal de sabre de luz.]
+u26531	cristal provisório
+u26532	dan_kinrath02
+u26533	dan_kinrath01
+u26534	dan15_wp_nemobody
+u26535	POST_dan15_corpse
+u26536	Sentinela Sandral
+u26537	Droides Sandral
+u26538	Rahasia em seu quarto
+u26539	WP_02_01
+u26540	WP_02_02
+u26541	WP_02_03
+u26542	Cuidado, os condutos deste corredor estão instáveis.
+u26543	Você está ferido! É melhor usar um kit médico para se curar antes de irmos mais longe.
+u26544	end_wp_pchurt02
+u26545	end_wp_pchurt01
+u26546	end_wp_flame01
+u26547	Surgimento de Komad
+u26548	Por que ser quem eu sou me obrigaria a entreter os outros com histórias dos 'bons tempos', hein?
+u26549	Gatilho de Dern
+u26550	Gatilho de Grrrwahrr
+u26551	[A porta para Dreshdae não vai abrir até que a taxa de atracação seja paga à autoridade portuária.]
+u26552	[Esta porta só se abre para membros da Academia Sith.]
+u26553	Ah, que lindo. É o meu pai. Claro que ia aparecer depois de todo esse tempo. Como foi que você conseguiu entrar na academia?
+u26554	Talvez não importe. Ou talvez o Mestre Uthar se interesse em saber que tipo de companhia ele tem aqui?
+u26555	Por que você está aqui, pai? Não é por mim, espero. Não podia ter se explodido em alguma nave e nos poupado deste reencontro?
+u26556	Ha, ha. E devo acreditar que meu pai moralista tomou o hábito de acompanhar os Sith em seu treinamento? Duvido.
+u26557	Que gracinha. Será que o Mestre Uthar se interessaria em saber quem ele tem em sua teia? A menos que você tenha trocado de lado, pai? Mas duvido.
+u26558	Eu... acho que sim.
+u26559	Estou orgulhoso de você, Dustil. Você não se agarra a uma mentira depois de ver o que ela é. Nem todo mundo conseguiria.
+u26560	Vou voltar para Telos quando isso acabar. Você pode me encontrar lá. Adeus... pai.
+u26561	Adeus, filho. Boa sorte.

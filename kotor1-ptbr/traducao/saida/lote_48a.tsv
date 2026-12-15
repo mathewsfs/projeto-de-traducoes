@@ -1,0 +1,300 @@
+u36149	Não é a mesma coisa! Vocês matam civis e crianças!
+u36150	STATUS DA JAULA DE ENERGIA:\nNENHUM PRISIONEIRO DETECTADO\nJAULA INATIVA
+u36151	STATUS DA JAULA DE ENERGIA:\nPRISIONEIRO DETECTADO\nJAULA ATIVA
+u36152	[SUCESSO] SEQUÊNCIA DE ELIMINAÇÃO DO PRISIONEIRO PROGRAMADA PARA 10 SEGUNDOS
+u36153	Invadir o computador. [1 spike]
+u36154	Reprogramar a jaula para matar o prisioneiro. (<CUSTOM33> spike(s))
+u36155	Lorgal
+u36156	Oficial de Inteligência
+u36157	Rodian Suspeito
+u36158	Hulas
+u36159	console beep
+u36160	manm waves
+u36161	steamloop
+u36162	sub room
+u36163	water fall
+u36164	Jaula de Energia
+u36165	invis_lorgal_conv
+u36166	EnergyCage_invis
+u36167	Roland Initiates
+u36168	man26_tyvark
+u36169	Gatilho de Lorgal
+u36170	man_pazaak
+u36171	cut_man26_cutdrd02
+u36172	cut_man26_cutdrd03
+u36173	cut_man26_cutdrd04
+u36174	cut_man26_cutsel01
+u36175	cut_man26_cutsel02
+u36176	cut_man26_cutdrd01
+u36177	cut_man26_cutsel03
+u36178	cut_player02
+u36179	cut_player01
+u36180	man26ac_wp_tech02
+u36181	wp_kolto_01
+u36182	wp_man26_tech
+u36183	SALA DE DESMONTAGEM\nCOMANDO?
+u36184	SALA DE CONTROLE DE VAPOR\nCOMANDO?
+u36185	[SUCESSO] DUTOS DE VAPOR DESATIVADOS\nMUDANDO PARA A CÂMERA DE SEGURANÇA
+u36186	SALA DE CONTROLE DE FLUXO\nCOMANDO?
+u36187	SALA DE TREINAMENTO\nCOMANDO?
+u36188	RECEPÇÃO DE SEGURANÇA\nCOMANDO?
+u36189	[FALHA] ACESSO NEGADO\nINVASÃO FALHOU\nSPIKES REJEITADOS
+u36190	SALA DE SEGURANÇA\nCOMANDO?
+u36191	ALOJAMENTO OESTE\nCOMANDO?
+u36192	ALOJAMENTO LESTE\nCOMANDO?
+u36193	Ver a Sala de Desmontagem.
+u36194	[Computador] Desativar os droides sentinelas. (<CUSTOM33> spike(s))
+u36195	Ver a Sala de Controle de Vapor.
+u36196	[Computador] Desativar os dutos de vapor. (<CUSTOM33> spike(s))
+u36197	Ver a Sala de Controle de Fluxo.
+u36198	[Computador] Sobrecarregar os condutores de energia do computador. (<CUSTOM32> spike(s))
+u36199	Ver a Sala de Treinamento.
+u36200	Ver a Recepção de Segurança.
+u36201	[Computador] Corromper o programa de mira dos droides. (<CUSTOM34> spike(s))
+u36202	[Computador] Desativar o campo de força. (<CUSTOM32> spike(s))
+u36203	Ver o Alojamento Oeste.
+u36204	Ver o Alojamento Leste.
+u36205	Diga... diga a Shasa... que os Sith...
+u36206	[Este Selkath torturado segurava algum tipo de insígnia.]
+u36207	Você era um dos Sith? Não acredito em você.
+u36208	Darth Revan? Sério? Deixe-me adivinhar: agora você está numa missão para salvar a galáxia e expiar os crimes do seu passado, não é?
+u36209	Não somos tolos, não vamos cair nas suas mentiras da República! Os Sith prometeram nos dar os segredos de que precisamos para dominar a Força.
+u36210	Os Sith estão mentindo para vocês. Eu sei. Eu já fui um deles.
+u36211	Eu fui Darth Revan, uma vez. Antes de a minha identidade ser apagada.
+u36212	Na verdade, só quero matar meu antigo aprendiz por ter me traído.
+u36213	Algo assim, sim.
+u36214	Droide de Treino
+u36215	buzz loop
+u36216	computer room
+u36217	console beeps rnd
+u36218	consol loop bed
+u36219	drip 03
+u36220	drip 04 longer one
+u36221	force field loop
+u36222	power gen bed
+u36223	pump room
+u36224	rnd arcs and sparx
+u36225	steam room loop bed
+u36226	steam room one shots
+u36227	water pipe
+u36228	water pour
+u36229	Controle de Vapor
+u36230	Cena do Selkath Moribundo
+u36231	Selkath Moribundo
+u36232	k_zonecontrol02
+u36233	k_zonecontrol03
+u36234	k_zonecontrol04
+u36235	k_zonecontrol05
+u36236	k_zonecontrol06
+u36237	k_zonecontrol07
+u36238	k_zonecontrol08
+u36239	k_zonecontrol09
+u36240	k_zonecontrol01
+u36241	k_zonecontrol10
+u36242	k_zonecontrol11
+u36243	k_zonecontrol12
+u36244	k_zonecontrol13
+u36245	k_zonecontrol14
+u36246	k_zonecontrol15
+u36247	k_zonecontrol16
+u36248	Mestre
+u36249	k_zonetrigger02
+u36250	k_zonetrigger03
+u36251	k_zonetrigger04
+u36252	k_zonetrigger05
+u36253	k_zonetrigger06
+u36254	k_zonetrigger07
+u36255	k_zonetrigger08
+u36256	k_zonetrigger09
+u36257	k_zonetrigger01
+u36258	k_zonetrigger10
+u36259	k_zonetrigger11
+u36260	k_zonetrigger12
+u36261	k_zonetrigger13
+u36262	k_zonetrigger14
+u36263	k_zonetrigger15
+u36264	k_zonetrigger16
+u36265	wp_npc_a02
+u36266	wp_npc_b02
+u36267	wp_npc_b01
+u36268	wp_npc_c01
+u36269	wp_npc_c02
+u36270	wp_npc_d02
+u36271	wp_npc_d01
+u36272	wp_npc_e02
+u36273	wp_npc_a01
+u36274	wp_npc_e01
+u36275	wp_npc_f02
+u36276	wp_npc_f01
+u36277	wp_player_02
+u36278	wp_player_03
+u36279	wp_player_01
+u36280	Bandido
+u36281	AREA rnd buzzes etc
+u36282	computer sounds rnd
+u36283	lights buzzing
+u36284	looping buzz 01
+u36285	metal straining area
+u36286	rnd arcs buzzes
+u36287	Zone Controller05
+u36288	Zone Controller06
+u36289	Zone Controller07
+u36290	Zone Controller08
+u36291	Zone Controller09
+u36292	Zone Controller10
+u36293	Zone Controller11
+u36294	Zone Controller12
+u36295	Armário
+u36296	Soldado Morto
+u36297	Zone Catalogue05
+u36298	Zone Catalogue06
+u36299	Zone Catalogue07
+u36300	Zone Catalogue08
+u36301	Zone Catalogue09
+u36302	Zone Catalogue10
+u36303	Zone Catalogue11
+u36304	Zone Catalogue12
+u36305	Depósito Central
+u36306	eha
+u36307	Corredor Leste A
+u36308	ehb
+u36309	Corredor Leste B
+u36310	en
+u36311	Contenção de Trajes Ambientais
+u36312	gas1b
+u36313	gas1c
+u36314	gas2b
+u36315	gas2c
+u36316	sc
+u36317	sco
+u36318	sh
+u36319	Corredor Sul
+u36320	WP_03_01
+u36321	WP_03_02
+u36322	WP_03_03
+u36323	wp_body01
+u36324	ws
+u36325	Depósito Oeste
+u36326	wp_man28_enemy01b
+u36327	rnd metal straining
+u36328	rnd mtl 02
+u36329	underwater AREA
+u36330	Não... Eu não consigo. Os Selkath vão me pegar! Os firaxa vão nos comer! Eu não consigo! Eu não consigo!
+u36331	computer sounds
+u36332	fincom
+u36333	large fan
+u36334	lights buzz
+u36335	Decompression Start
+u36336	Decompression Stop
+u36337	Decompresion Active
+u36338	metal strain
+u36339	Você ainda não recuperou o Mapa Estelar.
+u36340	[Agora que a máquina de colheita de kolto foi destruída, o grande firaxan não demonstra sinais de hostilidade. Ele deixa você passar.]
+u36341	starmap underwtr
+u36342	Safty Message Object
+u36343	starmap object 2
+u36344	Gatilho de Segurança
+u36345	metal strains
+u36346	coldroom
+u36347	Zone Controller 1
+u36348	Zone Controller 2
+u36349	Zone Controller 3
+u36350	Zone Controller 4
+u36351	Zone Controller 5
+u36352	Zone Controller 6
+u36353	Zone Controller 7
+u36354	carth_head
+u36355	carth_chest
+u36356	carth_left
+u36357	carth_right
+u36358	Zone Catalogue 1
+u36359	Zone Catalogue 2
+u36360	Zone Catalogue 3
+u36361	Star Forge - Ebon Hawk
+u36362	DEFESAS DA STAR FORGE DESATIVADAS
+u36363	ANALISANDO DADOS DO USUÁRIO...\nPROCESSADORES DE CRIAÇÃO DE MATÉRIA ATIVADOS...\nGERANDO VESTES...\n\n
+u36364	GERAÇÃO DE VESTES CONCLUÍDA\nINSIRA O COMANDO
+u36365	PROCESSADORES DE CRIAÇÃO DE MATÉRIA ATIVADOS...\nGERANDO ARMADURA...
+u36366	GERAÇÃO DE ARMADURA CONCLUÍDA\nINSIRA O COMANDO
+u36367	[Computador] Gerar vestes Jedi personalizadas. (<CUSTOM35> spike(s))
+u36368	[Computador] Gerar armadura pesada de durasteel. (<CUSTOM32> spike(s))
+u36369	[Computador] Gerar armadura pesada de batalha. (<CUSTOM32> spike(s))
+u36370	[Computador] Gerar armadura leve de batalha. (<CUSTOM32> spike(s))
+u36371	[O compartimento permanece trancado enquanto o escudo do replicador estiver ativo.]
+u36372	console loop
+u36373	metal straining
+u36374	Ships Rising
+u36375	Compartimento do Replicador
+u36376	Replicador
+u36377	Início do Surgimento
+u36378	Fim do Surgimento
+u36379	Reinício do Surgimento
+u36380	Meio Reinício do Surgimento
+u36381	SURGIMENTO DE HORDA
+u36382	A porta foi trancada. Os geradores devem ser desativados antes que ela possa ser aberta de novo.
+u36383	[Sem mais alvos para atacar, este droide não tem mais propósito.]
+u36384	Droide da Forja Tipo A
+u36385	Droide da Forja Tipo B
+u36386	Droide da Forja Tipo C
+u36387	Droide da Forja Tipo X
+u36388	Droide da Forja Tipo D
+u36389	Droide da Forja Tipo E
+u36390	Droide da Forja Tipo F
+u36391	command ctr
+u36392	ffield 3 starmap layer
+u36393	Gerador
+u36394	heat nrg Star map layer
+u36395	starmap UW layer
+u36396	PC placeholder
+u36397	sta_beam_top1
+u36398	sta_beam_top2
+u36399	sta_beam_bottom1
+u36400	sta_beam_bottom2
+u36401	sta_bastlast_talk
+u36402	sta_pc_attack
+u36403	invis_malak_saber_target
+u36404	invis_facing_exe
+u36405	Terminal Tipo A
+u36406	Terminal Tipo E
+u36407	Terminal Tipo B
+u36408	Terminal Tipo C
+u36409	Terminal Tipo D
+u36410	Terminal Tipo F
+u36411	Cura de Bastila
+u36412	Star Forge - Plataforma de Observação
+u36413	[O poder da Força não afetou o Jedi cativo nem a máquina que o prende.]
+u36414	[O Jedi pende nas garras da prisão elétrica. Só usando o poder da Força você poderia libertá-lo agora.]
+u36415	[O Jedi pende nas garras da prisão elétrica, carbonizado e sem a sua força vital.]
+u36416	[O Jedi pende nas garras da prisão elétrica, carbonizado e sem vida.]
+u36417	[O Jedi foi libertado das garras da prisão elétrica. Sua alma se tornou una com a Força.]
+u36418	buzzz
+u36419	final conf rm
+u36420	force field 2
+u36421	frce fld room
+u36422	Invisible Malak Camera 1
+u36423	Invisible Malak Camera 3
+u36424	Invisible Conversation
+u36425	Invisible Conversation2
+u36426	Invisible Pusher
+u36427	Invisible Conversation3
+u36428	Invisible Conversation4
+u36429	Almirante Varko
+u36430	T3M4Speak
+u36431	Flyby01
+u36432	Flyby02
+u36433	ZaalbarSpeak
+u36434	ZaalbarSpeak1
+u36435	ZaalbarSpeak2
+u36436	WP05
+u36437	WP08
+u36438	WP09
+u36439	Você aí, humano. É o piloto que venceu a Grande Corrida de Swoop na Cidade Baixa, certo?
+u36440	Eu? Não quero nada. Sou apenas um mensageiro. Trabalho para o homem que me contratou.
+u36441	Não, humano. Acho que não. Eu vi a corrida de swoop: você estava lá. Fez o melhor tempo. É você que fui enviado para encontrar.
+u36442	Tenho um recado de Canderous Ordo. Ele diz para encontrá-lo na cantina.
+u36443	Boa escolha, humano. Eu aconselho você a não demorar. Os Mandalorianos são conhecidos por muitas coisas, mas paciência não é uma delas.
+u36444	Sim, é esse mesmo. Dadas as ligações dele, você entende por que seria sensato comparecer a essa reunião.
+u36445	Canderous não disse por que queria encontrar você. Só disse que tinha uma oferta que você não poderia recusar. Dadas as ligações dele, você entende por que seria tolice ignorar o pedido.
+u36446	Eu aconselho você a não adiar muito essa reunião, humano. Os Mandalorianos são conhecidos por muitas coisas, mas paciência não é uma delas.
+u36447	Você deve estar me confundindo com outra pessoa.
+u36448	Isso mesmo.
