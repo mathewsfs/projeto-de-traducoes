@@ -35,7 +35,7 @@ Os atalhos de clique (`atalhos/*.desktop`) chamam `kotor1-ptbr` pelo nome, que p
 Feche o jogo antes. O original fica guardado em `~/.local/share/kotor1-ptbr/original/dialog.tlk`
 (os arquivos do jogo não entram neste repositório, e o texto original em inglês também não: `traducao/ingles.tsv` e
 `traducao/lotes/` saem da sua cópia do jogo com `ferramentas/extrair.py`).
-O comando procura o jogo na Steam e no Heroic (`~/Games/Heroic/Star Wars Knights of the Old Republic`); para outra pasta, use `KOTOR1_DIR`.
+O comando usa a cópia já traduzida ou a do Heroic (`~/Games/Heroic/Star Wars Knights of the Old Republic`), depois a da Steam, e diz qual pasta usou (`jogar` e `resolucao` usam a do Heroic primeiro); para outra, use `KOTOR1_DIR`.
 
 ## Tela cheia e resolução
 

@@ -40,4 +40,23 @@ with tempfile.TemporaryDirectory(prefix='steam çã ') as root:
     g2 = dataclasses.replace(g, steam_dir='', other_dirs=(os.path.join(root, 'nada'), other))
     assert deteccao.find(g2, []) == other
 
+# E2: nos comandos de terminal, a cópia já traduzida vem primeiro; sem nenhuma, a do Heroic (other_dirs)
+with tempfile.TemporaryDirectory() as root:
+    steam, heroic, data = (os.path.join(root, n) for n in ('Steam', 'Heroic', 'dados'))
+    os.makedirs(os.path.join(steam, 'steamapps'))
+    open(os.path.join(steam, 'steamapps', 'libraryfolders.vdf'), 'w', encoding='utf-8').write(
+        VDF % (steam.replace('\\', '\\\\'), steam.replace('\\', '\\\\')))
+    in_steam = os.path.join(steam, 'steamapps', 'common', 'Jogo')
+    g = nucleo.Game(key='t', title='T', files=(nucleo.GameFile('a.dat', 'a.dat', nucleo.sha(b'ORIG')),),
+                    process='t.exe', build=lambda o: ({'a.dat': b'PTBR'}, 'ok'), repair='', steam_dir='Jogo',
+                    other_dirs=(heroic,))
+    for folder in (in_steam, heroic):
+        os.makedirs(folder)
+        open(os.path.join(folder, 'a.dat'), 'wb').write(b'ORIG')
+    assert deteccao.find(g, [steam]) == in_steam, 'a janela continua com a Steam primeiro'
+    assert deteccao.find_for_terminal(g, [steam], data) == heroic
+    nucleo.install(g, in_steam, data, running=lambda p: False)
+    assert deteccao.find_for_terminal(g, [steam], data) == in_steam, 'a traduzida vem primeiro'
+    assert deteccao.find_for_terminal(g, [steam], data, translated_first=False) == heroic, 'para abrir o jogo'
+
 print('ok: deteccao.py lê as bibliotecas da Steam e só aceita pasta com os arquivos do jogo')

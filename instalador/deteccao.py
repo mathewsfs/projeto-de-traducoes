@@ -43,3 +43,16 @@ def candidates(game, roots=None):
 
 def find(game, roots=None):
     return next((d for d in candidates(game, roots) if nucleo.missing(game, d) is None), None)
+
+
+def find_for_terminal(game, roots=None, data=None, translated_first=True):
+    """Pasta para os comandos de terminal: a já traduzida ou, sem ela, as pastas fixas (Heroic) antes da Steam,
+    que era o padrão dos comandos antigos."""
+    dirs = candidates(game, roots)
+    fixed = dirs[len(dirs) - len(game.other_dirs):]
+    valid = [d for d in fixed + dirs if nucleo.missing(game, d) is None]
+    if translated_first:
+        for d in valid:
+            if nucleo.status(game, d, data).code in ('traduzido', 'parcial'):
+                return d
+    return next(iter(valid), None)

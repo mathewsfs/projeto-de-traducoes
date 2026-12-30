@@ -11,7 +11,8 @@
                             altura = resolução interna (padrão 1080; 1440 dá imagem mais nítida, com menus e
                             textos menores)
 
-Pasta do jogo: KOTOR1_DIR, ou a que o comando achar (Steam, Heroic). A tradução só muda o dialog.tlk; as vozes continuam em inglês.
+Pasta do jogo: KOTOR1_DIR; sem ela, a cópia já traduzida ou a do Heroic, depois a da Steam (o jogar e o resolucao
+usam a do Heroic primeiro). O comando diz qual usou. A tradução só muda o dialog.tlk; as vozes continuam em inglês.
 O jogar aplica o patch do swkotor.exe e grava o HUD ajustado para a resolução em Override/mipc2*.gui.
 """
 import os
@@ -29,7 +30,9 @@ import jogar  # noqa: E402
 import resolucao  # noqa: E402
 from instalador.nucleo import read, write_atomic  # noqa: E402
 
-GAME = os.environ.get('KOTOR1_DIR') or deteccao.find(kotor1.GAME) or ''
+# jogar e resolucao são feitos para a instalação do Heroic: ali não vale a preferência pela cópia traduzida
+PATCHING = next((a for a in sys.argv[1:] if a != '--janela'), '') in ('jogar', 'resolucao')
+GAME = os.environ.get('KOTOR1_DIR') or deteccao.find_for_terminal(kotor1.GAME, translated_first=not PATCHING) or ''
 HEROIC = os.path.expanduser('~/.var/app/com.heroicgameslauncher.hgl')
 PREFIX = os.path.expanduser('~/Games/Heroic/Prefixes/Star Wars Knights of the Old Republic')
 INI = os.path.join(PREFIX, 'pfx/drive_c/users/steamuser/AppData/Roaming/LucasArts/kotor/swkotor.ini')  # o ini que vale
@@ -146,6 +149,12 @@ if __name__ == '__main__':
         cmd, lambda: sys.exit(__doc__))
     if cmd and not GAME:
         action = lambda: sys.exit('ERRO: não achei a pasta do jogo; informe com KOTOR1_DIR.')  # noqa: E731
+    if GAME and cmd in ('instalar', 'desinstalar', 'status', 'resolucao', 'jogar'):
+        chosen = action
+
+        def action():
+            print(f'Pasta do jogo: {GAME}', flush=True)  # o jogar termina em exec, que perde o que não saiu
+            chosen()
     if '--janela' in sys.argv:
         run_with_window(action)
     else:

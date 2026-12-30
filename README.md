@@ -25,7 +25,7 @@ O Space Marine é conferido com a versão da Steam, e o KOTOR com a da Amazon. N
 - **O que ele faz:** troca só os arquivos que a janela mostra antes de você clicar: no KOTOR, o de texto; no Space Marine, o de texto e o da fonte (para o til aparecer). Antes disso guarda uma cópia dos originais. Depois, a janela lista o que foi trocado e criado.
 - **O que ele não faz:** não acessa a internet, não pede senha e não instala nada no sistema.
 - **O que fica no computador:** o programa é um arquivo só (enquanto está aberto, ele se desempacota numa pasta temporária, apagada ao fechar). A cópia dos originais e uma anotação do que foi instalado ficam em `%LOCALAPPDATA%` no Windows e em `~/.local/share` no Linux, nas pastas `kotor1-ptbr` e `spacemarine-ptbr`. Depois de **Voltar ao original**, pode apagar essas pastas e o programa.
-- **Administrador:** só se o jogo estiver numa pasta protegida do Windows, e nesse caso o programa avisa.
+- **Administrador:** só se o jogo estiver numa pasta protegida do Windows, e nesse caso o programa avisa. Se o Windows pedir a senha de outra conta, a cópia dos originais e a anotação ficam no perfil dela.
 - **De onde vem:** o arquivo para baixar é montado pelo GitHub a partir do código desta página, que qualquer pessoa pode ler.
 - **Aviso do Windows:** na primeira vez pode aparecer "O Windows protegeu o computador". Isso costuma acontecer com programa novo e sem assinatura digital paga; não quer dizer que um vírus foi encontrado. Clique em "Mais informações" e depois em "Executar assim mesmo".
 - Prefere não rodar o programa pronto? No Linux dá para instalar pelo terminal, com o código aberto na sua frente (abaixo).
@@ -43,7 +43,7 @@ kotor1-ptbr instalar
 
 - Feche o jogo antes de instalar ou desinstalar.
 - O instalador guarda os arquivos originais em `~/.local/share/<projeto>/original/` e o `desinstalar` os devolve.
-- Cada comando procura o jogo na Steam (e o KOTOR também no Heroic); para outra pasta, use `SPACEMARINE_DIR` ou `KOTOR1_DIR`.
+- Cada comando procura o jogo sozinho: o do Space Marine na Steam; o do KOTOR usa a cópia já traduzida ou a do Heroic, depois a da Steam, e diz qual pasta usou. Para outra pasta, use `SPACEMARINE_DIR` ou `KOTOR1_DIR`.
 - Os atalhos `.desktop` chamam o comando pelo nome, então ele precisa estar no `PATH`. Eles mostram o resultado numa janela (`kdialog`). Se o KDE perguntar se o arquivo é confiável na primeira vez, responda que sim.
 
 ## Aviso
