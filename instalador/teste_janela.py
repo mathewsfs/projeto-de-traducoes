@@ -6,6 +6,8 @@ import tempfile
 try:
     import tkinter
 except ImportError:
+    if os.environ.get('CI'):
+        raise  # na esteira o teste da janela tem que rodar
     print('pulado: este Python não tem tkinter (rode com o comando da docstring)')
     sys.exit(0)
 
@@ -103,4 +105,14 @@ with tempfile.TemporaryDirectory(prefix='jogo çã ') as tmp:
 root.destroy()
 
 assert entry.self_test() == 0
+
+# E5b: Pillow quebrado no pacote tem que derrubar o autoteste, e não aparecer como "jogo incompatível"
+from PIL import Image  # noqa: E402
+
+real_open = Image.open
+Image.open = lambda *args, **kwargs: 1 / 0
+try:
+    assert entry.self_test() == 1
+finally:
+    Image.open = real_open
 print('ok: a janela mostra a situação, liga os botões certos, instala e volta')

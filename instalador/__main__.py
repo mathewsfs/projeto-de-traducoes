@@ -6,6 +6,19 @@ if not getattr(sys, 'frozen', False):
     sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
 
 
+def check_pillow(image):
+    """O que fonte.py usa do Pillow, com um DDS de 4x4 inventado: quebrado no pacote, pareceria jogo incompatível."""
+    import io
+    import struct
+    header = (struct.pack('<4s7I44x', b'DDS ', 124, 0x1007, 4, 4, 16, 0, 0)
+              + struct.pack('<2I4s5I', 32, 4, b'DXT5', 0, 0, 0, 0, 0) + struct.pack('<5I', 0x1000, 0, 0, 0, 0))
+    block = bytes([200, 200]) + bytes(14)  # alfa 200 nos 16 pontos
+    alpha = image.open(io.BytesIO(header + block)).split()[3]
+    copy = image.new('L', (4, 4), 0)
+    copy.paste(alpha.crop((0, 0, 4, 4)), (0, 0))
+    assert copy.load()[3, 3] == 200
+
+
 def self_test(log=None):
     try:
         import tempfile
@@ -14,9 +27,10 @@ def self_test(log=None):
         # antes de fonte/smfont/tlk: é o pacote que põe as pastas ferramentas/ no sys.path
         from instalador import janela, nucleo  # noqa: F401  (a janela tem que estar no pacote)
         from instalador.jogos import kotor1, spacemarine
-        import fonte  # noqa: F401  (traz o Pillow)
+        import fonte
         import smfont  # noqa: F401
         import tlk  # noqa: F401
+        check_pillow(fonte.Image)
         for path in (kotor1.TRANSLATION, spacemarine.TRANSLATION):
             assert os.path.getsize(path) > 0, path
         original = b'original'

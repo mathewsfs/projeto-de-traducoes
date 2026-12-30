@@ -8,9 +8,20 @@ ROOT = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 
 
 def main(dirs):
-    failed = []
-    for path in sorted(p for d in dirs for p in glob.glob(os.path.join(ROOT, d, 'teste_*.py'))):
-        print(f'== {os.path.relpath(path, ROOT)}', flush=True)
+    failed, tests = [], []
+    for d in dirs:
+        folder = os.path.join(ROOT, d)
+        if not os.path.isdir(folder):
+            sys.exit(f'FALHOU: a pasta {d} não existe')
+        found = glob.glob(os.path.join(glob.escape(folder), 'teste_*.py'))
+        if not found:
+            print(f'== nenhum teste em {d}', flush=True)
+        tests += found
+    if not tests:
+        sys.exit('FALHOU: Nenhum teste rodou')
+    for path in sorted(tests):
+        # relpath só dentro do projeto: no Windows ele estoura entre discos diferentes
+        print(f'== {os.path.relpath(path, ROOT) if path.startswith(ROOT + os.sep) else path}', flush=True)
         if subprocess.run([sys.executable, '-I', '-B', '-X', 'utf8', path]).returncode:
             failed.append(os.path.basename(path))
     if failed:
