@@ -4,7 +4,7 @@ Traduções para português do Brasil do Warhammer 40,000: Space Marine (2011) e
 
 Alguns antivírus acusam este programa, inclusive o da Microsoft, que vem no Windows. Achamos que é engano, mas isso não está provado. Em 30/12/2026 enviamos o arquivo à Microsoft como detecção errada; está em análise, ainda sem resposta. O código é aberto e o relatório é público (em "Conferência", abaixo).
 
-O Windows pode bloquear o download, apagar o arquivo ou mostrar o nome de uma ameaça. Se isso acontecer, não rode o programa e espere a resposta da Microsoft ou uma versão nova. No Linux também dá para [instalar pelo terminal](https://github.com/mathewsfs/projeto-de-traducoes#pelo-terminal).
+O Windows pode bloquear o download, apagar o arquivo ou mostrar o nome de uma ameaça. Se isso acontecer, não rode o programa e espere a resposta da Microsoft ou uma versão nova. No Linux também dá para [instalar pelo terminal](https://github.com/mathewsfs/projeto-de-traducoes#pelo-terminal). O programa ainda não foi usado por ninguém num PC com Windows.
 
 ## Como instalar
 
