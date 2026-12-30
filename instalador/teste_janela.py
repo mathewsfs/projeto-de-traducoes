@@ -34,12 +34,19 @@ with tempfile.TemporaryDirectory(prefix='jogo çã ') as tmp:
     w.folder_var.set(tmp)  # pasta errada: a de cima
     root.update()
     assert 'não parece ser' in w.status_var.get() and w.install_btn.instate(['disabled'])
+    assert str(w.status.cget('highlightbackground')) == janela.ERROR, 'erro com borda, não só com cor de texto'
+    assert str(w.install_btn.cget('default')) == 'normal', 'botão desligado não é o padrão'
 
     w.folder_var.set(f'  "{a}" ')  # colada com aspas e espaços
     root.update()
     assert 'original' in w.status_var.get()
     assert w.install_btn.instate(['!disabled']) and w.uninstall_btn.instate(['disabled'])
     assert 'texto.dat' in w.details_var.get(), 'mostra o que vai trocar antes de instalar'
+    assert str(w.status.cget('highlightbackground')) == janela.FACE
+    assert str(w.install_btn.cget('default')) == 'active'
+    for button in (w.browse_btn, w.install_btn, w.uninstall_btn):
+        assert button.bind('<Return>') and button.bind('<KP_Enter>'), 'Enter aciona o botão em foco'
+    assert str(w.box.text.cget('takefocus')) == '1', 'o texto entra na ordem do Tab'
 
     shown = lambda: w.box.text.get('1.0', 'end')  # noqa: E731
     note, copy = os.path.join(data, 'instalado.json'), os.path.join(data, 'original', 'texto.dat')
@@ -63,6 +70,7 @@ with tempfile.TemporaryDirectory(prefix='jogo çã ') as tmp:
     w.uninstall_btn.invoke()
     root.update()
     assert 'Feche o jogo' in w.result_var.get() and open(path, 'rb').read() == b'PTBR one'
+    assert w.box.text.tag_ranges('error'), 'a recusa fica marcada'
     assert 'Nenhum arquivo foi criado ou alterado' in shown()
     w.running = off
     w.uninstall_btn.invoke()
