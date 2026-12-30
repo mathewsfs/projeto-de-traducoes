@@ -1,6 +1,6 @@
 # Projeto de Traduções
 
-Traduções de jogos para português do Brasil, para jogar no Linux. Cada jogo tem a sua pasta, com a tradução, as ferramentas, um comando de instalar e desinstalar e os atalhos de dois cliques (em `atalhos/`).
+Traduções de jogos para português do Brasil. Há um programa com janela, feito para Linux e Windows, e comandos de terminal para Linux. Cada jogo tem a sua pasta, com a tradução, as ferramentas, um comando de instalar e desinstalar e os atalhos de dois cliques (em `atalhos/`).
 
 | Jogo | Pasta | Comando | Estado |
 |---|---|---|---|
@@ -9,9 +9,30 @@ Traduções de jogos para português do Brasil, para jogar no Linux. Cada jogo t
 
 O que é traduzido é o texto: legendas, menus e descrições. As vozes continuam no idioma original.
 
-## Como usar
+## Instalar sem terminal
 
-Você precisa do jogo original instalado e de Python 3 (o do Space Marine também usa Pillow).
+1. Baixe o programa: **[Windows](https://github.com/mathewsfs/projeto-de-traducoes/releases/latest/download/traducoes-ptbr-windows.exe)** ou **[Linux](https://github.com/mathewsfs/projeto-de-traducoes/releases/latest/download/traducoes-ptbr-linux.tar.gz)**.
+2. Abra. No Linux, antes é preciso extrair o `.tar.gz`; o programa é o arquivo `traducoes-ptbr`.
+3. Escolha o jogo. A pasta dele costuma vir preenchida; se não vier, clique em "Procurar…".
+4. Leia o que a janela diz que vai fazer e clique em **Instalar tradução**. Para desfazer, **Voltar ao original**.
+
+Feche o jogo antes. Você precisa do jogo original instalado. Se uma atualização do jogo ou o "verificar arquivos" da loja devolver o inglês, é só instalar de novo.
+
+O Space Marine é conferido com a versão da Steam, e o KOTOR com a da Amazon. No KOTOR de outra loja (Steam, GOG), o programa só instala se o texto em inglês for o mesmo; se não for, ele avisa e não mexe em nada.
+
+### É seguro?
+
+- **O que ele faz:** troca só os arquivos que a janela mostra antes de você clicar: no KOTOR, o de texto; no Space Marine, o de texto e o da fonte (para o til aparecer). Antes disso guarda uma cópia dos originais. Depois, a janela lista o que foi trocado e criado.
+- **O que ele não faz:** não acessa a internet, não pede senha e não instala nada no sistema.
+- **O que fica no computador:** o programa é um arquivo só (enquanto está aberto, ele se desempacota numa pasta temporária, apagada ao fechar). A cópia dos originais e uma anotação do que foi instalado ficam em `%LOCALAPPDATA%` no Windows e em `~/.local/share` no Linux, nas pastas `kotor1-ptbr` e `spacemarine-ptbr`. Depois de **Voltar ao original**, pode apagar essas pastas e o programa.
+- **Administrador:** só se o jogo estiver numa pasta protegida do Windows, e nesse caso o programa avisa.
+- **De onde vem:** o arquivo para baixar é montado pelo GitHub a partir do código desta página, que qualquer pessoa pode ler.
+- **Aviso do Windows:** na primeira vez pode aparecer "O Windows protegeu o computador". Isso costuma acontecer com programa novo e sem assinatura digital paga; não quer dizer que um vírus foi encontrado. Clique em "Mais informações" e depois em "Executar assim mesmo".
+- Prefere não rodar o programa pronto? No Linux dá para instalar pelo terminal, com o código aberto na sua frente (abaixo).
+
+## Pelo terminal
+
+No Linux. Você precisa do jogo original instalado e de Python 3 (o do Space Marine também usa Pillow).
 
 ```
 git clone https://github.com/mathewsfs/projeto-de-traducoes.git
@@ -22,7 +43,7 @@ kotor1-ptbr instalar
 
 - Feche o jogo antes de instalar ou desinstalar.
 - O instalador guarda os arquivos originais em `~/.local/share/<projeto>/original/` e o `desinstalar` os devolve.
-- Cada comando procura o jogo numa pasta padrão; para outra, use `SPACEMARINE_DIR` ou `KOTOR1_DIR` (detalhes no README de cada jogo).
+- Cada comando procura o jogo na Steam (e o KOTOR também no Heroic); para outra pasta, use `SPACEMARINE_DIR` ou `KOTOR1_DIR`.
 - Os atalhos `.desktop` chamam o comando pelo nome, então ele precisa estar no `PATH`. Eles mostram o resultado numa janela (`kdialog`). Se o KDE perguntar se o arquivo é confiável na primeira vez, responda que sim.
 
 ## Aviso
@@ -38,6 +59,7 @@ Crie uma pasta `<jogo>-ptbr/` seguindo o modelo das que já existem:
 - `traducao/` com as saídas de cada lote, o resultado final, as regras e o glossário. O texto original (`ingles.tsv`, `lotes/`) fica só na sua máquina: o `.gitignore` já deixa os dois de fora.
 - `ferramentas/` com as ferramentas de extração, validação e montagem.
 - Um comando com `instalar`, `desinstalar` e `status`.
+- Um arquivo em `instalador/jogos/` com o nome do jogo, os arquivos, os hashes e a montagem. Para ele aparecer na janela, entre em `GAMES` (`instalador/janela.py` e `instalador/empacotar.py`) e, se tiver ferramentas próprias, em `instalador/__init__.py`.
 - `atalhos/` com os atalhos de clique.
 - Um `README.md`.
 
