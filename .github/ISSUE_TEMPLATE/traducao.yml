@@ -1,0 +1,35 @@
+name: "Quero pedir uma tradução"
+description: "Sugira um jogo para traduzir para português do Brasil."
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este é um projeto de fã. Pedir não garante que a tradução será feita, e não há prazo.
+
+        Não envie arquivos do jogo. Tudo o que você escrever aqui fica público.
+  - type: input
+    id: jogo
+    attributes:
+      label: "Qual jogo?"
+    validations:
+      required: true
+  - type: input
+    id: loja
+    attributes:
+      label: "Em qual loja?"
+      placeholder: "Steam, GOG, Amazon, Epic…"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: "Link do jogo na loja"
+  - type: textarea
+    id: traducao-existente
+    attributes:
+      label: "Você conhece alguma tradução deste jogo? Qual?"
+  - type: textarea
+    id: motivo
+    attributes:
+      label: "Por que você quer esta tradução?"

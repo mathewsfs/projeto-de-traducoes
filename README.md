@@ -45,6 +45,13 @@ O programa não precisa de Python nem de outra instalação. Se a janela não ab
 
 O programa leva dentro bibliotecas de código aberto, as fontes Noto Sans e Cantarell e protocolos do Wayland. Os textos das licenças estão em [`instalador-rust/LICENCAS-DE-TERCEIROS.txt`](instalador-rust/LICENCAS-DE-TERCEIROS.txt), dentro do `.tar.gz` do Linux e na página de cada versão.
 
+## Achou um problema ou quer pedir uma tradução?
+
+- [Achei um problema](https://github.com/mathewsfs/projeto-de-traducoes/issues/new?template=problema.yml): o programa não funcionou, ou há erro no texto traduzido.
+- [Quero pedir uma tradução](https://github.com/mathewsfs/projeto-de-traducoes/issues/new?template=traducao.yml).
+
+É preciso ter uma conta gratuita no GitHub. Sem conta, dá para falar nos comentários do guia da Steam.
+
 ## Pelo terminal
 
 No Linux. Você precisa do jogo original instalado e de Python 3 (o do Space Marine também usa Pillow).
