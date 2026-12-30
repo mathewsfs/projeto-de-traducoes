@@ -1,5 +1,6 @@
 //! A ligação com o sistema de janelas: winit, softbuffer, área de transferência e o diálogo de pasta.
 
+use std::cell::Cell;
 use std::future::Future;
 use std::num::NonZeroU32;
 use std::path::PathBuf;
@@ -7,6 +8,7 @@ use std::pin::pin;
 use std::rc::Rc;
 use std::sync::Arc;
 use std::task::{Context, Poll, Wake, Waker};
+use std::thread::JoinHandle;
 
 use winit::application::ApplicationHandler;
 use winit::dpi::PhysicalSize;
@@ -26,7 +28,7 @@ use crate::{deteccao, icone, jogos, nucleo};
 enum Message {
     Finished(Outcome),
     /// A pasta escolhida; None se a pessoa desistiu ou não há diálogo.
-    Folder(Option<PathBuf>, bool),
+    Folder(u32, Option<PathBuf>, bool),
     Pasted(String),
 }
 
@@ -35,7 +37,29 @@ struct Surface {
     surface: softbuffer::Surface<Rc<Window>, Rc<Window>>,
 }
 
+/// A gravação em andamento. Quem a segura espera por ela ao ser solto, inclusive num pânico da janela: o
+/// processo não pode acabar no meio da troca dos arquivos.
+#[derive(Default)]
+pub struct Writing(Option<JoinHandle<()>>);
+
+impl Writing {
+    pub fn start(&mut self, work: impl FnOnce() + Send + 'static) {
+        self.0 = Some(std::thread::spawn(work));
+    }
+}
+
+impl Drop for Writing {
+    fn drop(&mut self) {
+        if let Some(thread) = self.0.take() {
+            let _ = thread.join();
+        }
+    }
+}
+
 struct App {
+    writing: Writing,
+    /// Vira verdadeiro quando a janela aparece: daí em diante um erro não é falta de sessão gráfica.
+    opened: Rc<Cell<bool>>,
     model: Model,
     input: Input,
     fonts: Fonts,
@@ -45,7 +69,6 @@ struct App {
     clipboard: Option<Clipboard>,
     modifiers: ModifiersState,
     active: bool,
-    browsing: bool,
     closing: bool,
     /// O tamanho natural pedido por último: só se pede de novo quando o conteúdo muda.
     asked: (i32, i32),
@@ -81,14 +104,14 @@ fn has_zenity() -> bool {
 impl App {
     fn browse(&mut self) {
         let Some(surface) = &self.surface else { return };
-        if self.browsing || self.model.busy {
-            return;
-        }
-        self.browsing = true;
-        let mut dialog = rfd::AsyncFileDialog::new()
-            .set_title(format!("Pasta do {}", self.model.current().title))
-            .set_parent(&*surface.window);
+        let title = format!("Pasta do {}", self.model.current().title);
         let folder = self.model.field.folder();
+        let Some(ticket) = self.model.browse() else {
+            return;
+        };
+        let mut dialog = rfd::AsyncFileDialog::new()
+            .set_title(title)
+            .set_parent(&*surface.window);
         if folder.is_dir() {
             dialog = dialog.set_directory(folder);
         }
@@ -101,7 +124,7 @@ impl App {
                 && cfg!(target_os = "linux")
                 && started.elapsed().as_millis() < 700
                 && !has_zenity();
-            let _ = proxy.send_event(Message::Folder(chosen, missing));
+            let _ = proxy.send_event(Message::Folder(ticket, chosen, missing));
         });
     }
 
@@ -112,7 +135,7 @@ impl App {
             Request::Start(action) => {
                 if let Some(job) = self.model.start(action) {
                     let proxy = self.proxy.clone();
-                    std::thread::spawn(move || {
+                    self.writing.start(move || {
                         let _ = proxy.send_event(Message::Finished(job.run()));
                     });
                 }
@@ -150,10 +173,10 @@ impl App {
                 size = (now.width as i32, now.height as i32);
             }
         }
-        // a caixa acompanha a janela; menor que o mínimo (tela cheia de ladrilhos) corta embaixo
-        let size = (size.0.max(natural.0), size.1.max(natural.1));
+        // o desenho acompanha a janela; em ladrilhos ela pode ser menor que o pedido, e aí quebra ou rola
         let layout = view::layout(&self.model, &mut self.fonts, scale, Some(size), screen);
         self.model.scroll = self.model.scroll.clamp(0, layout.scroll_max);
+        self.model.pan = layout.clamp_pan(self.model.pan);
         self.layout = Some(layout);
         window.set_cursor(if self.model.busy {
             CursorIcon::Wait
@@ -186,6 +209,7 @@ impl App {
         let (w, h) = (size.width as i32, size.height as i32);
         let mut canvas = Canvas::new(&mut buffer, w, h, layout.scale);
         canvas.fill(super::canvas::Rect::new(0, 0, w, h), super::canvas::FACE);
+        canvas.pan(self.model.pan.0, self.model.pan.1);
         view::draw(&mut canvas, &mut self.fonts, &self.model, layout, &screen);
         let _ = buffer.present();
     }
@@ -276,6 +300,7 @@ impl ApplicationHandler<Message> for App {
             ));
         }
         window.set_visible(true);
+        self.opened.set(true);
         // aberta já: no Wayland ela precisa ver o teclado e o mouse desde o começo para poder copiar
         let (display, proxy) = (events.owned_display_handle(), self.proxy.clone());
         self.clipboard = Some(Clipboard::start(
@@ -297,13 +322,8 @@ impl ApplicationHandler<Message> for App {
                     events.exit();
                 }
             }
-            Message::Folder(chosen, missing) => {
-                self.browsing = false;
-                if let Some(folder) = chosen {
-                    self.model.set_folder(&folder);
-                } else if missing {
-                    self.model.no_dialog();
-                }
+            Message::Folder(ticket, chosen, missing) => {
+                self.model.dialog_answer(ticket, chosen, missing)
             }
         }
         self.arrange();
@@ -333,7 +353,10 @@ impl ApplicationHandler<Message> for App {
             WindowEvent::ModifiersChanged(modifiers) => self.modifiers = modifiers.state(),
             WindowEvent::CursorMoved { position, .. } => {
                 let Some(layout) = &self.layout else { return };
-                let (x, y) = (position.x as i32, position.y as i32);
+                let (x, y) = (
+                    position.x as i32 + self.model.pan.0,
+                    position.y as i32 + self.model.pan.1,
+                );
                 self.input
                     .motion(&mut self.model, layout, &mut self.fonts, x, y);
                 if let Some(surface) = &self.surface {
@@ -397,11 +420,13 @@ pub fn real_model() -> Model {
     )
 }
 
-fn open(model: Model) -> Result<(), String> {
+fn open(model: Model, opened: Rc<Cell<bool>>) -> Result<(), String> {
     let events = EventLoop::<Message>::with_user_event()
         .build()
         .map_err(|error| error.to_string())?;
     let mut app = App {
+        writing: Writing::default(),
+        opened,
         model,
         input: Input::default(),
         fonts: Fonts::default(),
@@ -411,26 +436,61 @@ fn open(model: Model) -> Result<(), String> {
         clipboard: None,
         modifiers: ModifiersState::empty(),
         active: false,
-        browsing: false,
         closing: false,
         asked: (0, 0),
     };
     events.run_app(&mut app).map_err(|error| error.to_string())
 }
 
-/// Abre a janela e só volta quando ela fechar. Sem tela ou sem as bibliotecas do sistema, devolve a mensagem.
-pub fn run(model: Model) -> Result<(), String> {
-    let detail = match std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| open(model))) {
-        Ok(Ok(())) => return Ok(()),
-        Ok(Err(error)) => error,
-        Err(panic) => panic
-            .downcast_ref::<&str>()
-            .map(|text| text.to_string())
-            .or_else(|| panic.downcast_ref::<String>().cloned())
-            .unwrap_or_default(),
-    };
-    Err(format!(
-        "Não consegui abrir a janela. Este programa precisa de uma sessão gráfica (Wayland ou X11) com \
-         libwayland-client ou libX11, e libxkbcommon.\nDetalhe: {detail}"
-    ))
+/// Por que a janela não abriu ou parou.
+#[derive(Debug)]
+pub struct Failure {
+    pub opened: bool,
+    pub detail: String,
+}
+
+impl Failure {
+    fn headline(&self) -> &'static str {
+        if self.opened {
+            "O programa parou por um erro inesperado."
+        } else {
+            "Não consegui abrir a janela."
+        }
+    }
+
+    /// Para o terminal.
+    pub fn message(&self) -> String {
+        let needs = if self.opened {
+            ""
+        } else {
+            " Este programa precisa de uma sessão gráfica (Wayland ou X11) com libwayland-client ou libX11, \
+             e libxkbcommon."
+        };
+        format!("{}{needs}\nDetalhe: {}", self.headline(), self.detail)
+    }
+
+    /// Para a caixa de mensagem do Windows, onde não há terminal.
+    pub fn boxed(&self) -> String {
+        format!("{}\n\n{}", self.headline(), self.detail)
+    }
+}
+
+/// Abre a janela e só volta quando ela fechar.
+pub fn run(model: Model) -> Result<(), Failure> {
+    let opened = Rc::new(Cell::new(false));
+    let seen = opened.clone();
+    let detail =
+        match std::panic::catch_unwind(std::panic::AssertUnwindSafe(move || open(model, seen))) {
+            Ok(Ok(())) => return Ok(()),
+            Ok(Err(error)) => error,
+            Err(panic) => panic
+                .downcast_ref::<&str>()
+                .map(|text| text.to_string())
+                .or_else(|| panic.downcast_ref::<String>().cloned())
+                .unwrap_or_default(),
+        };
+    Err(Failure {
+        opened: opened.get(),
+        detail,
+    })
 }

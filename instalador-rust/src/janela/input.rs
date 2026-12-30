@@ -93,7 +93,13 @@ impl Input {
 
     /// Roda do mouse: linhas (positivo: para cima).
     pub fn wheel(&self, model: &mut Model, layout: &Layout, lines: f32) {
-        self.scroll_by(model, layout, -lines * 2.0 * LINE * layout.scale);
+        let by = -lines * 2.0 * LINE * layout.scale;
+        let over_text = layout.scroll_max > 0 && layout.text.contains(self.mouse.0, self.mouse.1);
+        if !over_text && layout.pan_max().1 > 0 {
+            model.pan = layout.clamp_pan((model.pan.0, model.pan.1 + by.round() as i32));
+        } else {
+            self.scroll_by(model, layout, by);
+        }
     }
 
     fn selection_text(model: &Model) -> String {
@@ -167,7 +173,7 @@ impl Input {
         });
     }
 
-    fn popup_key(model: &mut Model, key: &Key) -> Request {
+    fn popup_key(model: &mut Model, layout: &Layout, key: &Key) -> Request {
         let Some(popup) = model.popup.clone() else {
             return Request::Nothing;
         };
@@ -186,6 +192,7 @@ impl Input {
             (Key::Tab, _) => {
                 model.popup = None;
                 model.tab(false);
+                model.pan = layout.reveal(model.focus, model.pan);
             }
             (Key::Up | Key::Down, Popup::Games { marked }) => {
                 model.popup = Some(Popup::Games {
@@ -287,10 +294,13 @@ impl Input {
         ctrl: bool,
     ) -> Request {
         if model.popup.is_some() {
-            return Self::popup_key(model, &key);
+            return Self::popup_key(model, layout, &key);
         }
         match key {
-            Key::Tab => model.tab(shift),
+            Key::Tab => {
+                model.tab(shift);
+                model.pan = layout.reveal(model.focus, model.pan);
+            }
             Key::Escape => {}
             Key::Ctrl('a') => Self::select_all(model),
             Key::Ctrl('c') => return Self::copy(model),

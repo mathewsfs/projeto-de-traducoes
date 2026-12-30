@@ -95,8 +95,15 @@ fn main() -> ExitCode {
     if args.first().is_none_or(|arg| arg != "--autoteste") {
         return match app::run(app::real_model()) {
             Ok(()) => ExitCode::SUCCESS,
-            Err(message) => {
-                eprintln!("{message}");
+            Err(failure) => {
+                eprintln!("{}", failure.message());
+                // no Windows não há terminal: sem a caixa, o clique não faria nada
+                #[cfg(windows)]
+                rfd::MessageDialog::new()
+                    .set_level(rfd::MessageLevel::Error)
+                    .set_title("Traduções pt-BR")
+                    .set_description(failure.boxed())
+                    .show();
                 ExitCode::FAILURE
             }
         };

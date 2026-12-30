@@ -6,6 +6,10 @@ use super::fonts::{Face, Fonts};
 use super::model::{Focus, MenuItem, Model, Popup};
 
 pub const WIDTH: i32 = 729;
+/// Abaixo disto o desenho não encolhe mais: a janela passa a mostrar uma parte dele e rolar.
+const MIN_WIDTH: i32 = 330;
+/// Abaixo disto a assinatura não cabe ao lado dos botões e desce para baixo deles.
+const NARROW: i32 = 510;
 const LINE: i32 = 19; // altura de uma linha de texto
 const HEADING_GAP: i32 = 6;
 
@@ -31,8 +35,11 @@ pub struct Scrollbar {
 
 pub struct Layout {
     pub scale: f32,
+    /// Tamanho do desenho, que numa janela pequena é maior que ela.
     pub width: i32,
     pub height: i32,
+    pub window: (i32, i32),
+    pub narrow: bool,
     pub combo: Rect,
     pub entry: Rect,
     pub browse: Rect,
@@ -151,7 +158,9 @@ pub fn layout(
     screen: i32,
 ) -> Layout {
     let s = |v| scaled(v, scale);
-    let width = size.map_or(s(WIDTH), |size| size.0);
+    let width = size.map_or(s(WIDTH), |size| size.0.max(s(MIN_WIDTH)));
+    let narrow = width < s(NARROW);
+    let footer = if narrow { s(22) } else { 0 };
     let (left, inner) = (s(14), width - s(28));
     let right = left + inner;
     let browse = Rect::new(right - s(125), s(107), s(125), s(34));
@@ -173,7 +182,9 @@ pub fn layout(
     let border = s(3); // duas molduras e um pixel de folga
     let text_width = inner - 2 * border;
     let padding = (s(12), s(10)); // horizontal (realce e margem) e vertical
-    let others = frame_top + s(14 + 2 + 10 + 34 + 14) + 2 * border + 2 * padding.1;
+    let others = frame_top + s(14 + 2 + 10 + 34 + 14) + footer + 2 * border + 2 * padding.1;
+    // três linhas de texto, no mínimo
+    let size_height = size.map(|size| size.1.max(others + 3 * s(LINE)));
     let room = screen - s(80) - others;
     let lines_for = |content_height: i32| (content_height + s(LINE) - 1) / s(LINE);
 
@@ -181,8 +192,8 @@ pub fn layout(
     let (lines, content_height) = loop {
         let usable = text_width - 2 * padding.0 - if bar { s(16) } else { 0 };
         let (lines, height) = text_lines(fonts, &model.content, model.failed, scale, usable);
-        let visible = match size {
-            Some((_, h)) => (h - others) / s(LINE),
+        let visible = match size_height {
+            Some(h) => (h - others) / s(LINE),
             None => lines_for(height).min(room / s(LINE)),
         };
         if bar || lines_for(height) <= visible.max(3) {
@@ -192,7 +203,7 @@ pub fn layout(
     };
     let natural_text =
         s(LINE) * lines_for(content_height).min(room / s(LINE)).max(3) + 2 * padding.1;
-    let height = size.map_or(others - 2 * padding.1 + natural_text, |size| size.1);
+    let height = size_height.unwrap_or(others - 2 * padding.1 + natural_text);
     let text_height = height - (others - 2 * padding.1);
     let frame = Rect::new(left, frame_top, inner, text_height + 2 * border);
     let mut text = frame.shrink(border);
@@ -220,12 +231,23 @@ pub fn layout(
 
     let separator = frame.bottom() + s(14);
     let buttons = separator + s(12);
-    let uninstall = Rect::new(right - s(173), buttons, s(173), s(34));
-    let install = Rect::new(uninstall.x - s(6) - s(173), buttons, s(173), s(34));
+    let (install, uninstall) = if narrow {
+        let half = (inner - s(6)) / 2;
+        (
+            Rect::new(left, buttons, half, s(34)),
+            Rect::new(right - half, buttons, half, s(34)),
+        )
+    } else {
+        let uninstall = Rect::new(right - s(173), buttons, s(173), s(34));
+        let install = Rect::new(uninstall.x - s(6) - s(173), buttons, s(173), s(34));
+        (install, uninstall)
+    };
     Layout {
         scale,
         width,
         height,
+        window: size.unwrap_or((width, height)),
+        narrow,
         combo: Rect::new(left, s(39), inner, s(29)),
         entry: Rect::new(left, s(109), browse.x - s(6) - left, s(29)),
         browse,
@@ -246,6 +268,40 @@ pub fn layout(
 impl Layout {
     fn s(&self, v: i32) -> i32 {
         scaled(v, self.scale)
+    }
+
+    /// Até onde o desenho pode ser deslocado; zero quando cabe inteiro na janela.
+    pub fn pan_max(&self) -> (i32, i32) {
+        (
+            (self.width - self.window.0).max(0),
+            (self.height - self.window.1).max(0),
+        )
+    }
+
+    pub fn clamp_pan(&self, (x, y): (i32, i32)) -> (i32, i32) {
+        let max = self.pan_max();
+        (x.clamp(0, max.0), y.clamp(0, max.1))
+    }
+
+    /// O deslocamento, o mais perto do atual, que deixa o controle à vista.
+    pub fn reveal(&self, focus: Focus, pan: (i32, i32)) -> (i32, i32) {
+        let rect = match focus {
+            Focus::Combo => self.combo,
+            Focus::Entry => self.entry,
+            Focus::Browse => self.browse,
+            Focus::Text => self.frame,
+            Focus::Install => self.install,
+            Focus::Uninstall => self.uninstall,
+        };
+        let margin = self.s(14);
+        // se o controle é maior que a janela, vale o começo dele
+        let axis = |at: i32, start: i32, end: i32, window: i32| {
+            at.max(end + margin - window).min(start - margin)
+        };
+        self.clamp_pan((
+            axis(pan.0, rect.x, rect.right(), self.window.0),
+            axis(pan.1, rect.y, rect.bottom(), self.window.1),
+        ))
     }
 
     /// Posição (na tela) do começo da linha: x e topo.
@@ -522,7 +578,10 @@ pub fn draw(c: &mut Canvas, fonts: &mut Fonts, model: &Model, layout: &Layout, s
     }
     let ink = if focused { FIELD } else { INK };
     let title = model.current().title;
-    c.text(fonts, title, Face::Regular, combo.x + s(5), s(59), ink);
+    let room = Rect::new(combo.x, combo.y, combo.w - s(19), combo.h);
+    c.clipped(room, |c| {
+        c.text(fonts, title, Face::Regular, combo.x + s(5), s(59), ink);
+    });
     let arrow = Rect::new(combo.right() - s(18), combo.y + s(2), s(16), s(25));
     c.fill(arrow, FACE);
     c.frame(arrow, FIELD, DARK);
@@ -619,7 +678,11 @@ pub fn draw(c: &mut Canvas, fonts: &mut Fonts, model: &Model, layout: &Layout, s
         Rect::new(left, layout.separator + line, layout.width - 2 * left, line),
         FIELD,
     );
-    let baseline = layout.install.y + s(21);
+    let baseline = if layout.narrow {
+        layout.install.bottom() + s(18)
+    } else {
+        layout.install.y + s(21)
+    };
     c.text(
         fonts,
         "Um projeto by Fluxora",

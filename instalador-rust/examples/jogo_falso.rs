@@ -87,8 +87,8 @@ fn main() {
     if let Some(text) = args.next() {
         model.set_folder(Path::new(&text));
     }
-    if let Err(message) = app::run(model) {
-        eprintln!("{message}");
+    if let Err(failure) = app::run(model) {
+        eprintln!("{}", failure.message());
         std::process::exit(1);
     }
 }

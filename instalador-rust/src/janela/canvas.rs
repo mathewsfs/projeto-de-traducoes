@@ -60,6 +60,8 @@ pub struct Canvas<'a> {
     width: i32,
     height: i32,
     clip: Rect,
+    /// Quanto a janela está deslocada sobre o desenho, quando é menor que ele.
+    origin: (i32, i32),
     pub scale: f32,
 }
 
@@ -71,8 +73,19 @@ impl<'a> Canvas<'a> {
             width,
             height,
             clip: Rect::new(0, 0, width, height),
+            origin: (0, 0),
             scale,
         }
+    }
+
+    /// Daqui em diante, o ponto `(x, y)` do desenho fica no canto da janela.
+    pub fn pan(&mut self, x: i32, y: i32) {
+        self.origin = (x, y);
+    }
+
+    /// Do desenho para a janela.
+    fn shifted(&self, r: Rect) -> Rect {
+        Rect::new(r.x - self.origin.0, r.y - self.origin.1, r.w, r.h)
     }
 
     /// Espessura de uma linha de relevo.
@@ -83,13 +96,17 @@ impl<'a> Canvas<'a> {
     /// Desenha com o recorte dado e volta ao de antes.
     pub fn clipped(&mut self, clip: Rect, draw: impl FnOnce(&mut Self)) {
         let before = self.clip;
-        self.clip = before.intersect(clip);
+        self.clip = before.intersect(self.shifted(clip));
         draw(self);
         self.clip = before;
     }
 
     pub fn fill(&mut self, rect: Rect, color: u32) {
-        let area = rect.intersect(self.clip);
+        let area = self.shifted(rect).intersect(self.clip);
+        // área vazia pode ter o começo além da borda: a fatia sairia invertida
+        if area.w <= 0 || area.h <= 0 {
+            return;
+        }
         for y in area.y..area.bottom().min(self.height) {
             let row = (y * self.width) as usize;
             self.pixels[row + area.x as usize..row + area.right().min(self.width) as usize]
@@ -142,8 +159,8 @@ impl<'a> Canvas<'a> {
                 if alpha == 0 {
                     continue;
                 }
-                let px = pen + glyph.left + (i % glyph.width) as i32;
-                let py = baseline - glyph.top + (i / glyph.width) as i32;
+                let px = pen + glyph.left + (i % glyph.width) as i32 - self.origin.0;
+                let py = baseline - glyph.top + (i / glyph.width) as i32 - self.origin.1;
                 if !self.clip.contains(px, py) || px >= self.width || py >= self.height {
                     continue;
                 }

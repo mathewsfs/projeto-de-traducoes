@@ -263,6 +263,11 @@ pub struct Model {
     pub focus: Focus,
     pub popup: Option<Popup>,
     pub busy: bool,
+    /// O diálogo de pasta aberto, pelo número: a resposta de um abandonado não vale mais.
+    pub browsing: Option<u32>,
+    dialogs: u32,
+    /// Deslocamento do desenho numa janela menor que ele.
+    pub pan: (i32, i32),
     /// Seleção na caixa de texto: (onde começou, onde está), em caracteres do texto mostrado.
     pub text_selection: (usize, usize),
     pub scroll: i32,
@@ -294,6 +299,9 @@ impl Model {
             focus: Focus::Browse,
             popup: None,
             busy: false,
+            browsing: None,
+            dialogs: 0,
+            pan: (0, 0),
             text_selection: (0, 0),
             scroll: 0,
         };
@@ -319,10 +327,12 @@ impl Model {
     }
 
     pub fn enabled(&self, focus: Focus) -> bool {
+        // com o diálogo de pasta aberto, a pasta ainda pode mudar: nada de gravar
+        let free = !self.busy && self.browsing.is_none();
         match focus {
-            Focus::Install => !self.busy && self.status.can_install,
-            Focus::Uninstall => !self.busy && self.status.can_uninstall,
-            Focus::Browse => !self.busy,
+            Focus::Install => free && self.status.can_install,
+            Focus::Uninstall => free && self.status.can_uninstall,
+            Focus::Browse => free,
             Focus::Combo | Focus::Entry | Focus::Text => true,
         }
     }
@@ -353,6 +363,7 @@ impl Model {
             return;
         }
         self.game = index;
+        self.browsing = None;
         let found = (self.find)(self.current()).unwrap_or_default();
         self.field.set_path(&found);
         self.refresh(None, false);
@@ -360,7 +371,35 @@ impl Model {
 
     /// Depois de o texto do campo mudar.
     pub fn folder_changed(&mut self) {
+        // quem digita ou cola desistiu do diálogo: assim um que nunca responda não prende os botões
+        self.browsing = None;
         self.refresh(None, false);
+    }
+
+    /// Começa a escolher a pasta; o número volta junto com a resposta. None se o botão está desligado.
+    pub fn browse(&mut self) -> Option<u32> {
+        if !self.enabled(Focus::Browse) {
+            return None;
+        }
+        self.dialogs += 1;
+        self.browsing = Some(self.dialogs);
+        self.browsing
+    }
+
+    /// A resposta do diálogo: a pasta, ou nada (desistência, ou não há diálogo: `missing`).
+    pub fn dialog_answer(&mut self, ticket: u32, chosen: Option<PathBuf>, missing: bool) {
+        if self.browsing != Some(ticket) {
+            return;
+        }
+        self.browsing = None;
+        if self.busy {
+            return;
+        }
+        if let Some(folder) = chosen {
+            self.set_folder(&folder);
+        } else if missing {
+            self.no_dialog();
+        }
     }
 
     pub fn set_folder(&mut self, path: &Path) {

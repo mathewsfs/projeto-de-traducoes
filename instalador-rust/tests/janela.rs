@@ -8,6 +8,7 @@ use std::sync::{mpsc, Arc};
 use std::time::{Duration, Instant};
 
 use comum::*;
+use traducoes_ptbr::janela::app::Writing;
 use traducoes_ptbr::janela::canvas::{Canvas, ERROR, FACE, SELECT};
 use traducoes_ptbr::janela::clipboard::{Backend, Clipboard};
 use traducoes_ptbr::janela::fonts::{Face, Fonts};
@@ -591,4 +592,132 @@ fn a_stuck_or_broken_clipboard_never_blocks_the_window() {
         pasted.recv_timeout(Duration::from_secs(5)).unwrap(),
         "caminho"
     );
+}
+
+/// Gerenciador de ladrilhos ignora o tamanho mínimo: nada pode estourar, e tudo tem que ser alcançável.
+#[test]
+fn small_windows_draw_and_stay_usable() {
+    let mut scene = Scene::new(true);
+    for (width, height) in [
+        (640, 615),
+        (400, 615),
+        (100, 615),
+        (729, 200),
+        (640, 100),
+        (100, 100),
+        (1, 1),
+    ] {
+        for scale in [1.0, 1.5] {
+            for focus in [Focus::Combo, Focus::Install, Focus::Uninstall] {
+                let layout = view::layout(
+                    &scene.model,
+                    &mut scene.fonts,
+                    scale,
+                    Some((width, height)),
+                    1400,
+                );
+                scene.model.focus = focus;
+                scene.model.popup = (focus == Focus::Combo).then_some(Popup::Games { marked: 0 });
+                let pan = layout.reveal(focus, (0, 0));
+                let mut pixels = vec![0; (width * height) as usize];
+                let mut canvas = Canvas::new(&mut pixels, width, height, scale);
+                canvas.pan(pan.0, pan.1);
+                let screen = Screen {
+                    active: true,
+                    pressed: Pressed::Nothing,
+                };
+                view::draw(
+                    &mut canvas,
+                    &mut scene.fonts,
+                    &scene.model,
+                    &layout,
+                    &screen,
+                );
+                if focus != Focus::Combo && width >= 400 && height >= 100 {
+                    let button = if focus == Focus::Install {
+                        layout.install
+                    } else {
+                        layout.uninstall
+                    };
+                    let inside = button.x >= pan.0
+                        && button.right() <= pan.0 + width
+                        && button.y >= pan.1
+                        && button.bottom() <= pan.1 + height;
+                    assert!(
+                        inside,
+                        "{width}x{height} {scale}: {button:?} fora ({pan:?})"
+                    );
+                }
+                assert!(layout.install.right() <= layout.width);
+                assert!(layout.uninstall.right() <= layout.width);
+                assert!(layout.install.right() <= layout.uninstall.x);
+                assert!(layout.install.bottom() <= layout.height);
+            }
+        }
+    }
+    // a roda fora da caixa de texto rola o desenho
+    scene.model.popup = None;
+    let layout = view::layout(&scene.model, &mut scene.fonts, 1.0, Some((640, 300)), 1400);
+    assert!(layout.pan_max().1 > 0);
+    scene.input.wheel(&mut scene.model, &layout, -100.0);
+    assert_eq!(scene.model.pan.1, layout.pan_max().1);
+    // no tamanho natural nada se desloca
+    let natural = scene.layout();
+    assert_eq!(natural.pan_max(), (0, 0));
+    assert!(!natural.narrow);
+}
+
+#[test]
+fn an_open_folder_dialog_blocks_writing_but_never_forever() {
+    let mut scene = Scene::new(true);
+    let ticket = scene.model.browse().expect("Procurar ligado");
+    assert!(scene.model.start(Action::Install).is_none());
+    assert!(!scene.model.enabled(Focus::Browse) && scene.model.browse().is_none());
+    scene.model.dialog_answer(ticket, None, false);
+    assert!(scene.model.enabled(Focus::Install));
+
+    // o diálogo que não responde: digitar (ou trocar de jogo) solta os botões, e a resposta atrasada não vale
+    let ticket = scene.model.browse().unwrap();
+    scene.model.set_focus(Focus::Entry);
+    scene.key(Key::End);
+    scene.key(Key::Text("x".into()));
+    scene.key(Key::Backspace);
+    assert!(scene.model.enabled(Focus::Install) && scene.model.enabled(Focus::Browse));
+    let before = scene.model.field.text();
+    let job = scene.model.start(Action::Install).unwrap();
+    scene
+        .model
+        .dialog_answer(ticket, Some(scene.root.0.clone()), false);
+    scene.model.finish(job.run());
+    assert_eq!(scene.model.field.text(), before);
+
+    let old = scene.model.browse().unwrap();
+    scene.model.select_game(1);
+    assert!(scene.model.browsing.is_none());
+    let new = scene.model.browse().unwrap();
+    assert_ne!(old, new);
+    scene
+        .model
+        .dialog_answer(old, Some(scene.root.0.clone()), false);
+    assert_eq!(
+        scene.model.browsing,
+        Some(new),
+        "a resposta velha não fecha o novo"
+    );
+}
+
+/// Um pânico na janela (desenho, teclado) não pode cortar a gravação: o processo espera por ela.
+#[test]
+fn a_panic_in_the_window_waits_for_the_writing() {
+    let (done, finished) = mpsc::channel();
+    let result = std::panic::catch_unwind(move || {
+        let mut writing = Writing::default();
+        writing.start(move || {
+            std::thread::sleep(Duration::from_millis(200));
+            done.send(()).unwrap();
+        });
+        panic!("estouro de propósito");
+    });
+    assert!(result.is_err());
+    finished.try_recv().expect("a gravação terminou antes");
 }
