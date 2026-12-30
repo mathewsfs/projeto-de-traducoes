@@ -167,4 +167,7 @@ fn main() {
     println!("cargo:rustc-link-arg-bins={}", path.display());
     // o manifesto vai dentro do .res; o ligador não põe o dele
     println!("cargo:rustc-link-arg-bins=/MANIFEST:NO");
+    // as DLLs importadas vêm só do System32, nunca da pasta do .exe (a de downloads). Não usamos
+    // SetDefaultDllDirectories: valeria para o processo todo e barraria as extensões do diálogo de pasta
+    println!("cargo:rustc-link-arg-bins=/DEPENDENTLOADFLAG:0x800");
 }

@@ -1,6 +1,6 @@
 """Confere o executável pronto e sai com erro se algo estiver fora: python conferir.py <arquivo> [caminho proibido...]
 Nos dois: nenhum caminho da máquina que montou. No .exe: só DLL do Windows (nada do Visual C++), sem console, com
-ícone, versão e manifesto sem pedir administrador. No Linux: só as bibliotecas esperadas e a glibc até a da 22.04.
+ícone, versão e manifesto sem pedir administrador, DLLs importadas só do System32. No Linux: só as bibliotecas esperadas e a glibc até a da 22.04.
 O .exe precisa do pefile; o do Linux, do readelf e do objdump."""
 import os
 import re
@@ -45,6 +45,9 @@ def check_windows(path):
             problems.append(f'DLL que não é do Windows: {dll}')
     if not imports:
         problems.append('não li a tabela de DLLs')
+    config = getattr(pe, 'DIRECTORY_ENTRY_LOAD_CONFIG', None)
+    if getattr(getattr(config, 'struct', None), 'DependentLoadFlags', 0) != 0x800:
+        problems.append('as DLLs importadas podem vir da pasta do programa (falta /DEPENDENTLOADFLAG:0x800)')
 
     resources = {}
     for kind in getattr(getattr(pe, 'DIRECTORY_ENTRY_RESOURCE', None), 'entries', []):
