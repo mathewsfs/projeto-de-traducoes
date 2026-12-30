@@ -107,3 +107,21 @@ fn third_party_licenses_are_up_to_date() {
         }
     }
 }
+
+/// O que vai embutido sem LICENSE próprio nos crates: se o aviso sumir, a distribuição fica irregular.
+#[test]
+fn embedded_fonts_and_protocols_are_credited() {
+    let root = Path::new(env!("CARGO_MANIFEST_DIR"));
+    let listed = fs::read_to_string(root.join("LICENCAS-DE-TERCEIROS.txt")).unwrap();
+    for notice in [
+        "Copyright 2022 The Noto Project Authors",
+        "Copyright (c) 2009-2011, Understanding Limited",
+        "Copyright (c) 2010-2011, Jakub Steiner",
+        "SIL OPEN FONT LICENSE Version 1.1",
+        "Protocolos do Wayland: ",
+        "SPDX-License-Identifier: LGPL-2.1-or-later",
+        "Kristian Høgsberg",
+    ] {
+        assert!(listed.contains(notice), "falta o aviso: {notice}");
+    }
+}

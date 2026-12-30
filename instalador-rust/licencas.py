@@ -1,7 +1,8 @@
-"""Junta as licenças do que vai dentro do programa (dependências do Cargo.lock nos dois sistemas e a Noto Sans)
-em LICENCAS-DE-TERCEIROS.txt, que acompanha o pacote. Rodar depois de mudar dependência: python3 licencas.py"""
+"""Junta as licenças do que vai dentro do programa (dependências do Cargo.lock nos dois sistemas, a Noto Sans
+e o que uma dependência embute com aviso próprio: fonte e protocolos do Wayland) em LICENCAS-DE-TERCEIROS.txt, que acompanha o pacote. Rodar depois de mudar dependência: python3 licencas.py"""
 import json
 import os
+import re
 import subprocess
 
 HERE = os.path.dirname(os.path.realpath(__file__))
@@ -36,6 +37,33 @@ def license_files(package):
     return texts
 
 
+# fonte que o sctk-adwaita embute para o título da janela no Wayland; o crate não traz o aviso dela
+CANTARELL = """Cantarell (Cantarell-Regular.ttf, embutida pelo sctk-adwaita, sem alteração)
+Copyright (c) 2009-2011, Understanding Limited (dave@understandinglimited.com),
+Copyright (c) 2010-2011, Jakub Steiner (jimmac@gmail.com).
+Licença: SIL Open Font License, Version 1.1 (o texto está acima, junto da Noto Sans)."""
+
+
+def protocol_notices(packages, keys):
+    """O código gerado dos XML do Wayland leva o aviso de cada protocolo, que não está no LICENSE do crate."""
+    notices = {}
+    for key in keys:
+        if not key[0].startswith('wayland-'):
+            continue
+        for root, dirs, files in os.walk(os.path.dirname(packages[key]['manifest_path'])):
+            dirs.sort()
+            for name in sorted(files):
+                if not name.endswith('.xml'):
+                    continue
+                with open(os.path.join(root, name), encoding='utf-8') as fh:
+                    found = re.search(r'<copyright>(.*?)</copyright>', fh.read(), re.DOTALL)
+                if found:
+                    text = found.group(1).replace('<![CDATA[', '').replace(']]>', '')
+                    text = '\n'.join(line.strip() for line in text.strip().splitlines())
+                    notices.setdefault(text, []).append(name)
+    return sorted(notices.items(), key=lambda item: item[1])
+
+
 def main():
     meta = json.loads(cargo('metadata', '--format-version', '1'))
     packages = {(p['name'], p['version']): p for p in meta['packages']}
@@ -55,8 +83,11 @@ def main():
     out = ['Programas e fonte de terceiros que vão dentro do instalador das traduções pt-BR.',
            'Feito também com a biblioteca padrão do Rust (MIT ou Apache-2.0, https://github.com/rust-lang/rust).',
            'Gerado por licencas.py; não editar à mão.', '', *listed, rule, font]
+    out += [rule, CANTARELL]
     for text, labels in sorted(texts.items(), key=lambda item: item[1]):
         out += [rule, 'Usado por: ' + ', '.join(labels), '', text]
+    for text, names in protocol_notices(packages, used()):
+        out += [rule, 'Protocolos do Wayland: ' + ', '.join(names), '', text]
     with open(os.path.join(HERE, 'LICENCAS-DE-TERCEIROS.txt'), 'w', encoding='utf-8', newline='\n') as fh:
         fh.write('\n'.join(out) + '\n')
     print(len(listed), 'pacotes')
