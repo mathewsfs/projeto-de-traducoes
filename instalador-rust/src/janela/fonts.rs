@@ -1,8 +1,12 @@
 //! Noto Sans embutida; letra que ela não tem vem de uma fonte do sistema, e sem nenhuma vira um quadradinho.
+//! A fonte do sistema é lida fora da linha da janela: uma grande demora e uma estragada pode nunca terminar.
 
-use std::collections::HashMap;
-use std::path::PathBuf;
+use std::collections::{HashMap, HashSet};
+use std::path::{Path, PathBuf};
 use std::rc::Rc;
+use std::sync::mpsc::{self, Receiver, Sender};
+use std::sync::Arc;
+use std::time::Duration;
 
 use fontdue::{Font, FontSettings};
 
@@ -38,12 +42,85 @@ pub struct Glyph {
     pub coverage: Vec<u8>,
 }
 
+/// Fonte maior que isto não é lida: as de ideogramas dos dois sistemas têm uns 20 MB.
+const MAX_FONT: u64 = 24 * 1024 * 1024;
+/// Quanto se espera por uma fonte antes de desistir dela.
+const MAX_WAIT: Duration = Duration::from_secs(5);
+
+/// Avisa a janela de que uma fonte pedida chegou (ou não vai chegar).
+pub type Notify = Box<dyn Fn() + Send>;
+
+/// Onde procurar e como ler as fontes do sistema.
+pub struct Fallback {
+    pub candidates: fn(char) -> Vec<PathBuf>,
+    pub load: fn(&Path) -> Option<Font>,
+    pub wait: Duration,
+}
+
+impl Default for Fallback {
+    fn default() -> Self {
+        Fallback {
+            candidates: system_candidates,
+            load: read_font,
+            wait: MAX_WAIT,
+        }
+    }
+}
+
+type Answer = (char, Option<Arc<Font>>);
+
 pub struct Fonts {
     regular: Font,
     bold: Font,
-    system: HashMap<char, Option<Rc<Font>>>,
-    loaded: HashMap<PathBuf, Option<Rc<Font>>>,
+    system: HashMap<char, Option<Arc<Font>>>,
+    pending: HashSet<char>,
+    worker: Option<(Sender<char>, Receiver<Answer>)>,
+    fallback: Option<Fallback>,
+    notify: Arc<std::sync::Mutex<Option<Notify>>>,
     cache: HashMap<(char, Face, u32), Rc<Glyph>>,
+}
+
+fn read_font(path: &Path) -> Option<Font> {
+    let meta = std::fs::metadata(path).ok()?;
+    if !meta.is_file() || meta.len() > MAX_FONT {
+        return None;
+    }
+    load(&std::fs::read(path).ok()?, 0)
+}
+
+/// Uma linha de execução só, que atende um pedido por vez. Cada arquivo é lido numa própria, com prazo:
+/// a que ficar presa é abandonada (e não se tenta o mesmo arquivo outra vez).
+fn serve(
+    fallback: Fallback,
+    requests: Receiver<char>,
+    answers: Sender<Answer>,
+    notify: Arc<std::sync::Mutex<Option<Notify>>>,
+) {
+    let mut loaded: HashMap<PathBuf, Option<Arc<Font>>> = HashMap::new();
+    for c in requests {
+        let found = (fallback.candidates)(c).into_iter().find_map(|path| {
+            loaded
+                .entry(path.clone())
+                .or_insert_with(|| {
+                    let (send, receive) = mpsc::channel();
+                    let load = fallback.load;
+                    std::thread::spawn(move || {
+                        let _ = send.send(load(&path));
+                    });
+                    receive.recv_timeout(fallback.wait).ok()?.map(Arc::new)
+                })
+                .clone()
+                .filter(|font| font.lookup_glyph_index(c) != 0)
+        });
+        if answers.send((c, found)).is_err() {
+            return;
+        }
+        if let Ok(notify) = notify.lock() {
+            if let Some(notify) = notify.as_ref() {
+                notify();
+            }
+        }
+    }
 }
 
 fn load(bytes: &[u8], index: u32) -> Option<Font> {
@@ -94,30 +171,53 @@ impl Default for Fonts {
             regular: embedded(include_bytes!("../../fontes/NotoSans-Regular.ttf").as_slice()),
             bold: embedded(include_bytes!("../../fontes/NotoSans-Bold.ttf").as_slice()),
             system: HashMap::new(),
-            loaded: HashMap::new(),
+            pending: HashSet::new(),
+            worker: None,
+            fallback: Some(Fallback::default()),
+            notify: Arc::default(),
             cache: HashMap::new(),
         }
     }
 }
 
 impl Fonts {
-    fn system_font(&mut self, c: char) -> Option<Rc<Font>> {
-        if let Some(found) = self.system.get(&c) {
-            return found.clone();
+    pub fn with_fallback(fallback: Fallback) -> Self {
+        Fonts {
+            fallback: Some(fallback),
+            ..Fonts::default()
         }
-        let loaded = &mut self.loaded;
-        let found = system_candidates(c).into_iter().find_map(|path| {
-            loaded
-                .entry(path.clone())
-                .or_insert_with(|| {
-                    let bytes = std::fs::read(&path).ok()?;
-                    load(&bytes, 0).map(Rc::new)
-                })
-                .clone()
-                .filter(|font| font.lookup_glyph_index(c) != 0)
-        });
-        self.system.insert(c, found.clone());
-        found
+    }
+
+    pub fn on_arrival(&mut self, notify: Notify) {
+        if let Ok(mut slot) = self.notify.lock() {
+            *slot = Some(notify);
+        }
+    }
+
+    /// A fonte do sistema para a letra: Err enquanto está sendo lida.
+    fn system_font(&mut self, c: char) -> Result<Option<Arc<Font>>, ()> {
+        if let Some((_, answers)) = &self.worker {
+            for (c, font) in answers.try_iter() {
+                self.pending.remove(&c);
+                self.system.insert(c, font);
+            }
+        }
+        if let Some(found) = self.system.get(&c) {
+            return Ok(found.clone());
+        }
+        if let Some(fallback) = self.fallback.take() {
+            let (request, requests) = mpsc::channel();
+            let (answer, answers) = mpsc::channel();
+            let notify = self.notify.clone();
+            std::thread::spawn(move || serve(fallback, requests, answer, notify));
+            self.worker = Some((request, answers));
+        }
+        if self.pending.insert(c) {
+            if let Some((requests, _)) = &self.worker {
+                let _ = requests.send(c);
+            }
+        }
+        Err(())
     }
 
     pub fn glyph(&mut self, c: char, face: Face, scale: f32) -> Rc<Glyph> {
@@ -133,10 +233,13 @@ impl Fonts {
         };
         let glyph = if embedded.lookup_glyph_index(c) != 0 {
             raster(embedded, c, size)
-        } else if let Some(font) = self.system_font(c) {
-            raster(&font, c, size)
         } else {
-            tofu(size)
+            match self.system_font(c) {
+                Ok(Some(font)) => raster(&font, c, size),
+                Ok(None) => tofu(size),
+                // ainda não chegou: não guardar, para trocar quando vier
+                Err(()) => return Rc::new(tofu(size)),
+            }
         };
         let glyph = Rc::new(glyph);
         self.cache.insert(key, glyph.clone());

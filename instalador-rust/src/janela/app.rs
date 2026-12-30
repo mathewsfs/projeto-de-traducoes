@@ -30,6 +30,8 @@ enum Message {
     /// A pasta escolhida; None se a pessoa desistiu ou não há diálogo.
     Folder(u32, Option<PathBuf>, bool),
     Pasted(String),
+    /// Uma fonte do sistema acabou de ser lida.
+    Font,
 }
 
 struct Surface {
@@ -315,6 +317,7 @@ impl ApplicationHandler<Message> for App {
 
     fn user_event(&mut self, events: &ActiveEventLoop, message: Message) {
         match message {
+            Message::Font => {}
             Message::Pasted(text) => self.input.paste(&mut self.model, &text),
             Message::Finished(outcome) => {
                 self.model.finish(outcome);
@@ -429,7 +432,14 @@ fn open(model: Model, opened: Rc<Cell<bool>>) -> Result<(), String> {
         opened,
         model,
         input: Input::default(),
-        fonts: Fonts::default(),
+        fonts: {
+            let mut fonts = Fonts::default();
+            let proxy = events.create_proxy();
+            fonts.on_arrival(Box::new(move || {
+                let _ = proxy.send_event(Message::Font);
+            }));
+            fonts
+        },
         proxy: events.create_proxy(),
         surface: None,
         layout: None,

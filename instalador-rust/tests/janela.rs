@@ -11,7 +11,7 @@ use comum::*;
 use traducoes_ptbr::janela::app::Writing;
 use traducoes_ptbr::janela::canvas::{Canvas, ERROR, FACE, SELECT};
 use traducoes_ptbr::janela::clipboard::{Backend, Clipboard};
-use traducoes_ptbr::janela::fonts::{Face, Fonts};
+use traducoes_ptbr::janela::fonts::{Face, Fallback, Fonts};
 use traducoes_ptbr::janela::input::{Input, Key, Request};
 use traducoes_ptbr::janela::model::{Action, Focus, Games, Model, Popup, NO_DIALOG};
 use traducoes_ptbr::janela::view::{self, Layout, Pressed, Screen};
@@ -720,4 +720,45 @@ fn a_panic_in_the_window_waits_for_the_writing() {
     });
     assert!(result.is_err());
     finished.try_recv().expect("a gravação terminou antes");
+}
+
+/// Fonte do sistema lenta, presa ou grande demais: a janela desenha o quadradinho e segue.
+#[test]
+fn a_slow_or_stuck_system_font_never_blocks_the_window() {
+    fn candidates(c: char) -> Vec<PathBuf> {
+        vec![PathBuf::from(format!("fonte-{}", u32::from(c)))]
+    }
+    fn stuck(_: &Path) -> Option<fontdue::Font> {
+        std::thread::sleep(Duration::from_secs(3600));
+        None
+    }
+    let (arrived, arrivals) = mpsc::channel();
+    let mut fonts = Fonts::with_fallback(Fallback {
+        candidates,
+        load: stuck,
+        wait: Duration::from_millis(200),
+    });
+    fonts.on_arrival(Box::new(move || {
+        let _ = arrived.send(());
+    }));
+    let started = Instant::now();
+    // duas letras que a Noto não tem
+    let width = fonts.width("\u{4e2d}\u{6587}", Face::Regular, 1.0);
+    assert!(width > 0);
+    assert!(
+        started.elapsed() < Duration::from_millis(150),
+        "esperou a fonte"
+    );
+    for _ in 0..2 {
+        arrivals
+            .recv_timeout(Duration::from_secs(5))
+            .expect("desistiu no prazo e avisou");
+    }
+    assert_eq!(fonts.width("\u{4e2d}\u{6587}", Face::Regular, 1.0), width);
+
+    // grande demais não é lida
+    let root = Scene::new(false).root;
+    let big = root.0.join("enorme.ttf");
+    fs::File::create(&big).unwrap().set_len(25 << 20).unwrap();
+    assert!((Fallback::default().load)(&big).is_none());
 }
