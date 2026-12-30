@@ -1,5 +1,6 @@
 """Autoteste do empacotar.py: python3 -I -B instalador/teste_empacotar.py"""
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
@@ -28,4 +29,8 @@ assert {line.split('==')[0] for line in pins} == {'altgraph', 'packaging', 'pefi
                                                   'pyinstaller-hooks-contrib', 'pywin32-ctypes', 'setuptools'}
 workflow = open(os.path.join(folder, '..', '.github', 'workflows', 'instalador.yml'), encoding='utf-8').read()
 assert '--require-hashes' in workflow
+# valor sem aspas com ": " torna o YAML inválido, e o GitHub recusa a esteira inteira sem rodar nada
+broken = [line.strip() for line in workflow.splitlines()
+          if re.match(r'\s*(- )?(run|name|if|shell): [^\'"|>\s].*(: |:$)', line)]
+assert not broken, broken
 print('ok: empacotar.py monta os argumentos certos e nunca leva o texto original')
