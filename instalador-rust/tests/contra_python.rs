@@ -94,6 +94,24 @@ fn python_vdf(vdf: &str) -> Value {
     python(&["vdf", vdf])
 }
 
+/// A única diferença aceita nas frases: aqui a quantidade de textos sai com ponto de milhar. Põe o ponto no
+/// que o Python disse; o resto tem de bater letra a letra.
+fn with_thousands(python: &str) -> String {
+    let mut parts = python.split("Tradução instalada: ");
+    let mut out = parts.next().unwrap_or_default().to_string();
+    for part in parts {
+        let end = part
+            .find(|c: char| !c.is_ascii_digit())
+            .unwrap_or(part.len());
+        out.push_str("Tradução instalada: ");
+        if let Ok(n) = part[..end].parse() {
+            out.push_str(&jogos::thousands(n));
+        }
+        out.push_str(&part[end..]);
+    }
+    out
+}
+
 fn inflate(data: &[u8]) -> Vec<u8> {
     let mut out = Vec::new();
     flate2::read::ZlibDecoder::new(data)
@@ -110,7 +128,10 @@ fn same_built_files() {
         let message = python(&["build", game.key, text(synthetic()), text(&out.0)]);
         let original = originals(&game);
         let (built, rust_message) = (game.build)(&original).expect(game.key);
-        assert_eq!(message, json!(rust_message));
+        assert_eq!(
+            with_thousands(message.as_str().expect("frase")),
+            rust_message
+        );
         for file in &game.files {
             let (ours, theirs) = (&built[file.name], get(&out.join(file.name)));
             assert_ne!(ours, &original[file.name], "{}: não mudou", file.name);
@@ -271,7 +292,11 @@ fn same_situations_refusals_and_lists() {
             logs.push(log);
         }
         for (number, (ours, theirs)) in logs[0].iter().zip(&logs[1]).enumerate() {
-            assert_eq!(ours, theirs, "jogo {index}, passo {number}");
+            assert_eq!(
+                ours,
+                &with_thousands(theirs),
+                "jogo {index}, passo {number}"
+            );
         }
     }
 }

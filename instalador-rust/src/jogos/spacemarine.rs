@@ -2,7 +2,7 @@
 
 use std::collections::HashMap;
 
-use super::{fonte, is_space, tlk::u32_at, tsv_lines, with_edges};
+use super::{fonte, is_space, thousands, tlk::u32_at, tsv_lines, with_edges};
 use crate::nucleo::{Files, Game, GameFile};
 
 pub const TRANSLATION: &str = include_str!("../../../spacemarine-ptbr/traducao/ptbr.tsv");
@@ -59,8 +59,9 @@ pub fn build(originals: &Files, translation: &str) -> Result<(Files, String), St
         ),
     ]);
     let message = format!(
-        "Tradução instalada: {done} de 10.293 textos em português, fonte com til.\n\
-         Dica: para ver as falas traduzidas, ligue as legendas em Opções > Áudio."
+        "Tradução instalada: {} de 10.293 textos em português, fonte com til.\n\
+         Dica: para ver as falas traduzidas, ligue as legendas em Opções > Áudio.",
+        thousands(done)
     );
     Ok((built, message))
 }

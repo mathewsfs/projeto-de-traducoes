@@ -2,7 +2,7 @@
 
 use sha2::{Digest, Sha256};
 
-use super::{tlk, tsv_lines, with_edges};
+use super::{thousands, tlk, tsv_lines, with_edges};
 use crate::nucleo::{self, Files, Game, GameFile};
 
 pub const TRANSLATION: &str = include_str!("../../../kotor1-ptbr/traducao/ptbr.tsv");
@@ -45,7 +45,10 @@ pub fn build(originals: &Files, translation: &str) -> Result<(Files, String), St
         done += 1;
     }
     let built = Files::from([("dialog.tlk".to_string(), tlk::build(lang, &rows)?)]);
-    let message = format!("Tradução instalada: {done} textos em português (dialog.tlk).");
+    let message = format!(
+        "Tradução instalada: {} textos em português (dialog.tlk).",
+        thousands(done)
+    );
     Ok((built, message))
 }
 

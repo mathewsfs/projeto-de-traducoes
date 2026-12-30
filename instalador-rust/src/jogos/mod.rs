@@ -30,6 +30,19 @@ pub(crate) fn same_content(name: &str, a: &[u8], b: &[u8]) -> bool {
             && content(a).is_some_and(|found| content(b) == Some(found))
 }
 
+/// O número como a pessoa lê, com ponto de milhar.
+pub fn thousands(n: usize) -> String {
+    let digits = n.to_string();
+    let mut out = String::new();
+    for (i, digit) in digits.chars().enumerate() {
+        if i > 0 && (digits.len() - i) % 3 == 0 {
+            out.push('.');
+        }
+        out.push(digit);
+    }
+    out
+}
+
 /// Os espaços que o `str.strip()` do Python tira: os do Rust e mais os separadores 0x1C–0x1F.
 fn is_space(c: char) -> bool {
     c.is_whitespace() || ('\u{1c}'..='\u{1f}').contains(&c)

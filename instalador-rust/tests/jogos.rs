@@ -146,3 +146,23 @@ fn tlk_with_absurd_text_total_is_refused() {
     assert!(tlk::read(&data).is_err_and(|why| why.contains("grandes demais")));
     assert!(!kotor1::accepts(&data, "qualquer"));
 }
+
+#[test]
+fn numbers_the_person_reads_have_a_thousands_separator() {
+    for (n, shown) in [
+        (0, "0"),
+        (999, "999"),
+        (1000, "1.000"),
+        (10291, "10.291"),
+        (48514, "48.514"),
+        (1234567, "1.234.567"),
+    ] {
+        assert_eq!(traducoes_ptbr::jogos::thousands(n), shown);
+    }
+    let many: Vec<_> = (0..1001).map(|_| row("Bye", b"")).collect();
+    let original = tlk::build(0, &many).unwrap();
+    let translation: String = (0..1001).map(|id| format!("{id}\tTchau\n")).collect();
+    let originals = Files::from([("dialog.tlk".to_string(), original)]);
+    let (_, message) = kotor1::build(&originals, &translation).unwrap();
+    assert!(message.contains(": 1.001 textos"), "{message}");
+}
