@@ -32,6 +32,35 @@ def key(*keys):
     sync()
 
 
+def press(code):
+    for down in (1, 0):
+        xtst.XTestFakeKeyEvent(display, code, down, 0)
+        sync()
+
+
+def dead_acute_e():
+    """Acento agudo por tecla morta e um "e". A tecla é posta no mapa por nós mesmos: o xdotool antigo (o do
+    Ubuntu 22.04) se perde ao emprestar uma tecla para um símbolo que o teclado não tem."""
+    spare = 0
+    low, high = ctypes.c_int(), ctypes.c_int()
+    x11.XDisplayKeycodes(display, ctypes.byref(low), ctypes.byref(high))
+    x11.XGetKeyboardMapping.restype = ctypes.POINTER(ctypes.c_ulong)
+    for code in range(high.value, low.value, -1):
+        per = ctypes.c_int()
+        symbols = x11.XGetKeyboardMapping(display, code, 1, ctypes.byref(per))
+        empty = not any(symbols[i] for i in range(per.value))
+        x11.XFree(symbols)
+        if empty:
+            spare = code
+            break
+    assert spare, 'não há tecla livre no mapa para a tecla morta'
+    acute = x11.XStringToKeysym(b'dead_acute')
+    x11.XChangeKeyboardMapping(display, spare, 2, (ctypes.c_ulong * 2)(acute, acute), 1)
+    sync(1)  # a janela relê o mapa
+    press(spare)
+    press(x11.XKeysymToKeycode(display, x11.XStringToKeysym(b'e')))
+
+
 def click(x, y, button=1):
     xtst.XTestFakeMotionEvent(display, -1, int(x), int(y), 0)
     sync()
@@ -89,6 +118,7 @@ def until(what, check, seconds=5):
             return
         time.sleep(0.1)
     shot('falha')
+    print('FALHOU:', what, flush=True)
     raise AssertionError(what)
 
 
@@ -103,7 +133,7 @@ try:
     original = lambda: open(text, 'rb').read() == b'ORIG ucs.pc'
     xdo('windowfocus', str(window_id()))
     time.sleep(1)
-    assert original()
+    assert original(), 'o jogo falso não começou original'
 
     key('Return')  # o foco começa em "Instalar tradução"
     until('Enter instala', translated)
@@ -138,18 +168,18 @@ try:
     click(*entry)
     key('ctrl+a')
     xdo('type', home + '/')
-    key('dead_acute', 'e')
+    dead_acute_e()
     shot('acento')
     other = os.path.join(accented, 'data/locale/english/ucs.pc')
     click(*buttons()[0])
     until('tecla morta escreve o acento', lambda: open(other, 'rb').read() == b'PTBR ucs.pc')
-    assert original()
+    assert original(), 'a pasta com acento não podia mexer na de origem'
 
     # lista de jogos pelo teclado, e Esc fecha só ela
     click(x + 300, y + 53)
     shot('lista')
     key('Escape')
-    assert window.poll() is None
+    assert window.poll() is None, 'Esc na lista fechou o programa'
 
     # caixa de texto: clique duplo, Ctrl+A e menu do botão direito
     x, y, w, h = geometry()
@@ -159,6 +189,22 @@ try:
     click(x + 300, y + 260, button=3)
     shot('menu')
     key('Escape')
+
+    # menor que o pedido (ladrilhos): não cai, e dá para usar pelo teclado
+    for width, height in ((640, 615), (100, 100), (400, 360)):
+        xdo('windowsize', str(window_id()), str(width), str(height))
+        sync(1)
+        assert window.poll() is None, f'caiu com a janela em {width}x{height}'
+    x, y, w, h = geometry()
+    before = open(other, 'rb').read()
+    for _ in range(12):  # até o foco cair num botão de instalar ou voltar, ligado
+        key('Tab')
+        key('Return')
+        time.sleep(0.5)
+        if open(other, 'rb').read() != before:
+            break
+    until('instala ou volta numa janela pequena', lambda: open(other, 'rb').read() != before)
+    shot('janela-pequena')
 
     close()
     until('fechar encerra com sucesso', lambda: window.poll() == 0)
