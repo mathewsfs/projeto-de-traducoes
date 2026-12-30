@@ -243,11 +243,30 @@ with tempfile.TemporaryDirectory(prefix='revisão ') as root:
     nucleo.uninstall(same, a, data, running=off)
     nucleo.uninstall(same, b, data, running=off)
     assert (nucleo.read(pa), nucleo.read(pb)) == (ORIG_A, ORIG_B), 'cada cópia volta ao seu original'
-    nucleo.install(same, b, data, running=off)  # pasta movida: vale a anotação por conteúdo
+    nucleo.install(same, b, data, running=off)  # pasta movida: empate, vale o primeiro original anotado (o de A)
     moved = os.path.join(root, 'B', 'movida')
     os.rename(b, moved)
     nucleo.uninstall(same, moved, data, running=off)
-    assert nucleo.read(os.path.join(moved, 'Dados', 'texto.dat')) == ORIG_B
+    assert nucleo.read(os.path.join(moved, 'Dados', 'texto.dat')) == ORIG_A
+
+    # anotação antiga (sem "pastas", com ou sem "origens"): instalar em B não muda para onde A volta
+    done = nucleo.sha(b'PTBR igual')
+    olds = ('{"texto.dat": "%s"}' % done,
+            '{"texto.dat": "%s", "origens": {"%s": "%s"}}' % (done, done, nucleo.sha(ORIG_A)))
+    for number, old in enumerate(olds):
+        for again in (False, True):  # com e sem reinstalar A depois de B
+            case = f'antiga{number}{again}'
+            a, data, pa = fresh(case + 'A', b'PTBR igual')
+            b, _, pb = fresh(case + 'B', ORIG_B)
+            os.makedirs(os.path.join(data, 'original'))
+            open(os.path.join(data, 'original', 'texto.dat'), 'wb').write(ORIG_A)
+            open(os.path.join(data, 'instalado.json'), 'w').write(old)
+            nucleo.install(same, b, data, running=off)
+            if again:
+                nucleo.install(same, a, data, running=off)
+            nucleo.uninstall(same, a, data, running=off)
+            nucleo.uninstall(same, b, data, running=off)
+            assert (nucleo.read(pa), nucleo.read(pb)) == (ORIG_A, ORIG_B), (old, again)
 
     # E6/F4: anotação válida como JSON mas com tipo errado, ou funda demais, vale como vazia
     for number, bad in enumerate(('{"texto.dat": [1]}', '{"origens": {"a": [1]}}', '{"pastas": [1]}',

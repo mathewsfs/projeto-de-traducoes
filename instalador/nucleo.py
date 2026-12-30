@@ -368,7 +368,7 @@ def install(game, game_dir, data=None, running=game_running, done=None):
         # anotado antes da troca: se ela parar no meio, o que já foi trocado continua reconhecido
         for name, content in built.items():
             state[name] = sha(content)
-            state[ORIGINS][state[name]] = origins[name]
+            state[ORIGINS].setdefault(state[name], origins[name])  # o primeiro fica: é o de quem não tem pasta anotada
             state[FOLDERS].setdefault(folder_key(game_dir), {})[state[name]] = origins[name]
         save('anotacao', os.path.join(data, 'instalado.json'), json.dumps(state, indent=1).encode())
     except OSError as exc:
