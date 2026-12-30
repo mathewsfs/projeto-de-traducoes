@@ -170,7 +170,7 @@ pub fn layout(
     let right = left + inner;
     let browse = Rect::new(right - s(125), s(107), s(125), s(34));
 
-    let status_width = inner - s(34) - if model.installed { s(CHECK) } else { 0 };
+    let status_width = inner - s(34) - if model.shows_mark() { s(CHECK) } else { 0 };
     let message: Vec<char> = model.status.message.chars().collect();
     let status_lines: Vec<String> = wrap(fonts, &message, Face::Status, scale, status_width)
         .into_iter()
@@ -669,7 +669,7 @@ pub fn draw(c: &mut Canvas, fonts: &mut Fonts, model: &Model, layout: &Layout, s
         c.frame(status.shrink(line), ERROR, ERROR);
     }
     let mut left_of_status = status.x + s(15);
-    if model.installed {
+    if model.shows_mark() {
         check_mark(c, left_of_status, status.y + s(9));
         left_of_status += s(CHECK);
     }

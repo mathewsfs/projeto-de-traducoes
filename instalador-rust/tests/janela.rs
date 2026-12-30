@@ -1020,3 +1020,76 @@ fn the_green_mark_is_drawn_only_when_installed() {
         }
     }
 }
+
+/// A loja devolve o inglês com a janela aberta: ao voltar para ela, a situação é outra.
+#[test]
+fn coming_back_to_the_window_sees_what_changed_outside() {
+    let mut scene = Scene::new(true);
+    scene.run(Action::Install);
+    let result = scene.model.content.clone();
+    scene.model.look_again();
+    scene.check();
+    assert_eq!(scene.model.content, result, "nada mudou: o resultado fica");
+    assert!(scene.model.installed);
+
+    put(&scene.file(), ORIG_A);
+    // com o diálogo de pasta aberto não se mexe
+    let ticket = scene.model.browse().unwrap();
+    scene.model.look_again();
+    assert!(scene.model.installed);
+    scene.model.dialog_answer(ticket, None, false);
+    scene.model.look_again();
+    assert_eq!(scene.model.status.message, "Jogo em inglês (original).");
+    assert_eq!(buttons(&scene.model), (true, false, false));
+}
+
+#[test]
+fn the_mark_and_the_missing_dialog_notice_do_not_mix() {
+    let mut scene = Scene::new(true);
+    scene.run(Action::Install);
+    assert!(scene.model.shows_mark());
+    let ticket = scene.model.browse().unwrap();
+    scene.model.dialog_answer(ticket, None, true);
+    assert_eq!(scene.model.status.message, NO_DIALOG);
+    assert!(!scene.model.shows_mark());
+
+    // a resposta de "outra versão" não apaga o aviso
+    let root = installed_game();
+    let dir = root.join("Jogo");
+    let mut model = Model::new(
+        versioned(" v2"),
+        Box::new(move |_| Some(dir.clone())),
+        Some(root.join("dados")),
+        Arc::new(|_| false),
+    );
+    let check = model.take_check().unwrap();
+    let ticket = model.browse().unwrap();
+    model.dialog_answer(ticket, None, true);
+    model.checked(check.run());
+    assert_eq!(model.status.message, NO_DIALOG);
+    assert!(model.enabled(Focus::Install));
+}
+
+/// Quem já usou o Procurar escolheu onde está: a resposta da conferência não puxa o foco para Instalar.
+#[test]
+fn using_browse_keeps_the_focus_from_jumping_to_install() {
+    let root = installed_game();
+    let other = installed_game();
+    // a outra pasta, com os dados dela junto
+    let dir = root.join("Jogo");
+    let mut model = Model::new(
+        versioned(" v2"),
+        Box::new(move |_| Some(dir.clone())),
+        Some(root.join("dados")),
+        Arc::new(|_| false),
+    );
+    assert_eq!(model.focus, Focus::Browse);
+    let first = model.take_check().unwrap();
+    let ticket = model.browse().unwrap();
+    model.dialog_answer(ticket, Some(other.join("Jogo")), false);
+    model.checked(first.run());
+    while let Some(check) = model.take_check() {
+        model.checked(check.run());
+    }
+    assert_eq!(model.focus, Focus::Browse);
+}

@@ -362,7 +362,12 @@ impl ApplicationHandler<Message> for App {
                 self.draw();
                 return;
             }
-            WindowEvent::Focused(active) => self.active = active,
+            WindowEvent::Focused(active) => {
+                self.active = active;
+                if active {
+                    self.model.look_again();
+                }
+            }
             WindowEvent::ModifiersChanged(modifiers) => self.modifiers = modifiers.state(),
             WindowEvent::CursorMoved { position, .. } => {
                 let Some(layout) = &self.layout else { return };

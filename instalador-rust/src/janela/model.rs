@@ -420,6 +420,23 @@ impl Model {
         self.settle_focus();
     }
 
+    /// Ao voltar para a janela: a loja pode ter mexido no jogo. Só refaz se a situação mudou, para não apagar o
+    /// texto do resultado.
+    pub fn look_again(&mut self) {
+        if self.busy || self.browsing.is_some() {
+            return;
+        }
+        let folder = self.field.folder();
+        if nucleo::status(self.current(), &folder, &self.data_dir()).code != self.status.code {
+            self.refresh(None, false);
+        }
+    }
+
+    /// O confere verde só vai na frente da frase de instalada: outro aviso no lugar dela fica sem ele.
+    pub fn shows_mark(&self) -> bool {
+        self.installed && self.status.message == "Tradução instalada."
+    }
+
     /// A conferência pedida pela última mudança, se houver: quem chama roda e devolve a [`Model::checked`].
     pub fn take_check(&mut self) -> Option<Check> {
         self.check.take()
@@ -435,12 +452,15 @@ impl Model {
                 self.installed = true;
                 self.status.can_install = false;
             }
-            Some(false) => self.status.message = OTHER_VERSION.to_string(),
-            None => {}
+            Some(false) if self.status.message != NO_DIALOG => {
+                self.status.message = OTHER_VERSION.to_string();
+            }
+            _ => {}
         }
         if self.auto_focus && self.enabled(Focus::Install) {
             self.focus = Focus::Install;
         }
+        self.auto_focus = false;
         self.settle_focus();
     }
 
@@ -475,6 +495,7 @@ impl Model {
         if !self.enabled(Focus::Browse) {
             return None;
         }
+        self.auto_focus = false;
         self.dialogs += 1;
         self.browsing = Some(self.dialogs);
         self.browsing
