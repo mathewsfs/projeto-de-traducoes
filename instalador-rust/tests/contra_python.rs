@@ -533,3 +533,19 @@ fn lost_note_with_a_translation_from_the_other() {
     put(&world.file(0), &other);
     assert!(world.act(Side::Rust, "install").get("refused").is_some());
 }
+
+/// Quem instalou pelo Python não pode ler "outra versão": o que conta é o conteúdo, não os bytes comprimidos.
+#[test]
+fn installed_by_either_is_recognised_as_this_version() {
+    for index in 0..2 {
+        for side in [Side::Python, Side::Rust] {
+            let root = Temp::new("versao ");
+            let world = World::new(index, &root.0);
+            assert!(world.act(side, "install").get("message").is_some());
+            let started = std::time::Instant::now();
+            let same = nucleo::same_version(&world.game, &world.folder, &world.data);
+            println!("jogo {index}: conferido em {:?}", started.elapsed());
+            assert_eq!(same, Some(true), "jogo {index}, instalado por {side:?}");
+        }
+    }
+}

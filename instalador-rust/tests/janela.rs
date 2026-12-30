@@ -63,6 +63,14 @@ impl Scene {
     fn run(&mut self, action: Action) {
         let job = self.model.start(action).expect("botão ligado");
         self.model.finish(job.run());
+        self.check();
+    }
+
+    /// A conferência que a janela roda fora da sua linha.
+    fn check(&mut self) {
+        while let Some(check) = self.model.take_check() {
+            self.model.checked(check.run());
+        }
     }
 
     fn layout(&mut self) -> Layout {
@@ -148,7 +156,9 @@ fn explains_installs_and_goes_back() {
     assert_eq!(scene.model.status.message, "Tradução instalada.");
     assert!(scene.model.enabled(Focus::Uninstall));
 
-    scene.run(Action::Install); // reinstalar: a cópia não é criada de novo e a anotação já existia
+    assert!(!scene.model.enabled(Focus::Install), "já instalada");
+    scene.run(Action::Uninstall);
+    scene.run(Action::Install); // instalar outra vez: a cópia não é criada de novo e a anotação já existia
     assert!(!shown(&scene.model, &copy));
     assert!(scene.model.content.contains("já estava guardada"));
     assert!(scene.model.content.contains("Atualizado: anotação"));
@@ -836,4 +846,134 @@ fn a_touchpad_pans_a_small_window_like_the_wheel() {
         .motion(&mut scene.model, &layout, &mut scene.fonts, x, y);
     scene.input.touch(&mut scene.model, &layout, -30.0);
     assert_eq!((scene.model.pan.1, scene.model.scroll), (0, 30));
+}
+
+/// Os dois jogos falsos, com a "tradução" deste programa marcada pela versão dada.
+fn versioned(version: &'static str) -> Games {
+    Arc::new(move || {
+        let mut first = game_with(&[("texto.dat", "texto.dat"), ("fonte.dat", "fonte.dat")]);
+        first.build = Box::new(move |originals| {
+            let built = replace_orig(originals)
+                .into_iter()
+                .map(|(name, mut content)| {
+                    content.extend(version.as_bytes());
+                    (name, content)
+                })
+                .collect();
+            Ok((built, "Tradução instalada: teste.".into()))
+        });
+        let mut second = game_with(&[("texto.dat", "texto.dat")]);
+        second.title = "Outro Jogo";
+        vec![first, second]
+    })
+}
+
+fn open_at(root: &Temp, version: &'static str) -> Model {
+    let dir = root.join("Jogo");
+    let mut model = Model::new(
+        versioned(version),
+        Box::new(move |game| (game.title == "Jogo de Teste").then(|| dir.clone())),
+        Some(root.join("dados")),
+        Arc::new(|_| false),
+    );
+    while let Some(check) = model.take_check() {
+        model.checked(check.run());
+    }
+    model
+}
+
+fn installed_game() -> Temp {
+    let root = Temp::new("instalado ");
+    folder(&root.0, "Jogo", ORIG_A, &["texto.dat", "fonte.dat"]);
+    let mut model = open_at(&root, " v1");
+    let job = model.start(Action::Install).expect("botão ligado");
+    model.finish(job.run());
+    root
+}
+
+/// Instalar, voltar, sinal verde.
+fn buttons(model: &Model) -> (bool, bool, bool) {
+    (
+        model.enabled(Focus::Install),
+        model.enabled(Focus::Uninstall),
+        model.installed,
+    )
+}
+
+const OTHER: &str = "A tradução instalada é de outra versão. Para trocar pela deste programa, \
+                     clique em \"Instalar tradução\".";
+
+#[test]
+fn an_installed_translation_turns_install_off_and_shows_the_mark() {
+    let root = installed_game();
+    let model = open_at(&root, " v1");
+    assert_eq!(model.status.message, "Tradução instalada.");
+    assert_eq!(buttons(&model), (false, true, true));
+    assert_ne!(model.focus, Focus::Uninstall);
+    assert_ne!(model.focus, Focus::Install);
+}
+
+#[test]
+fn a_translation_of_another_version_can_be_replaced() {
+    let root = installed_game();
+    let model = open_at(&root, " v2");
+    assert_eq!(model.status.message, OTHER);
+    assert_eq!(buttons(&model), (true, true, false));
+}
+
+#[test]
+fn a_half_installed_or_original_game_is_as_before() {
+    let root = installed_game();
+    put(&root.join("Jogo").join("fonte.dat"), ORIG_A);
+    let model = open_at(&root, " v1");
+    assert!(model.status.message.starts_with("Instalação incompleta"));
+    assert_eq!(buttons(&model), (true, true, false));
+    put(&root.join("Jogo").join("texto.dat"), ORIG_A);
+    let model = open_at(&root, " v1");
+    assert_eq!(model.status.message, "Jogo em inglês (original).");
+    assert_eq!(buttons(&model), (true, false, false));
+    assert_eq!(model.focus, Focus::Install);
+}
+
+#[test]
+fn without_the_saved_original_nothing_is_claimed() {
+    let root = installed_game();
+    fs::remove_dir_all(root.join("dados").join("original")).unwrap();
+    let model = open_at(&root, " v1");
+    assert_eq!(model.status.message, "Tradução instalada.");
+    assert_eq!(buttons(&model), (true, true, false));
+}
+
+#[test]
+fn a_disabled_button_never_keeps_or_gets_the_focus() {
+    let mut scene = Scene::new(true);
+    assert_eq!(scene.model.focus, Focus::Install);
+    let job = scene.model.start(Action::Install).unwrap();
+    scene.model.finish(job.run());
+    // enquanto confere, instalar já fica desligado e o foco saiu dele sem cair em "Voltar"
+    assert!(!scene.model.enabled(Focus::Install));
+    assert_eq!(scene.model.focus, Focus::Text);
+    scene.check();
+    assert_eq!(buttons(&scene.model), (false, true, true));
+    assert_eq!(scene.model.focus, Focus::Text);
+    assert_eq!(scene.key(Key::Enter), Request::Nothing);
+    assert_eq!(scene.key(Key::Space), Request::Nothing);
+    assert_eq!(scene.model.default_button(), None);
+
+    // voltar com o foco no botão: ele desliga, e um segundo Enter não reinstala
+    scene.model.set_focus(Focus::Uninstall);
+    scene.run(Action::Uninstall);
+    assert_eq!(scene.model.focus, Focus::Text);
+    assert_eq!(scene.key(Key::Enter), Request::Nothing);
+
+    // a resposta de uma conferência antiga não vale para o jogo de agora
+    scene.run(Action::Install);
+    scene.model.set_folder(&scene.folder());
+    let old = scene.model.take_check().expect("instalado: confere");
+    scene.model.set_focus(Focus::Install);
+    scene.model.select_game(1);
+    scene.model.checked(old.run());
+    assert!(!scene.model.installed);
+    assert!(!scene.model.enabled(Focus::Install));
+    assert_eq!(scene.model.focus, Focus::Text);
 }

@@ -248,6 +248,39 @@ impl Job {
     }
 }
 
+pub const OTHER_VERSION: &str =
+    "A tradução instalada é de outra versão. Para trocar pela deste programa, \
+                                 clique em \"Instalar tradução\".";
+
+/// A conferência de qual versão está instalada, para rodar fora da janela: monta a tradução na memória.
+pub struct Check {
+    games: Games,
+    index: usize,
+    folder: PathBuf,
+    data: Option<PathBuf>,
+    ticket: u32,
+}
+
+pub struct Checked {
+    ticket: u32,
+    same: Option<bool>,
+}
+
+impl Check {
+    pub fn run(self) -> Checked {
+        let same = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| {
+            let game = (self.games)().swap_remove(self.index);
+            let data = self.data.clone().unwrap_or_else(|| nucleo::data_dir(&game));
+            nucleo::same_version(&game, &self.folder, &data)
+        }))
+        .unwrap_or(None);
+        Checked {
+            ticket: self.ticket,
+            same,
+        }
+    }
+}
+
 pub struct Model {
     factory: Games,
     pub games: Vec<Game>,
@@ -266,6 +299,14 @@ pub struct Model {
     /// O diálogo de pasta aberto, pelo número: a resposta de um abandonado não vale mais.
     pub browsing: Option<u32>,
     dialogs: u32,
+    /// A tradução deste programa está instalada inteira: é o sinal verde, e instalar fica desligado.
+    pub installed: bool,
+    /// A conferência esperando para rodar, e o número da que ainda vale.
+    check: Option<Check>,
+    checking: Option<u32>,
+    checks: u32,
+    /// O foco ainda é o que a janela escolheu ao abrir.
+    auto_focus: bool,
     /// Deslocamento do desenho numa janela menor que ele.
     pub pan: (i32, i32),
     /// Seleção na caixa de texto: (onde começou, onde está), em caracteres do texto mostrado.
@@ -301,6 +342,11 @@ impl Model {
             busy: false,
             browsing: None,
             dialogs: 0,
+            installed: false,
+            check: None,
+            checking: None,
+            checks: 0,
+            auto_focus: false,
             pan: (0, 0),
             text_selection: (0, 0),
             scroll: 0,
@@ -313,6 +359,7 @@ impl Model {
         if model.enabled(Focus::Install) {
             model.focus = Focus::Install;
         }
+        model.auto_focus = model.checking.is_some();
         model
     }
 
@@ -330,7 +377,8 @@ impl Model {
         // com o diálogo de pasta aberto, a pasta ainda pode mudar: nada de gravar
         let free = !self.busy && self.browsing.is_none();
         match focus {
-            Focus::Install => free && self.status.can_install,
+            // enquanto confere não se sabe se há o que instalar
+            Focus::Install => free && self.status.can_install && self.checking.is_none(),
             Focus::Uninstall => free && self.status.can_uninstall,
             Focus::Browse => free,
             Focus::Combo | Focus::Entry | Focus::Text => true,
@@ -356,6 +404,52 @@ impl Model {
         self.failed = failed;
         self.text_selection = (0, 0);
         self.scroll = 0;
+        self.installed = false;
+        (self.check, self.checking) = (None, None);
+        if self.status.code == Code::Traduzido {
+            self.checks += 1;
+            self.checking = Some(self.checks);
+            self.check = Some(Check {
+                games: self.factory.clone(),
+                index: self.game,
+                folder,
+                data: self.data.clone(),
+                ticket: self.checks,
+            });
+        }
+        self.settle_focus();
+    }
+
+    /// A conferência pedida pela última mudança, se houver: quem chama roda e devolve a [`Model::checked`].
+    pub fn take_check(&mut self) -> Option<Check> {
+        self.check.take()
+    }
+
+    pub fn checked(&mut self, checked: Checked) {
+        if self.busy || self.checking != Some(checked.ticket) {
+            return;
+        }
+        self.checking = None;
+        match checked.same {
+            Some(true) => {
+                self.installed = true;
+                self.status.can_install = false;
+            }
+            Some(false) => self.status.message = OTHER_VERSION.to_string(),
+            None => {}
+        }
+        if self.auto_focus && self.enabled(Focus::Install) {
+            self.focus = Focus::Install;
+        }
+        self.settle_focus();
+    }
+
+    /// Foco em instalar ou voltar desligado vai para o texto, onde Enter e Espaço não fazem nada.
+    fn settle_focus(&mut self) {
+        let button = matches!(self.focus, Focus::Install | Focus::Uninstall);
+        if button && !self.busy && self.browsing.is_none() && !self.enabled(self.focus) {
+            self.focus = Focus::Text;
+        }
     }
 
     pub fn select_game(&mut self, index: usize) {
@@ -490,6 +584,7 @@ impl Model {
     }
 
     pub fn set_focus(&mut self, focus: Focus) {
+        self.auto_focus = false;
         if self.focus == Focus::Entry && focus != Focus::Entry {
             self.field.anchor = self.field.caret;
         }

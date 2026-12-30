@@ -21,7 +21,7 @@ use super::canvas::Canvas;
 use super::clipboard::{Clipboard, System};
 use super::fonts::Fonts;
 use super::input::{Input, Key, Request};
-use super::model::{Model, Outcome};
+use super::model::{Checked, Model, Outcome};
 use super::view::{self, Layout, Screen};
 use crate::{deteccao, icone, jogos, nucleo};
 
@@ -30,6 +30,8 @@ enum Message {
     /// A pasta escolhida; None se a pessoa desistiu ou não há diálogo.
     Folder(u32, Option<PathBuf>, bool),
     Pasted(String),
+    /// Qual versão da tradução está instalada.
+    Checked(Checked),
     /// Uma fonte do sistema acabou de ser lida.
     Font,
 }
@@ -158,6 +160,13 @@ impl App {
     /// Refaz as posições e ajusta a janela se o conteúdo mudou de tamanho.
     fn arrange(&mut self) {
         let Some(surface) = &self.surface else { return };
+        // montar a tradução leva tempo: a conferência roda fora da linha da janela
+        if let Some(check) = self.model.take_check() {
+            let proxy = self.proxy.clone();
+            std::thread::spawn(move || {
+                let _ = proxy.send_event(Message::Checked(check.run()));
+            });
+        }
         let window = surface.window.clone();
         let scale = window.scale_factor() as f32;
         let screen = window
@@ -318,6 +327,7 @@ impl ApplicationHandler<Message> for App {
     fn user_event(&mut self, events: &ActiveEventLoop, message: Message) {
         match message {
             Message::Font => {}
+            Message::Checked(checked) => self.model.checked(checked),
             Message::Pasted(text) => self.input.paste(&mut self.model, &text),
             Message::Finished(outcome) => {
                 self.model.finish(outcome);

@@ -668,6 +668,33 @@ pub fn status(game: &Game, game_dir: &Path, data: &Path) -> Status {
     answer(Code::Original, "Jogo em inglês (original).", true, false)
 }
 
+/// Com a tradução inteira no lugar: é a que este programa leva? Monta na memória a partir da cópia guardada
+/// e compara o conteúdo (o Python comprime diferente). None se não der para saber. Só lê.
+pub fn same_version(game: &Game, game_dir: &Path, data: &Path) -> Option<bool> {
+    let origins = known_origins(&load_state(game, data), game_dir);
+    let mut originals = Files::new();
+    let mut installed = Vec::new();
+    for file in &game.files {
+        let content = fs::read(find_file(game_dir, file.rel)?).ok()?;
+        let (kind, origin) = classify(game, file, &content, &origins);
+        if kind != Content::Traduzido {
+            return None;
+        }
+        originals.insert(file.name.to_string(), load_backup(file, &origin?, data)?);
+        installed.push((file.name, content));
+    }
+    let (built, _) =
+        std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| (game.build)(&originals)))
+            .ok()?
+            .ok()?;
+    for (name, content) in installed {
+        if !crate::jogos::same_content(name, &content, built.get(name)?) {
+            return Some(false);
+        }
+    }
+    Some(true)
+}
+
 /// O que a instalação vai fazer, para a pessoa ler antes de clicar.
 pub fn describe(game: &Game, game_dir: &Path, data: &Path) -> String {
     let valid = !game_dir.as_os_str().is_empty() && missing(game, game_dir).is_none();
