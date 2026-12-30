@@ -1,0 +1,429 @@
+//! A ligação com o sistema de janelas: winit, softbuffer, área de transferência e o diálogo de pasta.
+
+use std::future::Future;
+use std::num::NonZeroU32;
+use std::path::PathBuf;
+use std::pin::pin;
+use std::rc::Rc;
+use std::sync::Arc;
+use std::task::{Context, Poll, Wake, Waker};
+
+use winit::application::ApplicationHandler;
+use winit::dpi::PhysicalSize;
+use winit::event::{ElementState, MouseButton, MouseScrollDelta, WindowEvent};
+use winit::event_loop::{ActiveEventLoop, EventLoop, EventLoopProxy};
+use winit::keyboard::{Key as Physical, ModifiersState, NamedKey};
+use winit::window::{CursorIcon, Icon, Window, WindowId};
+
+use super::canvas::Canvas;
+use super::fonts::Fonts;
+use super::input::{Input, Key, Request};
+use super::model::{Model, Outcome};
+use super::view::{self, Layout, Screen};
+use crate::{deteccao, icone, jogos, nucleo};
+
+enum Message {
+    Finished(Outcome),
+    /// A pasta escolhida; None se a pessoa desistiu ou não há diálogo.
+    Folder(Option<PathBuf>, bool),
+}
+
+struct Surface {
+    window: Rc<Window>,
+    surface: softbuffer::Surface<Rc<Window>, Rc<Window>>,
+}
+
+struct App {
+    model: Model,
+    input: Input,
+    fonts: Fonts,
+    proxy: EventLoopProxy<Message>,
+    surface: Option<Surface>,
+    layout: Option<Layout>,
+    clipboard: Option<arboard::Clipboard>,
+    modifiers: ModifiersState,
+    active: bool,
+    browsing: bool,
+    closing: bool,
+    /// O tamanho natural pedido por último: só se pede de novo quando o conteúdo muda.
+    asked: (i32, i32),
+}
+
+struct Unpark(std::thread::Thread);
+
+impl Wake for Unpark {
+    fn wake(self: Arc<Self>) {
+        self.0.unpark();
+    }
+}
+
+/// Espera o diálogo de pasta fora da linha de execução da janela.
+fn block_on<F: Future>(future: F) -> F::Output {
+    let waker = Waker::from(Arc::new(Unpark(std::thread::current())));
+    let mut context = Context::from_waker(&waker);
+    let mut future = pin!(future);
+    loop {
+        match future.as_mut().poll(&mut context) {
+            Poll::Ready(value) => return value,
+            Poll::Pending => std::thread::park(),
+        }
+    }
+}
+
+/// Sem zenity, um diálogo que volta na hora é o de quem não tem portal.
+fn has_zenity() -> bool {
+    std::env::var_os("PATH")
+        .is_some_and(|paths| std::env::split_paths(&paths).any(|dir| dir.join("zenity").is_file()))
+}
+
+impl App {
+    fn browse(&mut self) {
+        let Some(surface) = &self.surface else { return };
+        if self.browsing || self.model.busy {
+            return;
+        }
+        self.browsing = true;
+        let mut dialog = rfd::AsyncFileDialog::new()
+            .set_title(format!("Pasta do {}", self.model.current().title))
+            .set_parent(&*surface.window);
+        let folder = self.model.field.folder();
+        if folder.is_dir() {
+            dialog = dialog.set_directory(folder);
+        }
+        let future = dialog.pick_folder();
+        let proxy = self.proxy.clone();
+        std::thread::spawn(move || {
+            let started = std::time::Instant::now();
+            let chosen = block_on(future).map(|handle| handle.path().to_path_buf());
+            let missing = chosen.is_none()
+                && cfg!(target_os = "linux")
+                && started.elapsed().as_millis() < 700
+                && !has_zenity();
+            let _ = proxy.send_event(Message::Folder(chosen, missing));
+        });
+    }
+
+    fn request(&mut self, request: Request) {
+        match request {
+            Request::Nothing => {}
+            Request::Browse => self.browse(),
+            Request::Start(action) => {
+                if let Some(job) = self.model.start(action) {
+                    let proxy = self.proxy.clone();
+                    std::thread::spawn(move || {
+                        let _ = proxy.send_event(Message::Finished(job.run()));
+                    });
+                }
+            }
+            Request::Copy(text) => {
+                if let Some(clipboard) = self.clipboard() {
+                    let _ = clipboard.set_text(text);
+                }
+            }
+            Request::Paste => {
+                let text = self.clipboard().and_then(|c| c.get_text().ok());
+                if let Some(text) = text {
+                    self.input.paste(&mut self.model, &text);
+                }
+            }
+        }
+    }
+
+    /// Aberta uma vez e guardada: no Linux o que foi copiado vale enquanto ela existir.
+    fn clipboard(&mut self) -> Option<&mut arboard::Clipboard> {
+        if self.clipboard.is_none() {
+            self.clipboard = arboard::Clipboard::new().ok();
+        }
+        self.clipboard.as_mut()
+    }
+
+    /// Refaz as posições e ajusta a janela se o conteúdo mudou de tamanho.
+    fn arrange(&mut self) {
+        let Some(surface) = &self.surface else { return };
+        let window = surface.window.clone();
+        let scale = window.scale_factor() as f32;
+        let screen = window
+            .current_monitor()
+            .map_or(i32::MAX / 2, |m| m.size().height as i32);
+        let natural = view::layout(&self.model, &mut self.fonts, scale, None, screen);
+        let natural = (natural.width, natural.height);
+        let size = window.inner_size();
+        let mut size = (size.width as i32, size.height as i32);
+        if natural != self.asked {
+            self.asked = natural;
+            let wanted = PhysicalSize::new(natural.0 as u32, natural.1 as u32);
+            window.set_min_inner_size(Some(wanted));
+            if let Some(now) = window.request_inner_size(wanted) {
+                size = (now.width as i32, now.height as i32);
+            }
+        }
+        // a caixa acompanha a janela; menor que o mínimo (tela cheia de ladrilhos) corta embaixo
+        let size = (size.0.max(natural.0), size.1.max(natural.1));
+        let layout = view::layout(&self.model, &mut self.fonts, scale, Some(size), screen);
+        self.model.scroll = self.model.scroll.clamp(0, layout.scroll_max);
+        self.layout = Some(layout);
+        window.set_cursor(if self.model.busy {
+            CursorIcon::Wait
+        } else {
+            CursorIcon::Default
+        });
+        window.request_redraw();
+    }
+
+    fn draw(&mut self) {
+        let (Some(surface), Some(layout)) = (&mut self.surface, &self.layout) else {
+            return;
+        };
+        let size = surface.window.inner_size();
+        let (Some(width), Some(height)) =
+            (NonZeroU32::new(size.width), NonZeroU32::new(size.height))
+        else {
+            return;
+        };
+        if surface.surface.resize(width, height).is_err() {
+            return;
+        }
+        let Ok(mut buffer) = surface.surface.buffer_mut() else {
+            return;
+        };
+        let screen = Screen {
+            active: self.active,
+            pressed: self.input.pressed(layout),
+        };
+        let (w, h) = (size.width as i32, size.height as i32);
+        let mut canvas = Canvas::new(&mut buffer, w, h, layout.scale);
+        canvas.fill(super::canvas::Rect::new(0, 0, w, h), super::canvas::FACE);
+        view::draw(&mut canvas, &mut self.fonts, &self.model, layout, &screen);
+        let _ = buffer.present();
+    }
+
+    fn key(&mut self, event: &winit::event::KeyEvent) {
+        let Some(layout) = &self.layout else { return };
+        let (shift, ctrl) = (self.modifiers.shift_key(), self.modifiers.control_key());
+        let key = match &event.logical_key {
+            Physical::Named(named) => match named {
+                NamedKey::Tab => Key::Tab,
+                NamedKey::Enter => Key::Enter,
+                NamedKey::Space => Key::Space,
+                NamedKey::Escape => Key::Escape,
+                NamedKey::ContextMenu => Key::Menu,
+                NamedKey::ArrowUp => Key::Up,
+                NamedKey::ArrowDown => Key::Down,
+                NamedKey::ArrowLeft => Key::Left,
+                NamedKey::ArrowRight => Key::Right,
+                NamedKey::Home => Key::Home,
+                NamedKey::End => Key::End,
+                NamedKey::PageUp => Key::PageUp,
+                NamedKey::PageDown => Key::PageDown,
+                NamedKey::Backspace => Key::Backspace,
+                NamedKey::Delete => Key::Delete,
+                _ => return,
+            },
+            // AltGr chega como Ctrl+Alt: o que ele digita é texto
+            Physical::Character(c) if ctrl && !self.modifiers.alt_key() => {
+                Key::Ctrl(c.chars().next().unwrap_or_default().to_ascii_lowercase())
+            }
+            _ => match &event.text {
+                Some(text) => Key::Text(text.to_string()),
+                None => return,
+            },
+        };
+        let request = self.input.key(&mut self.model, layout, key, shift, ctrl);
+        self.request(request);
+    }
+}
+
+impl ApplicationHandler<Message> for App {
+    fn resumed(&mut self, events: &ActiveEventLoop) {
+        if self.surface.is_some() {
+            return;
+        }
+        let scale = events
+            .primary_monitor()
+            .or_else(|| events.available_monitors().next())
+            .map_or(1.0, |m| m.scale_factor() as f32);
+        let natural = view::layout(&self.model, &mut self.fonts, scale, None, i32::MAX / 2);
+        let icon = Icon::from_rgba(icone::rgba(32), 32, 32).ok();
+        let attributes = Window::default_attributes()
+            .with_title(format!("Traduções pt-BR {}", super::VERSION))
+            .with_inner_size(PhysicalSize::new(
+                natural.width as u32,
+                natural.height as u32,
+            ))
+            .with_window_icon(icon)
+            .with_visible(false);
+        // Wayland usa isto para achar o ícone e o nome no painel
+        #[cfg(target_os = "linux")]
+        let attributes = winit::platform::wayland::WindowAttributesExtWayland::with_name(
+            attributes,
+            "traducoes-ptbr",
+            "traducoes-ptbr",
+        );
+        let window = Rc::new(
+            events
+                .create_window(attributes)
+                .expect("não consegui criar a janela"),
+        );
+        let context =
+            softbuffer::Context::new(window.clone()).expect("não consegui desenhar na tela");
+        let surface = softbuffer::Surface::new(&context, window.clone())
+            .expect("não consegui desenhar na tela");
+        // centralizada; em tela baixa encosta no alto, para os botões não caírem para fora
+        if let Some(monitor) = window.current_monitor() {
+            let (screen, size) = (monitor.size(), window.outer_size());
+            let top = if (screen.height as f32) < 1000.0 * window.scale_factor() as f32 {
+                0
+            } else {
+                screen.height / 10
+            };
+            let left = screen.width.saturating_sub(size.width) / 2;
+            window.set_outer_position(winit::dpi::PhysicalPosition::new(
+                monitor.position().x + left as i32,
+                monitor.position().y + top as i32,
+            ));
+        }
+        window.set_visible(true);
+        self.surface = Some(Surface { window, surface });
+        self.arrange();
+    }
+
+    fn user_event(&mut self, events: &ActiveEventLoop, message: Message) {
+        match message {
+            Message::Finished(outcome) => {
+                self.model.finish(outcome);
+                if self.closing {
+                    events.exit();
+                }
+            }
+            Message::Folder(chosen, missing) => {
+                self.browsing = false;
+                if let Some(folder) = chosen {
+                    self.model.set_folder(&folder);
+                } else if missing {
+                    self.model.no_dialog();
+                }
+            }
+        }
+        self.arrange();
+    }
+
+    fn window_event(&mut self, events: &ActiveEventLoop, _: WindowId, event: WindowEvent) {
+        match event {
+            WindowEvent::CloseRequested => {
+                // no meio da gravação, fecha depois de terminar
+                if self.model.busy {
+                    self.closing = true;
+                } else {
+                    events.exit();
+                }
+                return;
+            }
+            WindowEvent::RedrawRequested => {
+                self.draw();
+                return;
+            }
+            WindowEvent::Focused(active) => self.active = active,
+            WindowEvent::ModifiersChanged(modifiers) => self.modifiers = modifiers.state(),
+            WindowEvent::CursorMoved { position, .. } => {
+                let Some(layout) = &self.layout else { return };
+                let (x, y) = (position.x as i32, position.y as i32);
+                self.input
+                    .motion(&mut self.model, layout, &mut self.fonts, x, y);
+                if let Some(surface) = &self.surface {
+                    let over_text = layout.entry.contains(x, y) || layout.text.contains(x, y);
+                    surface.window.set_cursor(match () {
+                        () if self.model.busy => CursorIcon::Wait,
+                        () if over_text && self.model.popup.is_none() => CursorIcon::Text,
+                        () => CursorIcon::Default,
+                    });
+                    surface.window.request_redraw();
+                }
+                // arrastar pode ter mudado a rolagem; as posições continuam as mesmas
+                return;
+            }
+            WindowEvent::MouseWheel { delta, .. } => {
+                let Some(layout) = &self.layout else { return };
+                match delta {
+                    MouseScrollDelta::LineDelta(_, lines) => {
+                        self.input.wheel(&mut self.model, layout, lines)
+                    }
+                    MouseScrollDelta::PixelDelta(pixels) => {
+                        self.input
+                            .scroll_by(&mut self.model, layout, -pixels.y as f32)
+                    }
+                }
+            }
+            WindowEvent::MouseInput { state, button, .. } => {
+                let Some(layout) = &self.layout else { return };
+                let request = match (button, state) {
+                    (MouseButton::Left, ElementState::Pressed) => {
+                        self.input.press(&mut self.model, layout, &mut self.fonts)
+                    }
+                    (MouseButton::Left, ElementState::Released) => {
+                        self.input.release(&self.model, layout)
+                    }
+                    (MouseButton::Right, ElementState::Pressed) => {
+                        self.input.right_click(&mut self.model, layout);
+                        Request::Nothing
+                    }
+                    _ => Request::Nothing,
+                };
+                self.request(request);
+            }
+            WindowEvent::KeyboardInput { event, .. } if event.state == ElementState::Pressed => {
+                self.key(&event)
+            }
+            WindowEvent::Resized(_) | WindowEvent::ScaleFactorChanged { .. } => {}
+            _ => return,
+        }
+        self.arrange();
+    }
+}
+
+/// O modelo com os jogos de verdade.
+pub fn real_model() -> Model {
+    Model::new(
+        Arc::new(|| jogos::all().into_iter().collect()),
+        Box::new(|game| deteccao::find(game, &deteccao::steam_roots())),
+        None,
+        Arc::new(nucleo::game_running),
+    )
+}
+
+fn open(model: Model) -> Result<(), String> {
+    let events = EventLoop::<Message>::with_user_event()
+        .build()
+        .map_err(|error| error.to_string())?;
+    let mut app = App {
+        model,
+        input: Input::default(),
+        fonts: Fonts::default(),
+        proxy: events.create_proxy(),
+        surface: None,
+        layout: None,
+        clipboard: None,
+        modifiers: ModifiersState::empty(),
+        active: false,
+        browsing: false,
+        closing: false,
+        asked: (0, 0),
+    };
+    events.run_app(&mut app).map_err(|error| error.to_string())
+}
+
+/// Abre a janela e só volta quando ela fechar. Sem tela ou sem as bibliotecas do sistema, devolve a mensagem.
+pub fn run(model: Model) -> Result<(), String> {
+    let detail = match std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| open(model))) {
+        Ok(Ok(())) => return Ok(()),
+        Ok(Err(error)) => error,
+        Err(panic) => panic
+            .downcast_ref::<&str>()
+            .map(|text| text.to_string())
+            .or_else(|| panic.downcast_ref::<String>().cloned())
+            .unwrap_or_default(),
+    };
+    Err(format!(
+        "Não consegui abrir a janela. Este programa precisa de uma sessão gráfica (Wayland ou X11) com \
+         libwayland-client ou libX11, e libxkbcommon.\nDetalhe: {detail}"
+    ))
+}

@@ -27,22 +27,83 @@ fn no_network_in_the_code_or_dependencies() {
             assert!(!text.contains(word), "{path} usa {word}");
         }
     }
-    let lock = fs::read_to_string(root.join("Cargo.lock")).unwrap();
-    for name in [
-        "reqwest",
-        "hyper",
-        "ureq",
-        "curl",
-        "tokio",
-        "mio",
-        "socket2",
-        "rustls",
-        "openssl",
-        "webbrowser",
-    ] {
+    // o que entra de fato nos dois executáveis (o Cargo.lock também lista o que só outros sistemas usariam)
+    for target in ["x86_64-unknown-linux-gnu", "x86_64-pc-windows-msvc"] {
+        let out = std::process::Command::new(env!("CARGO"))
+            .args([
+                "tree",
+                "--offline",
+                "--locked",
+                "-e",
+                "normal,build",
+                "--prefix",
+                "none",
+            ])
+            .args(["--target", target])
+            .current_dir(root)
+            .output()
+            .expect("cargo tree");
         assert!(
-            !lock.contains(&format!("name = \"{name}\"")),
-            "dependência de rede: {name}"
+            out.status.success(),
+            "{}",
+            String::from_utf8_lossy(&out.stderr)
         );
+        let tree = String::from_utf8_lossy(&out.stdout);
+        assert!(
+            tree.lines().any(|line| line.starts_with("winit ")),
+            "{target}: árvore vazia?"
+        );
+        for name in [
+            "reqwest",
+            "hyper",
+            "ureq",
+            "curl",
+            "tokio",
+            "mio",
+            "socket2",
+            "rustls",
+            "openssl",
+            "webbrowser",
+        ] {
+            assert!(
+                !tree
+                    .lines()
+                    .any(|line| line.split(' ').next() == Some(name)),
+                "{target}: dependência de rede: {name}"
+            );
+        }
+    }
+}
+
+/// As licenças que acompanham o programa listam tudo o que o Cargo.lock compila para dentro dele.
+#[test]
+fn third_party_licenses_are_up_to_date() {
+    let root = Path::new(env!("CARGO_MANIFEST_DIR"));
+    let listed = fs::read_to_string(root.join("LICENCAS-DE-TERCEIROS.txt")).unwrap();
+    for target in ["x86_64-unknown-linux-gnu", "x86_64-pc-windows-msvc"] {
+        let out = std::process::Command::new(env!("CARGO"))
+            .args([
+                "tree",
+                "--offline",
+                "--locked",
+                "-e",
+                "normal",
+                "--prefix",
+                "none",
+            ])
+            .args(["--target", target])
+            .current_dir(root)
+            .output()
+            .expect("cargo tree");
+        for line in String::from_utf8_lossy(&out.stdout).lines() {
+            let mut words = line.split(' ');
+            let (Some(name), Some(version)) = (words.next(), words.next()) else {
+                continue;
+            };
+            if name != "traducoes-ptbr" {
+                let label = format!("{name} {} (", version.trim_start_matches('v'));
+                assert!(listed.contains(&label), "{label}: rode licencas.py");
+            }
+        }
     }
 }
