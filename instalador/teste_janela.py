@@ -29,6 +29,7 @@ with tempfile.TemporaryDirectory(prefix='jogo çã ') as tmp:
 
     w = janela.Window(root, [g], find=lambda game: None, data=data, running=off)
     assert 'Escolha a pasta' in w.status_var.get()
+    assert w.signature.cget('text') == 'Um projeto by Fluxora'
     assert w.install_btn.instate(['disabled']) and w.uninstall_btn.instate(['disabled'])
 
     w.folder_var.set(tmp)  # pasta errada: a de cima

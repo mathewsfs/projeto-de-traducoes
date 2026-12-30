@@ -139,13 +139,19 @@ class Window:
         frame.rowconfigure(5, weight=1)
         ttk.Separator(frame).grid(row=6, column=0, columnspan=2, sticky='ew', pady=(wide, px(root, 10)))
         buttons = ttk.Frame(frame)
-        buttons.grid(row=7, column=0, columnspan=2, sticky='e')
+        buttons.grid(row=7, column=0, columnspan=2, sticky='ew')
+        buttons.columnconfigure(0, weight=1)  # assinatura à esquerda, botões à direita
+        small = tkinter.font.nametofont('TkDefaultFont').copy()
+        small.configure(size=9)
+        self.signature = ttk.Label(buttons, text='Um projeto by Fluxora', font=small, foreground=PATH_INK)
+        self.signature.font = small  # sem a referência o Tk apaga a fonte
+        self.signature.grid(row=0, column=0, sticky='w', padx=(0, wide))
         self.install_btn = ttk.Button(buttons, text='Instalar tradução', command=lambda: self.act(nucleo.install),
                                       width=-18)
         self.uninstall_btn = ttk.Button(buttons, text='Voltar ao original', command=lambda: self.act(nucleo.uninstall),
                                         width=-18)
-        self.install_btn.grid(row=0, column=0, padx=(0, gap))
-        self.uninstall_btn.grid(row=0, column=1)
+        self.install_btn.grid(row=0, column=1, padx=(0, gap))
+        self.uninstall_btn.grid(row=0, column=2)
         for button in (self.browse_btn, self.install_btn, self.uninstall_btn):
             button.bind('<Return>', lambda e: e.widget.invoke())
             button.bind('<KP_Enter>', lambda e: e.widget.invoke())
