@@ -51,6 +51,7 @@ enum Drag {
 #[derive(Default)]
 pub struct Input {
     drag: Option<Drag>,
+    /// Onde o ponteiro está na janela; no desenho soma-se o deslocamento, que muda sem o mouse se mexer.
     mouse: (i32, i32),
     last_click: Option<(Instant, i32, i32)>,
 }
@@ -67,8 +68,8 @@ fn action_of(focus: Focus) -> Action {
 
 impl Input {
     /// O botão afundado agora.
-    pub fn pressed(&self, layout: &Layout) -> Pressed {
-        let (x, y) = self.mouse;
+    pub fn pressed(&self, model: &Model, layout: &Layout) -> Pressed {
+        let (x, y) = self.at(model);
         match self.drag {
             Some(Drag::Button(focus, pressed)) => {
                 let rect = match focus {
@@ -87,6 +88,11 @@ impl Input {
         }
     }
 
+    /// O ponto do desenho sob o ponteiro.
+    pub fn at(&self, model: &Model) -> (i32, i32) {
+        (self.mouse.0 + model.pan.0, self.mouse.1 + model.pan.1)
+    }
+
     pub fn scroll_by(&self, model: &mut Model, layout: &Layout, pixels: f32) {
         model.scroll = (model.scroll + pixels.round() as i32).clamp(0, layout.scroll_max);
     }
@@ -94,7 +100,8 @@ impl Input {
     /// Roda do mouse: linhas (positivo: para cima).
     pub fn wheel(&self, model: &mut Model, layout: &Layout, lines: f32) {
         let by = -lines * 2.0 * LINE * layout.scale;
-        let over_text = layout.scroll_max > 0 && layout.text.contains(self.mouse.0, self.mouse.1);
+        let (x, y) = self.at(model);
+        let over_text = layout.scroll_max > 0 && layout.text.contains(x, y);
         if !over_text && layout.pan_max().1 > 0 {
             model.pan = layout.clamp_pan((model.pan.0, model.pan.1 + by.round() as i32));
         } else {
@@ -354,7 +361,7 @@ impl Input {
     }
 
     pub fn right_click(&mut self, model: &mut Model, layout: &Layout) {
-        let (x, y) = self.mouse;
+        let (x, y) = self.at(model);
         model.popup = None;
         if layout.entry.contains(x, y) {
             Self::open_menu(model, Focus::Entry, x, y);
@@ -364,7 +371,7 @@ impl Input {
     }
 
     pub fn press(&mut self, model: &mut Model, layout: &Layout, fonts: &mut Fonts) -> Request {
-        let (x, y) = self.mouse;
+        let (x, y) = self.at(model);
         let double = self.last_click.take().is_some_and(|(when, lx, ly)| {
             when.elapsed() < Duration::from_millis(400) && (x - lx).abs() < 5 && (y - ly).abs() < 5
         });
@@ -443,7 +450,7 @@ impl Input {
     }
 
     pub fn release(&mut self, model: &Model, layout: &Layout) -> Request {
-        let inside = self.pressed(layout) != Pressed::Nothing;
+        let inside = self.pressed(model, layout) != Pressed::Nothing;
         match self.drag.take() {
             Some(Drag::Button(focus, _)) if inside && model.enabled(focus) => match focus {
                 Focus::Browse => Request::Browse,
@@ -462,6 +469,7 @@ impl Input {
         y: i32,
     ) {
         self.mouse = (x, y);
+        let (x, y) = self.at(model);
         if model.popup.is_some() {
             let items = layout.popup_items(model, fonts).1;
             if let Some(i) = items.iter().position(|(_, rect)| rect.contains(x, y)) {

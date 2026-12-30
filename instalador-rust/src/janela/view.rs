@@ -8,6 +8,8 @@ use super::model::{Focus, MenuItem, Model, Popup};
 pub const WIDTH: i32 = 729;
 /// Abaixo disto o desenho não encolhe mais: a janela passa a mostrar uma parte dele e rolar.
 const MIN_WIDTH: i32 = 330;
+/// O sistema pode dar a janela um ou dois pixels mais baixa que o pedido (escala fracionada).
+const SLACK: i32 = 2;
 /// Abaixo disto a assinatura não cabe ao lado dos botões e desce para baixo deles.
 const NARROW: i32 = 510;
 const LINE: i32 = 19; // altura de uma linha de texto
@@ -184,7 +186,7 @@ pub fn layout(
     let padding = (s(12), s(10)); // horizontal (realce e margem) e vertical
     let others = frame_top + s(14 + 2 + 10 + 34 + 14) + footer + 2 * border + 2 * padding.1;
     // três linhas de texto, no mínimo
-    let size_height = size.map(|size| size.1.max(others + 3 * s(LINE)));
+    let size_height = size.map(|size| size.1.max(others + 3 * s(LINE) - SLACK));
     let room = screen - s(80) - others;
     let lines_for = |content_height: i32| (content_height + s(LINE) - 1) / s(LINE);
 
@@ -193,7 +195,7 @@ pub fn layout(
         let usable = text_width - 2 * padding.0 - if bar { s(16) } else { 0 };
         let (lines, height) = text_lines(fonts, &model.content, model.failed, scale, usable);
         let visible = match size_height {
-            Some(h) => (h - others) / s(LINE),
+            Some(h) => (h + SLACK - others) / s(LINE),
             None => lines_for(height).min(room / s(LINE)),
         };
         if bar || lines_for(height) <= visible.max(3) {
@@ -207,7 +209,12 @@ pub fn layout(
     let text_height = height - (others - 2 * padding.1);
     let frame = Rect::new(left, frame_top, inner, text_height + 2 * border);
     let mut text = frame.shrink(border);
-    let scroll_max = (content_height - (text.h - 2 * padding.1)).max(0);
+    // sem barra não há o que rolar, mesmo que falte a folga
+    let scroll_max = if bar {
+        (content_height - (text.h - 2 * padding.1)).max(0)
+    } else {
+        0
+    };
     let scrollbar = bar.then(|| {
         text.w -= s(16);
         let side = s(16);

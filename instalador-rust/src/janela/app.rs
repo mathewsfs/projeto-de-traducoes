@@ -206,7 +206,7 @@ impl App {
         };
         let screen = Screen {
             active: self.active,
-            pressed: self.input.pressed(layout),
+            pressed: self.input.pressed(&self.model, layout),
         };
         let (w, h) = (size.width as i32, size.height as i32);
         let mut canvas = Canvas::new(&mut buffer, w, h, layout.scale);
@@ -356,12 +356,14 @@ impl ApplicationHandler<Message> for App {
             WindowEvent::ModifiersChanged(modifiers) => self.modifiers = modifiers.state(),
             WindowEvent::CursorMoved { position, .. } => {
                 let Some(layout) = &self.layout else { return };
-                let (x, y) = (
-                    position.x as i32 + self.model.pan.0,
-                    position.y as i32 + self.model.pan.1,
+                self.input.motion(
+                    &mut self.model,
+                    layout,
+                    &mut self.fonts,
+                    position.x as i32,
+                    position.y as i32,
                 );
-                self.input
-                    .motion(&mut self.model, layout, &mut self.fonts, x, y);
+                let (x, y) = self.input.at(&self.model);
                 if let Some(surface) = &self.surface {
                     let over_text = layout.entry.contains(x, y) || layout.text.contains(x, y);
                     surface.window.set_cursor(match () {

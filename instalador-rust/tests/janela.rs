@@ -335,11 +335,11 @@ fn mouse_clicks_double_click_menu_and_text_copy() {
     scene
         .input
         .press(&mut scene.model, &layout, &mut scene.fonts);
-    assert_eq!(scene.input.pressed(&layout), Pressed::Browse);
+    assert_eq!(scene.input.pressed(&scene.model, &layout), Pressed::Browse);
     scene
         .input
         .motion(&mut scene.model, &layout, &mut scene.fonts, 5, 5);
-    assert_eq!(scene.input.pressed(&layout), Pressed::Nothing);
+    assert_eq!(scene.input.pressed(&scene.model, &layout), Pressed::Nothing);
     assert_eq!(scene.input.release(&scene.model, &layout), Request::Nothing);
 
     // lista aberta pelo mouse
@@ -761,4 +761,56 @@ fn a_slow_or_stuck_system_font_never_blocks_the_window() {
     let big = root.0.join("enorme.ttf");
     fs::File::create(&big).unwrap().set_len(25 << 20).unwrap();
     assert!((Fallback::default().load)(&big).is_none());
+}
+
+/// Rolar sem mover o mouse muda o que está debaixo do ponteiro: vale o que se vê.
+#[test]
+fn a_click_after_panning_hits_what_is_under_the_pointer_now() {
+    let mut scene = Scene::new(true);
+    let layout = view::layout(&scene.model, &mut scene.fonts, 1.0, Some((640, 300)), 1400);
+    scene.model.pan = layout.clamp_pan((0, i32::MAX));
+    let button = layout.install;
+    let (x, y) = (
+        button.x + 5 - scene.model.pan.0,
+        button.y + 5 - scene.model.pan.1,
+    );
+    scene
+        .input
+        .motion(&mut scene.model, &layout, &mut scene.fonts, x, y);
+    scene
+        .input
+        .press(&mut scene.model, &layout, &mut scene.fonts);
+    assert_eq!(scene.input.pressed(&scene.model, &layout), Pressed::Install);
+    assert_eq!(
+        scene.input.release(&scene.model, &layout),
+        Request::Start(Action::Install)
+    );
+    // a roda leva o botão para longe; o clique no mesmo lugar não instala mais
+    scene.input.wheel(&mut scene.model, &layout, 100.0);
+    assert_eq!(scene.model.pan.1, 0);
+    scene
+        .input
+        .press(&mut scene.model, &layout, &mut scene.fonts);
+    assert_eq!(scene.input.release(&scene.model, &layout), Request::Nothing);
+}
+
+#[test]
+fn a_window_a_pixel_short_gets_no_scrollbar() {
+    let mut scene = Scene::new(true);
+    for scale in [1.0, 1.25, 1.5, 1.75, 2.0] {
+        for extra in 0..24 {
+            // alturas de conteúdo variadas, para pegar as que enchem a última linha
+            scene.model.content = format!("Título:{}", "\nlinha".repeat(extra));
+            let natural = view::layout(&scene.model, &mut scene.fonts, scale, None, 4000);
+            for short in [1, 2] {
+                let size = Some((natural.width, natural.height - short));
+                let layout = view::layout(&scene.model, &mut scene.fonts, scale, size, 4000);
+                assert!(
+                    layout.scrollbar.is_none() && layout.scroll_max == 0,
+                    "{scale} {extra} {short}"
+                );
+                assert_eq!(layout.pan_max(), (0, 0));
+            }
+        }
+    }
 }
