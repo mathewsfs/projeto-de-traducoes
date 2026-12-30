@@ -11,7 +11,7 @@ def main(dirs):
     failed = []
     for path in sorted(p for d in dirs for p in glob.glob(os.path.join(ROOT, d, 'teste_*.py'))):
         print(f'== {os.path.relpath(path, ROOT)}', flush=True)
-        if subprocess.run([sys.executable, '-I', '-B', path]).returncode:
+        if subprocess.run([sys.executable, '-I', '-B', '-X', 'utf8', path]).returncode:
             failed.append(os.path.basename(path))
     if failed:
         sys.exit('FALHOU: ' + ', '.join(failed))

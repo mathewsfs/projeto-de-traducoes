@@ -11,7 +11,8 @@ def self_test(log=None):
         import tempfile
         import tkinter
 
-        from instalador import nucleo  # antes dos três abaixo: é o pacote que põe as pastas ferramentas/ no sys.path
+        # antes de fonte/smfont/tlk: é o pacote que põe as pastas ferramentas/ no sys.path
+        from instalador import janela, nucleo  # noqa: F401  (a janela tem que estar no pacote)
         from instalador.jogos import kotor1, spacemarine
         import fonte  # noqa: F401  (traz o Pillow)
         import smfont  # noqa: F401
