@@ -1,10 +1,9 @@
 name: instalador
 
-# Monta o programa com janela para Windows e Linux, testa e passa o .exe pelo Defender. Etiqueta v* cria um rascunho.
+# Monta o programa com janela para Windows e Linux, testa e passa o .exe pelo Defender. Só roda à mão: pull request e
+# etiqueta são da esteira do instalador em Rust (instalador-rust.yml).
 on:
-  pull_request:
-  push:
-    tags: ['v*']
+  workflow_dispatch:
 
 permissions:
   contents: read
