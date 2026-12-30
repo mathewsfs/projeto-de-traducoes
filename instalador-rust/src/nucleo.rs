@@ -530,11 +530,6 @@ fn backup_path(file: &GameFile, origin: &str, data: &Path) -> PathBuf {
 
 /// Bytes da cópia guardada, ou None se ela sumiu ou não é mais a mesma.
 fn load_backup(file: &GameFile, origin: &str, data: &Path) -> Option<Vec<u8>> {
-    // a origem vem da anotação: só um SHA-256 serve de nome de pasta
-    if origin != file.sha && !(origin.len() == 64 && origin.bytes().all(|b| b.is_ascii_hexdigit()))
-    {
-        return None;
-    }
     let saved = fs::read(backup_path(file, origin, data)).ok()?;
     (sha(&saved) == origin).then_some(saved)
 }

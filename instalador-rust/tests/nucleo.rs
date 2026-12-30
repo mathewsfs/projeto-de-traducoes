@@ -524,7 +524,7 @@ fn review_findings() {
     assert!(order.is_sorted(), "{}", nucleo::NO_PERMISSION);
 }
 
-/// Novo: a anotação é um arquivo que qualquer um edita; a origem dela não pode escapar da pasta de cópias.
+/// Novo: a anotação é um arquivo que qualquer um edita; uma origem inventada nela não vale como cópia.
 #[test]
 fn origin_from_the_note_is_only_a_hash() {
     let root = Temp::new("anotação ");
