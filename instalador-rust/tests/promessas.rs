@@ -121,6 +121,9 @@ fn embedded_fonts_and_protocols_are_credited() {
         "Protocolos do Wayland: ",
         "SPDX-License-Identifier: LGPL-2.1-or-later",
         "Kristian Høgsberg",
+        "GNU LESSER GENERAL PUBLIC LICENSE",
+        "END OF TERMS AND CONDITIONS",
+        "estão em https://github.com/mathewsfs/projeto-de-traducoes",
     ] {
         assert!(listed.contains(notice), "falta o aviso: {notice}");
     }

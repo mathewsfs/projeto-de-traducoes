@@ -44,6 +44,11 @@ Copyright (c) 2010-2011, Jakub Steiner (jimmac@gmail.com).
 Licença: SIL Open Font License, Version 1.1 (o texto está acima, junto da Noto Sans)."""
 
 
+# os protocolos do KDE são LGPL, e o de desfoque (blur) vai no binário de Linux
+LGPL = """Os protocolos marcados LGPL-2.1-or-later são usados sob a licença abaixo. O código-fonte completo deste programa
+e o jeito de montá-lo estão em https://github.com/mathewsfs/projeto-de-traducoes: dá para trocar essas partes e montar de novo."""
+
+
 def protocol_notices(packages, keys):
     """O código gerado dos XML do Wayland leva o aviso de cada protocolo, que não está no LICENSE do crate."""
     notices = {}
@@ -88,6 +93,8 @@ def main():
         out += [rule, 'Usado por: ' + ', '.join(labels), '', text]
     for text, names in protocol_notices(packages, used()):
         out += [rule, 'Protocolos do Wayland: ' + ', '.join(names), '', text]
+    with open(os.path.join(HERE, 'LGPL-2.1.txt'), encoding='utf-8') as fh:
+        out += [rule, LGPL, '', fh.read().strip()]
     with open(os.path.join(HERE, 'LICENCAS-DE-TERCEIROS.txt'), 'w', encoding='utf-8', newline='\n') as fh:
         fh.write('\n'.join(out) + '\n')
     print(len(listed), 'pacotes')
