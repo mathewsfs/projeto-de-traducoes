@@ -5,149 +5,26 @@
   spacemarine-ptbr desinstalar   volta os arquivos originais em inglês
   spacemarine-ptbr status        mostra o que está instalado
 
-Pasta do jogo: SPACEMARINE_DIR, ou o padrão da biblioteca Steam em /var/mnt/Jogos.
+Pasta do jogo: SPACEMARINE_DIR, ou a que o comando achar na Steam.
 """
-import hashlib
-import json
 import os
-import shutil
-import struct
 import subprocess
 import sys
-import zlib
 
-HERE = os.path.dirname(os.path.realpath(__file__))
-sys.path.insert(0, os.path.join(HERE, 'ferramentas'))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
 
-import fonte  # noqa: E402
+from instalador import deteccao, nucleo  # noqa: E402
+from instalador.jogos import spacemarine  # noqa: E402
 
-GAME = os.environ.get('SPACEMARINE_DIR',
-                      '/var/mnt/Jogos/SteamLibrary/steamapps/common/Warhammer 40,000 Space Marine')
-DATA = os.path.expanduser('~/.local/share/spacemarine-ptbr')
-BACKUP = os.path.join(DATA, 'original')
-STATE = os.path.join(DATA, 'instalado.json')
-TRANSLATION = os.path.join(HERE, 'traducao', 'ptbr.tsv')
-FILES = {
-    'ucs.pc': ('data/locale/english/ucs.pc',
-               'e0cb0054c43b98556e08d684ccfadafc1596b7396ce83c61336cc8109a8f78cd'),
-    'ui_common_pc.oppc': ('data/packages/ui_common_pc.oppc',
-                          '5a3ccc491e2c4d70d57cad2a2500a34187796eacede13ec0379429b7eb8747fb'),
-}
+GAME = os.environ.get('SPACEMARINE_DIR') or deteccao.find(spacemarine.GAME) or ''
 
 
-def sha(data):
-    return hashlib.sha256(data).hexdigest()
-
-
-def read(path):
-    with open(path, 'rb') as fh:
-        return fh.read()
-
-
-def write_atomic(path, data):
-    tmp = path + '.ptbr-tmp'
-    with open(tmp, 'wb') as fh:
-        fh.write(data)
-    os.replace(tmp, path)
-
-
-def game_running():
-    return subprocess.run(['pgrep', '-f', r'[S]paceMarine\.exe'], capture_output=True).returncode == 0
-
-
-def load_state():
+def run(action):
+    """Chama o núcleo (instalar ou desinstalar) e mostra o resultado."""
     try:
-        return json.load(open(STATE))
-    except (OSError, ValueError):
-        return {}
-
-
-def build_ucs(original):
-    raw = zlib.decompress(original[4:])
-    assert len(raw) == struct.unpack('<I', original[:4])[0]
-    text = raw.decode('utf-16-le')
-    bom = text.startswith('﻿')
-    text = text.lstrip('﻿')
-    pt = {}
-    with open(TRANSLATION, encoding='utf-8') as fh:
-        for line in fh:
-            line = line.rstrip('\n')
-            if '\t' in line:
-                k, v = line.split('\t', 1)
-                pt[k] = v
-    out, done = [], 0
-    for line in text.split('\r\n'):
-        if '\t' in line:
-            k, en = line.split('\t', 1)
-            if k in pt and pt[k].strip():
-                lead = en[:len(en) - len(en.lstrip())]
-                trail = en[len(en.rstrip()):]
-                line = k + '\t' + lead + pt[k].strip().translate(fonte.REMAP) + trail
-                done += 1
-        out.append(line)
-    new = (('﻿' if bom else '') + '\r\n'.join(out)).encode('utf-16-le')
-    packed = struct.pack('<I', len(new)) + zlib.compress(new, 9)
-    assert zlib.decompress(packed[4:]) == new
-    return packed, done
-
-
-def originals():
-    """Garante a cópia dos originais e devolve {nome: bytes originais}."""
-    os.makedirs(BACKUP, exist_ok=True)
-    result = {}
-    for name, (rel, orig_sha) in FILES.items():
-        bpath = os.path.join(BACKUP, name)
-        if os.path.exists(bpath) and sha(read(bpath)) == orig_sha:
-            result[name] = read(bpath)
-            continue
-        current = read(os.path.join(GAME, rel))
-        if sha(current) != orig_sha:
-            sys.exit(f'ERRO: {rel} no jogo não é o original conhecido e não há cópia guardada.\n'
-                     'Na Steam: Propriedades > Arquivos instalados > Verificar integridade; depois rode de novo.')
-        shutil.copy2(os.path.join(GAME, rel), bpath)
-        result[name] = current
-    return result
-
-
-def instalar():
-    if game_running():
-        sys.exit('Feche o jogo antes de instalar.')
-    orig = originals()
-    state = load_state()
-    ucs, n = build_ucs(orig['ucs.pc'])
-    oppc = fonte.build(orig['ui_common_pc.oppc'])
-    built = {'ucs.pc': ucs, 'ui_common_pc.oppc': oppc}
-    for name, (rel, orig_sha) in FILES.items():
-        cur = sha(read(os.path.join(GAME, rel)))
-        if cur not in (orig_sha, state.get(name), sha(built[name])):
-            sys.exit(f'ERRO: {rel} mudou (atualização da Steam ou outro mod?). '
-                     'Verifique a integridade dos arquivos na Steam e rode de novo.')
-    for name, data in built.items():
-        write_atomic(os.path.join(GAME, FILES[name][0]), data)
-    json.dump({k: sha(v) for k, v in built.items()}, open(STATE, 'w'), indent=1)
-    print(f'Tradução instalada: {n} de 10.293 textos em português, fonte com til.')
-    print('Dica: para ver as falas traduzidas, ligue as legendas em Opções > Áudio.')
-
-
-def desinstalar():
-    if game_running():
-        sys.exit('Feche o jogo antes de desinstalar.')
-    for name, (rel, orig_sha) in FILES.items():
-        bpath = os.path.join(BACKUP, name)
-        if not os.path.exists(bpath) or sha(read(bpath)) != orig_sha:
-            sys.exit(f'ERRO: cópia original de {name} ausente ou alterada; use "Verificar integridade" na Steam.')
-        write_atomic(os.path.join(GAME, rel), read(bpath))
-    if os.path.exists(STATE):
-        os.remove(STATE)
-    print('Arquivos originais (inglês) de volta.')
-
-
-def status():
-    state = load_state()
-    for name, (rel, orig_sha) in FILES.items():
-        cur = sha(read(os.path.join(GAME, rel)))
-        what = 'original (inglês)' if cur == orig_sha else 'TRADUÇÃO' if cur == state.get(name) else 'desconhecido'
-        print(f'{rel}: {what}')
+        print(action(spacemarine.GAME, GAME))
+    except nucleo.InstallError as exc:
+        sys.exit(f'ERRO: {exc}')
 
 
 def run_with_window(action):
@@ -173,8 +50,11 @@ def run_with_window(action):
 if __name__ == '__main__':
     args = [a for a in sys.argv[1:] if a != '--janela']
     cmd = args[0] if args else ''
-    action = {'instalar': instalar, 'desinstalar': desinstalar, 'status': status}.get(
+    action = {'instalar': lambda: run(nucleo.install), 'desinstalar': lambda: run(nucleo.uninstall),
+              'status': lambda: print(f'Space Marine: {nucleo.status(spacemarine.GAME, GAME).message}')}.get(
         cmd, lambda: sys.exit(__doc__))
+    if cmd and not GAME:
+        action = lambda: sys.exit('ERRO: não achei a pasta do jogo; informe com SPACEMARINE_DIR.')  # noqa: E731
     if '--janela' in sys.argv:
         run_with_window(action)
     else:
