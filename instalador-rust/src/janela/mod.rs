@@ -4,6 +4,7 @@
 //! só `app` conhece o sistema de janelas.
 pub mod app;
 pub mod canvas;
+pub mod clipboard;
 pub mod fonts;
 pub mod input;
 pub mod model;

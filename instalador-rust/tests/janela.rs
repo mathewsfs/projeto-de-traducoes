@@ -4,10 +4,12 @@ mod comum;
 
 use std::fs;
 use std::path::{Path, PathBuf};
-use std::sync::Arc;
+use std::sync::{mpsc, Arc};
+use std::time::{Duration, Instant};
 
 use comum::*;
 use traducoes_ptbr::janela::canvas::{Canvas, ERROR, FACE, SELECT};
+use traducoes_ptbr::janela::clipboard::{Backend, Clipboard};
 use traducoes_ptbr::janela::fonts::{Face, Fonts};
 use traducoes_ptbr::janela::input::{Input, Key, Request};
 use traducoes_ptbr::janela::model::{Action, Focus, Games, Model, Popup, NO_DIALOG};
@@ -543,5 +545,50 @@ fn chosen_folder_with_non_utf8_name() {
     assert_eq!(
         traducoes_ptbr::nucleo::missing(scene.model.current(), &scene.model.field.folder()),
         None
+    );
+}
+
+/// Área de transferência que trava ou estoura: quem chama nunca espera nem cai.
+#[test]
+fn a_stuck_or_broken_clipboard_never_blocks_the_window() {
+    struct Bad;
+    impl Backend for Bad {
+        fn copy(&mut self, text: String) {
+            assert!(text != "estoura", "estouro de propósito");
+        }
+        fn paste(&mut self) -> Option<String> {
+            std::thread::sleep(Duration::from_secs(600)); // o outro programa nunca responde
+            None
+        }
+    }
+    let (sent, pasted) = mpsc::channel();
+    let clipboard = Clipboard::start(|| Bad, move |text| sent.send(text).unwrap());
+    let started = Instant::now();
+    clipboard.copy("estoura".into());
+    clipboard.copy("segue".into());
+    clipboard.paste();
+    clipboard.copy("presa atrás".into());
+    drop(clipboard); // espera um instante e segue sem ela
+    assert!(started.elapsed() < Duration::from_secs(5));
+    assert!(pasted.try_recv().is_err());
+
+    struct Good(String);
+    impl Backend for Good {
+        fn copy(&mut self, text: String) {
+            assert!(text != "estoura", "estouro de propósito");
+            self.0 = text;
+        }
+        fn paste(&mut self) -> Option<String> {
+            Some(self.0.clone())
+        }
+    }
+    let (sent, pasted) = mpsc::channel();
+    let clipboard = Clipboard::start(|| Good(String::new()), move |t| sent.send(t).unwrap());
+    clipboard.copy("caminho".into());
+    clipboard.copy("estoura".into());
+    clipboard.paste();
+    assert_eq!(
+        pasted.recv_timeout(Duration::from_secs(5)).unwrap(),
+        "caminho"
     );
 }

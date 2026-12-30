@@ -16,6 +16,7 @@ use winit::keyboard::{Key as Physical, ModifiersState, NamedKey};
 use winit::window::{CursorIcon, Icon, Window, WindowId};
 
 use super::canvas::Canvas;
+use super::clipboard::{Clipboard, System};
 use super::fonts::Fonts;
 use super::input::{Input, Key, Request};
 use super::model::{Model, Outcome};
@@ -26,6 +27,7 @@ enum Message {
     Finished(Outcome),
     /// A pasta escolhida; None se a pessoa desistiu ou não há diálogo.
     Folder(Option<PathBuf>, bool),
+    Pasted(String),
 }
 
 struct Surface {
@@ -40,7 +42,7 @@ struct App {
     proxy: EventLoopProxy<Message>,
     surface: Option<Surface>,
     layout: Option<Layout>,
-    clipboard: Option<arboard::Clipboard>,
+    clipboard: Option<Clipboard>,
     modifiers: ModifiersState,
     active: bool,
     browsing: bool,
@@ -116,25 +118,16 @@ impl App {
                 }
             }
             Request::Copy(text) => {
-                if let Some(clipboard) = self.clipboard() {
-                    let _ = clipboard.set_text(text);
+                if let Some(clipboard) = &self.clipboard {
+                    clipboard.copy(text);
                 }
             }
             Request::Paste => {
-                let text = self.clipboard().and_then(|c| c.get_text().ok());
-                if let Some(text) = text {
-                    self.input.paste(&mut self.model, &text);
+                if let Some(clipboard) = &self.clipboard {
+                    clipboard.paste();
                 }
             }
         }
-    }
-
-    /// Aberta uma vez e guardada: no Linux o que foi copiado vale enquanto ela existir.
-    fn clipboard(&mut self) -> Option<&mut arboard::Clipboard> {
-        if self.clipboard.is_none() {
-            self.clipboard = arboard::Clipboard::new().ok();
-        }
-        self.clipboard.as_mut()
     }
 
     /// Refaz as posições e ajusta a janela se o conteúdo mudou de tamanho.
@@ -283,12 +276,21 @@ impl ApplicationHandler<Message> for App {
             ));
         }
         window.set_visible(true);
+        // aberta já: no Wayland ela precisa ver o teclado e o mouse desde o começo para poder copiar
+        let (display, proxy) = (events.owned_display_handle(), self.proxy.clone());
+        self.clipboard = Some(Clipboard::start(
+            move || System::open(display),
+            move |text| {
+                let _ = proxy.send_event(Message::Pasted(text));
+            },
+        ));
         self.surface = Some(Surface { window, surface });
         self.arrange();
     }
 
     fn user_event(&mut self, events: &ActiveEventLoop, message: Message) {
         match message {
+            Message::Pasted(text) => self.input.paste(&mut self.model, &text),
             Message::Finished(outcome) => {
                 self.model.finish(outcome);
                 if self.closing {
@@ -305,6 +307,11 @@ impl ApplicationHandler<Message> for App {
             }
         }
         self.arrange();
+    }
+
+    /// A área de transferência fecha antes da janela e da conexão com a tela.
+    fn exiting(&mut self, _: &ActiveEventLoop) {
+        self.clipboard = None;
     }
 
     fn window_event(&mut self, events: &ActiveEventLoop, _: WindowId, event: WindowEvent) {

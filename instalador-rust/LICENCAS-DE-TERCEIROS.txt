@@ -32,16 +32,13 @@ dpi 0.1.2 (Apache-2.0 AND MIT)  https://github.com/rust-windowing/winit
 equivalent 1.0.3 (Apache-2.0 OR MIT)  https://github.com/indexmap-rs/equivalent
 error-code 3.4.1 (BSL-1.0)  https://github.com/DoumanAsh/error-code
 fastrand 2.5.0 (Apache-2.0 OR MIT)  https://github.com/smol-rs/fastrand
-fixedbitset 0.5.9 (MIT OR Apache-2.0)  https://github.com/petgraph/fixedbitset
 flate2 1.2.0 (MIT OR Apache-2.0)  https://github.com/rust-lang/flate2-rs
 foldhash 0.1.5 (Zlib)  https://github.com/orlp/foldhash
 fontdue 0.9.5 (MIT OR Apache-2.0 OR Zlib)  https://github.com/mooman219/fontdue
 gethostname 1.1.0 (Apache-2.0)  https://codeberg.org/swsnr/gethostname.rs.git
 getrandom 0.4.4 (MIT OR Apache-2.0)  https://github.com/rust-random/getrandom
 hashbrown 0.15.5 (MIT OR Apache-2.0)  https://github.com/rust-lang/hashbrown
-hashbrown 0.17.2 (MIT OR Apache-2.0)  https://github.com/rust-lang/hashbrown
 hybrid-array 0.4.16 (MIT OR Apache-2.0)  https://github.com/RustCrypto/hybrid-array
-indexmap 2.15.0 (Apache-2.0 OR MIT)  https://github.com/indexmap-rs/indexmap
 itoa 1.0.19 (MIT OR Apache-2.0)  https://github.com/dtolnay/itoa
 libc 0.2.192 (MIT OR Apache-2.0)  https://github.com/rust-lang/libc
 libloading 0.8.9 (ISC)  https://github.com/nagisa/rust_libloading/
@@ -53,14 +50,11 @@ log 0.4.35 (MIT OR Apache-2.0)  https://github.com/rust-lang/log
 memchr 2.8.4 (Unlicense OR MIT)  https://github.com/BurntSushi/memchr
 memmap2 0.9.12 (MIT OR Apache-2.0)  https://github.com/RazrFalcon/memmap2-rs
 miniz_oxide 0.9.1 (MIT OR Zlib OR Apache-2.0)  https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
-nom 8.0.0 (MIT)  https://github.com/rust-bakery/nom
 once_cell 1.21.4 (MIT OR Apache-2.0)  https://github.com/matklad/once_cell
-os_pipe 1.2.4 (MIT)  https://github.com/oconnor663/os_pipe.rs
 owned_ttf_parser 0.25.3 (Apache-2.0)  https://github.com/alexheretic/owned-ttf-parser
 parking_lot 0.12.5 (MIT OR Apache-2.0)  https://github.com/Amanieu/parking_lot
 parking_lot_core 0.9.12 (MIT OR Apache-2.0)  https://github.com/Amanieu/parking_lot
 percent-encoding 2.3.2 (MIT OR Apache-2.0)  https://github.com/servo/rust-url/
-petgraph 0.8.3 (MIT OR Apache-2.0)  https://github.com/petgraph/petgraph
 pin-project-lite 0.2.19 (Apache-2.0 OR MIT)  https://github.com/taiki-e/pin-project-lite
 polling 3.12.0 (Apache-2.0 OR MIT)  https://github.com/smol-rs/polling
 pollster 1.0.3 (MIT OR Apache-2.0)  https://github.com/zesterer/pollster
@@ -82,21 +76,18 @@ simd-adler32 0.3.10 (MIT)  https://github.com/mcountryman/simd-adler32
 slab 0.4.12 (MIT)  https://github.com/tokio-rs/slab
 smallvec 1.16.7 (MIT OR Apache-2.0)  https://github.com/smallvec/smallvec
 smithay-client-toolkit 0.19.2 (MIT)  https://github.com/smithay/client-toolkit
+smithay-clipboard 0.7.2 (MIT)  https://github.com/smithay/smithay-clipboard
 smol_str 0.2.2 (MIT OR Apache-2.0)  https://github.com/rust-analyzer/smol_str
 softbuffer 0.4.8 (MIT OR Apache-2.0)  https://github.com/rust-windowing/softbuffer
 strict-num 0.1.1 (MIT)  https://github.com/RazrFalcon/strict-num
 syn 2.0.119 (MIT OR Apache-2.0)  https://github.com/dtolnay/syn
-syn 3.0.12 (MIT OR Apache-2.0)  https://github.com/dtolnay/syn
 thiserror 1.0.69 (MIT OR Apache-2.0)  https://github.com/dtolnay/thiserror
-thiserror 2.0.27 (MIT OR Apache-2.0)  https://github.com/dtolnay/thiserror
 thiserror-impl 1.0.69 (MIT OR Apache-2.0)  https://github.com/dtolnay/thiserror
-thiserror-impl 2.0.27 (MIT OR Apache-2.0)  https://github.com/dtolnay/thiserror
 tiny-skia 0.11.4 (BSD-3-Clause)  https://github.com/RazrFalcon/tiny-skia
 tiny-skia-path 0.11.4 (BSD-3-Clause)  https://github.com/RazrFalcon/tiny-skia/tree/master/path
 tiny-xlib 0.2.5 (MIT OR Apache-2.0 OR Zlib)  https://github.com/rust-windowing/tiny-xlib
 tracing 0.1.45 (MIT)  https://github.com/tokio-rs/tracing
 tracing-core 0.1.37 (MIT)  https://github.com/tokio-rs/tracing
-tree_magic_mini 3.2.2 (MIT)  https://github.com/mbrubeck/tree_magic/
 ttf-parser 0.25.1 (MIT OR Apache-2.0)  https://github.com/harfbuzz/ttf-parser
 typenum 1.20.1 (MIT OR Apache-2.0)  https://github.com/paholg/typenum
 unicode-ident 1.0.27 ((MIT OR Apache-2.0) AND Unicode-3.0)  https://github.com/dtolnay/unicode-ident
@@ -116,7 +107,6 @@ windows-sys 0.61.2 (MIT OR Apache-2.0)  https://github.com/microsoft/windows-rs
 windows-targets 0.52.6 (MIT OR Apache-2.0)  https://github.com/microsoft/windows-rs
 windows_x86_64_msvc 0.52.6 (MIT OR Apache-2.0)  https://github.com/microsoft/windows-rs
 winit 0.30.13 (Apache-2.0)  https://github.com/rust-windowing/winit
-wl-clipboard-rs 0.9.5 (MIT OR Apache-2.0)  https://github.com/YaLTeR/wl-clipboard-rs
 x11-dl 2.21.0 (MIT)  https://github.com/AltF02/x11-rs.git
 x11rb 0.13.2 (MIT OR Apache-2.0)  https://github.com/psychon/x11rb
 x11rb-protocol 0.13.2 (MIT OR Apache-2.0)  https://github.com/psychon/x11rb
@@ -627,7 +617,7 @@ limitations under the License.
 
 ====================================================================================================
 
-Usado por: adler2 2.0.1 (0BSD OR MIT OR Apache-2.0), allocator-api2 0.2.22 (MIT OR Apache-2.0), fastrand 2.5.0 (Apache-2.0 OR MIT), itoa 1.0.19 (MIT OR Apache-2.0), linux-raw-sys 0.12.1 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), linux-raw-sys 0.4.15 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), once_cell 1.21.4 (MIT OR Apache-2.0), pin-project-lite 0.2.19 (Apache-2.0 OR MIT), polling 3.12.0 (Apache-2.0 OR MIT), proc-macro2 1.0.113 (MIT OR Apache-2.0), quote 1.0.47 (MIT OR Apache-2.0), rustix 0.38.44 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), rustix 1.1.7 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), serde 1.0.230 (MIT OR Apache-2.0), serde_core 1.0.230 (MIT OR Apache-2.0), serde_json 1.0.157 (MIT OR Apache-2.0), smol_str 0.2.2 (MIT OR Apache-2.0), syn 2.0.119 (MIT OR Apache-2.0), syn 3.0.12 (MIT OR Apache-2.0), thiserror 1.0.69 (MIT OR Apache-2.0), thiserror 2.0.27 (MIT OR Apache-2.0), thiserror-impl 1.0.69 (MIT OR Apache-2.0), thiserror-impl 2.0.27 (MIT OR Apache-2.0), unicode-ident 1.0.27 ((MIT OR Apache-2.0) AND Unicode-3.0), x11-dl 2.21.0 (MIT), zmij 1.0.23 (MIT)
+Usado por: adler2 2.0.1 (0BSD OR MIT OR Apache-2.0), allocator-api2 0.2.22 (MIT OR Apache-2.0), fastrand 2.5.0 (Apache-2.0 OR MIT), itoa 1.0.19 (MIT OR Apache-2.0), linux-raw-sys 0.12.1 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), linux-raw-sys 0.4.15 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), once_cell 1.21.4 (MIT OR Apache-2.0), pin-project-lite 0.2.19 (Apache-2.0 OR MIT), polling 3.12.0 (Apache-2.0 OR MIT), proc-macro2 1.0.113 (MIT OR Apache-2.0), quote 1.0.47 (MIT OR Apache-2.0), rustix 0.38.44 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), rustix 1.1.7 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), serde 1.0.230 (MIT OR Apache-2.0), serde_core 1.0.230 (MIT OR Apache-2.0), serde_json 1.0.157 (MIT OR Apache-2.0), smol_str 0.2.2 (MIT OR Apache-2.0), syn 2.0.119 (MIT OR Apache-2.0), thiserror 1.0.69 (MIT OR Apache-2.0), thiserror-impl 1.0.69 (MIT OR Apache-2.0), unicode-ident 1.0.27 ((MIT OR Apache-2.0) AND Unicode-3.0), x11-dl 2.21.0 (MIT), zmij 1.0.23 (MIT)
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -685,7 +675,7 @@ DEALINGS IN THE SOFTWARE.
 
 ====================================================================================================
 
-Usado por: ahash 0.8.17 (MIT OR Apache-2.0), arrayvec 0.7.9 (MIT OR Apache-2.0), bitflags 2.13.3 (MIT OR Apache-2.0), cfg-if 1.0.5 (MIT OR Apache-2.0), equivalent 1.0.3 (Apache-2.0 OR MIT), fastrand 2.5.0 (Apache-2.0 OR MIT), fixedbitset 0.5.9 (MIT OR Apache-2.0), flate2 1.2.0 (MIT OR Apache-2.0), gethostname 1.1.0 (Apache-2.0), hashbrown 0.15.5 (MIT OR Apache-2.0), hashbrown 0.17.2 (MIT OR Apache-2.0), indexmap 2.15.0 (Apache-2.0 OR MIT), linux-raw-sys 0.12.1 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), linux-raw-sys 0.4.15 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), lock_api 0.4.14 (MIT OR Apache-2.0), log 0.4.35 (MIT OR Apache-2.0), once_cell 1.21.4 (MIT OR Apache-2.0), parking_lot 0.12.5 (MIT OR Apache-2.0), parking_lot_core 0.9.12 (MIT OR Apache-2.0), percent-encoding 2.3.2 (MIT OR Apache-2.0), petgraph 0.8.3 (MIT OR Apache-2.0), polling 3.12.0 (Apache-2.0 OR MIT), pollster 1.0.3 (MIT OR Apache-2.0), rustix 0.38.44 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), rustix 1.1.7 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), scoped-tls 1.0.1 (MIT/Apache-2.0), scopeguard 1.2.0 (MIT OR Apache-2.0), smallvec 1.16.7 (MIT OR Apache-2.0), smol_str 0.2.2 (MIT OR Apache-2.0), ttf-parser 0.25.1 (MIT OR Apache-2.0), unicode-segmentation 1.14.0 (MIT OR Apache-2.0), wl-clipboard-rs 0.9.5 (MIT OR Apache-2.0)
+Usado por: ahash 0.8.17 (MIT OR Apache-2.0), arrayvec 0.7.9 (MIT OR Apache-2.0), bitflags 2.13.3 (MIT OR Apache-2.0), cfg-if 1.0.5 (MIT OR Apache-2.0), equivalent 1.0.3 (Apache-2.0 OR MIT), fastrand 2.5.0 (Apache-2.0 OR MIT), flate2 1.2.0 (MIT OR Apache-2.0), gethostname 1.1.0 (Apache-2.0), hashbrown 0.15.5 (MIT OR Apache-2.0), linux-raw-sys 0.12.1 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), linux-raw-sys 0.4.15 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), lock_api 0.4.14 (MIT OR Apache-2.0), log 0.4.35 (MIT OR Apache-2.0), once_cell 1.21.4 (MIT OR Apache-2.0), parking_lot 0.12.5 (MIT OR Apache-2.0), parking_lot_core 0.9.12 (MIT OR Apache-2.0), percent-encoding 2.3.2 (MIT OR Apache-2.0), polling 3.12.0 (Apache-2.0 OR MIT), pollster 1.0.3 (MIT OR Apache-2.0), rustix 0.38.44 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), rustix 1.1.7 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT), scoped-tls 1.0.1 (MIT/Apache-2.0), scopeguard 1.2.0 (MIT OR Apache-2.0), smallvec 1.16.7 (MIT OR Apache-2.0), smol_str 0.2.2 (MIT OR Apache-2.0), ttf-parser 0.25.1 (MIT OR Apache-2.0), unicode-segmentation 1.14.0 (MIT OR Apache-2.0)
 
 Apache License
                         Version 2.0, January 2004
@@ -891,7 +881,7 @@ limitations under the License.
 
 ====================================================================================================
 
-Usado por: allocator-api2 0.2.22 (MIT OR Apache-2.0), itoa 1.0.19 (MIT OR Apache-2.0), libc 0.2.192 (MIT OR Apache-2.0), proc-macro2 1.0.113 (MIT OR Apache-2.0), quote 1.0.47 (MIT OR Apache-2.0), serde 1.0.230 (MIT OR Apache-2.0), serde_core 1.0.230 (MIT OR Apache-2.0), serde_json 1.0.157 (MIT OR Apache-2.0), syn 2.0.119 (MIT OR Apache-2.0), syn 3.0.12 (MIT OR Apache-2.0), thiserror 1.0.69 (MIT OR Apache-2.0), thiserror 2.0.27 (MIT OR Apache-2.0), thiserror-impl 1.0.69 (MIT OR Apache-2.0), thiserror-impl 2.0.27 (MIT OR Apache-2.0), unicode-ident 1.0.27 ((MIT OR Apache-2.0) AND Unicode-3.0)
+Usado por: allocator-api2 0.2.22 (MIT OR Apache-2.0), itoa 1.0.19 (MIT OR Apache-2.0), libc 0.2.192 (MIT OR Apache-2.0), proc-macro2 1.0.113 (MIT OR Apache-2.0), quote 1.0.47 (MIT OR Apache-2.0), serde 1.0.230 (MIT OR Apache-2.0), serde_core 1.0.230 (MIT OR Apache-2.0), serde_json 1.0.157 (MIT OR Apache-2.0), syn 2.0.119 (MIT OR Apache-2.0), thiserror 1.0.69 (MIT OR Apache-2.0), thiserror-impl 1.0.69 (MIT OR Apache-2.0), unicode-ident 1.0.27 ((MIT OR Apache-2.0) AND Unicode-3.0)
 
 Apache License
                         Version 2.0, January 2004
@@ -2814,36 +2804,6 @@ DEALINGS IN THE SOFTWARE.
 
 ====================================================================================================
 
-Usado por: fixedbitset 0.5.9 (MIT OR Apache-2.0)
-
-Copyright (c) 2015-2017
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-====================================================================================================
-
 Usado por: flate2 1.2.0 (MIT OR Apache-2.0)
 
 Copyright (c) 2014-2026 Alex Crichton
@@ -3187,7 +3147,7 @@ DEALINGS IN THE SOFTWARE.
 
 ====================================================================================================
 
-Usado por: hashbrown 0.15.5 (MIT OR Apache-2.0), hashbrown 0.17.2 (MIT OR Apache-2.0)
+Usado por: hashbrown 0.15.5 (MIT OR Apache-2.0)
 
 Copyright (c) 2016 Amanieu d'Antras
 
@@ -3220,36 +3180,6 @@ DEALINGS IN THE SOFTWARE.
 Usado por: hybrid-array 0.4.16 (MIT OR Apache-2.0)
 
 Copyright (c) 2022-2026 The RustCrypto Project Developers
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-====================================================================================================
-
-Usado por: indexmap 2.15.0 (Apache-2.0 OR MIT)
-
-Copyright (c) 2016--2017
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -4218,88 +4148,9 @@ Permission is granted to anyone to use this software for any purpose, including 
 
 ====================================================================================================
 
-Usado por: nom 8.0.0 (MIT)
-
-Copyright (c) 2014-2019 Geoffroy Couprie
-
-Permission is hereby granted, free of charge, to any person obtaining
-a copy of this software and associated documentation files (the
-"Software"), to deal in the Software without restriction, including
-without limitation the rights to use, copy, modify, merge, publish,
-distribute, sublicense, and/or sell copies of the Software, and to
-permit persons to whom the Software is furnished to do so, subject to
-the following conditions:
-
-The above copyright notice and this permission notice shall be
-included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
-LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
-WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-====================================================================================================
-
-Usado por: os_pipe 1.2.4 (MIT)
-
-The MIT License (MIT)
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
-
-====================================================================================================
-
 Usado por: percent-encoding 2.3.2 (MIT OR Apache-2.0)
 
 Copyright (c) 2013-2025 The rust-url developers
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-====================================================================================================
-
-Usado por: petgraph 0.8.3 (MIT OR Apache-2.0)
-
-Copyright (c) 2015
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -4599,6 +4450,30 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
+
+====================================================================================================
+
+Usado por: smithay-clipboard 0.7.2 (MIT)
+
+Copyright (c) 2018 Lucas Timmins & Victor Berger
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
 
 ====================================================================================================
 
@@ -4960,32 +4835,6 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
-
-====================================================================================================
-
-Usado por: tree_magic_mini 3.2.2 (MIT)
-
-MIT License
-
-Copyright (c) 2017 Aaron Hancock
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
 
 ====================================================================================================
 
@@ -5578,36 +5427,6 @@ MIT License
     LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
-
-====================================================================================================
-
-Usado por: wl-clipboard-rs 0.9.5 (MIT OR Apache-2.0)
-
-Copyright (c) 2019 Ivan Molodetskikh
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
 
 ====================================================================================================
 
