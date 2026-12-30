@@ -18,7 +18,7 @@ spacemarine-ptbr status        # mostra o que está instalado
 - Depois de uma atualização da Steam, ou de usar "Verificar integridade dos arquivos", rode `instalar` de novo.
 - Se o multiplayer online reclamar de arquivos alterados, rode `desinstalar` antes de jogar online.
 - Os originais ficam guardados em `~/.local/share/spacemarine-ptbr/original/`.
-- O comando precisa do Python 3 com Pillow (PIL). O programa com janela já leva os dois dentro.
+- O comando precisa do Python 3 com Pillow (PIL). O programa com janela não precisa de nenhum dos dois.
 
 ## O que o mod altera
 
