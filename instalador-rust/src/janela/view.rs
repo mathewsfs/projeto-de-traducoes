@@ -15,6 +15,9 @@ const NARROW: i32 = 510;
 const LINE: i32 = 19; // altura de uma linha de texto
 const HEADING_GAP: i32 = 6;
 
+/// O confere de "instalado" (13) e a folga até a frase (8).
+const CHECK: i32 = 13 + 8;
+
 /// Uma linha já quebrada da caixa de texto.
 #[derive(Debug, Clone)]
 pub struct TextLine {
@@ -167,7 +170,7 @@ pub fn layout(
     let right = left + inner;
     let browse = Rect::new(right - s(125), s(107), s(125), s(34));
 
-    let status_width = inner - s(34);
+    let status_width = inner - s(34) - if model.installed { s(CHECK) } else { 0 };
     let message: Vec<char> = model.status.message.chars().collect();
     let status_lines: Vec<String> = wrap(fonts, &message, Face::Status, scale, status_width)
         .into_iter()
@@ -512,6 +515,18 @@ fn button(
     }
 }
 
+/// Confere de traço cheio, uma coluna de cada vez para sair nítido em qualquer escala.
+/// Caixa de 13 x 12, traço 4, bico em (4, 8).
+fn check_mark(c: &mut Canvas, x: i32, y: i32) {
+    let scale = c.scale;
+    for i in 0..scaled(13, scale) {
+        let u = ((i as f32 + 0.5) / scale - 0.5).clamp(0.0, 12.0);
+        let top = if u <= 4.0 { 4.0 + u } else { 12.0 - u };
+        let top = y + (top * scale).round() as i32;
+        c.fill(Rect::new(x + i, top, 1, scaled(4, scale)), OK);
+    }
+}
+
 fn draw_text(c: &mut Canvas, fonts: &mut Fonts, model: &Model, layout: &Layout, screen: &Screen) {
     let s = |v| scaled(v, layout.scale);
     let (from, to) = model.text_selection;
@@ -653,10 +668,15 @@ pub fn draw(c: &mut Canvas, fonts: &mut Fonts, model: &Model, layout: &Layout, s
         c.frame(status, ERROR, ERROR);
         c.frame(status.shrink(line), ERROR, ERROR);
     }
+    let mut left_of_status = status.x + s(15);
+    if model.installed {
+        check_mark(c, left_of_status, status.y + s(9));
+        left_of_status += s(CHECK);
+    }
     for (i, text) in layout.status_lines.iter().enumerate() {
         let baseline = status.y + s(21) + s(21) * i as i32;
         let color = if error { ERROR } else { INK };
-        c.text(fonts, text, Face::Status, status.x + s(15), baseline, color);
+        c.text(fonts, text, Face::Status, left_of_status, baseline, color);
     }
 
     // caixa de texto

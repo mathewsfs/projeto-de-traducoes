@@ -9,7 +9,7 @@ use std::time::{Duration, Instant};
 
 use comum::*;
 use traducoes_ptbr::janela::app::Writing;
-use traducoes_ptbr::janela::canvas::{Canvas, ERROR, FACE, SELECT};
+use traducoes_ptbr::janela::canvas::{Canvas, ERROR, FACE, OK, SELECT};
 use traducoes_ptbr::janela::clipboard::{Backend, Clipboard};
 use traducoes_ptbr::janela::fonts::{Face, Fallback, Fonts};
 use traducoes_ptbr::janela::input::{Input, Key, Request};
@@ -976,4 +976,47 @@ fn a_disabled_button_never_keeps_or_gets_the_focus() {
     assert!(!scene.model.installed);
     assert!(!scene.model.enabled(Focus::Install));
     assert_eq!(scene.model.focus, Focus::Text);
+}
+
+/// O confere verde só aparece com a tradução deste programa inteira, em qualquer escala, antes da frase.
+#[test]
+fn the_green_mark_is_drawn_only_when_installed() {
+    let mut scene = Scene::new(true);
+    for installed in [false, true] {
+        if installed {
+            scene.run(Action::Install);
+        }
+        for scale in [1.0, 1.25, 1.5, 1.75, 2.0] {
+            let layout = view::layout(&scene.model, &mut scene.fonts, scale, None, 4000);
+            let (width, height) = (layout.width, layout.height);
+            let mut pixels = vec![0; (width * height) as usize];
+            let mut canvas = Canvas::new(&mut pixels, width, height, scale);
+            let screen = Screen {
+                active: true,
+                pressed: Pressed::Nothing,
+            };
+            view::draw(
+                &mut canvas,
+                &mut scene.fonts,
+                &scene.model,
+                &layout,
+                &screen,
+            );
+            let green: Vec<(i32, i32)> = (0..pixels.len())
+                .filter(|&i| pixels[i] == OK)
+                .map(|i| (i as i32 % width, i as i32 / width))
+                .collect();
+            assert_eq!(!green.is_empty(), installed, "{scale}");
+            if installed {
+                let across = green.iter().map(|p| p.0).max().unwrap()
+                    - green.iter().map(|p| p.0).min().unwrap()
+                    + 1;
+                assert_eq!(across, (13.0 * scale).round() as i32, "{scale}");
+                assert!(
+                    green.iter().all(|&(x, y)| layout.status.contains(x, y)),
+                    "{scale}"
+                );
+            }
+        }
+    }
 }

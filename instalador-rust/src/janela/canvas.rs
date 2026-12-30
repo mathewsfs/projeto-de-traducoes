@@ -8,6 +8,7 @@ pub const INK: u32 = 0x000000;
 pub const PATH_INK: u32 = 0x404040;
 pub const SELECT: u32 = 0x0a246a;
 pub const ERROR: u32 = 0x800000;
+pub const OK: u32 = 0x008000; // o verde do sistema da época: o confere de instalado
 pub const OFF: u32 = 0x6e6a63;
 pub const TROUGH: u32 = 0xe9e7e3;
 pub const FOCUS_EDGE: u32 = 0x4a6984;
