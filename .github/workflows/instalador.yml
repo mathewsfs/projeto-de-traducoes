@@ -82,29 +82,3 @@ jobs:
           name: ${{ matrix.asset }}
           path: dist/${{ matrix.asset }}
           if-no-files-found: error
-
-  rascunho:
-    if: startsWith(github.ref, 'refs/tags/v')
-    needs: montar
-    runs-on: ubuntu-22.04
-    timeout-minutes: 10
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with:
-          path: dist
-          merge-multiple: true
-      - name: Rascunho da versão
-        env:
-          GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.ref_name }}
-        run: |
-          version=$(python3 -c "import sys; sys.path.insert(0, '.'); import instalador; print(instalador.__version__)")
-          test "$TAG" = "v$version" || { echo "A etiqueta $TAG não é v$version."; exit 1; }
-          (cd dist && sha256sum traducoes-ptbr-* > SHA256SUMS.txt)
-          gh release create "$TAG" --draft --prerelease --title "Traduções pt-BR $TAG" \
-            --notes-file instalador/notas-da-versao.md dist/traducoes-ptbr-* dist/SHA256SUMS.txt
