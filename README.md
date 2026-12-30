@@ -43,7 +43,7 @@ O programa não precisa de Python nem de outra instalação. Se a janela não ab
 
 ### Licenças de terceiros
 
-O programa leva dentro bibliotecas de código aberto as fontes Noto Sans e Cantarell e protocolos do Wayland. Os textos das licenças estão em [`instalador-rust/LICENCAS-DE-TERCEIROS.txt`](instalador-rust/LICENCAS-DE-TERCEIROS.txt), dentro do `.tar.gz` do Linux e na página de cada versão.
+O programa leva dentro bibliotecas de código aberto, as fontes Noto Sans e Cantarell e protocolos do Wayland. Os textos das licenças estão em [`instalador-rust/LICENCAS-DE-TERCEIROS.txt`](instalador-rust/LICENCAS-DE-TERCEIROS.txt), dentro do `.tar.gz` do Linux e na página de cada versão.
 
 ## Pelo terminal
 
