@@ -43,6 +43,24 @@ class Game:
 
 
 @dataclass(frozen=True)
+class Change:
+    """Um arquivo que ficou gravado no disco durante uma instalação ou uma volta."""
+    kind: str  # trocado, regravado (mesmo conteúdo), criado, atualizado
+    role: str  # jogo, copia, anotacao
+    path: str
+
+
+CHANGE_LABELS = {
+    ('trocado', 'jogo'): 'Arquivos do jogo trocados',
+    ('regravado', 'jogo'): 'Arquivos do jogo gravados de novo (conteúdo igual ao de antes)',
+    ('criado', 'copia'): 'Criado: cópia do original',
+    ('atualizado', 'copia'): 'Refeita: cópia do original',
+    ('criado', 'anotacao'): 'Criado: anotação do que foi instalado',
+    ('atualizado', 'anotacao'): 'Atualizado: anotação do que foi instalado (já existia)',
+}
+
+
+@dataclass(frozen=True)
 class Status:
     code: str
     message: str
@@ -71,7 +89,12 @@ def write_tmp(path, data):
 
 
 def write_atomic(path, data):
-    os.replace(write_tmp(path, data), path)
+    tmp = write_tmp(path, data)
+    try:
+        os.replace(tmp, path)
+    except OSError:
+        discard(tmp)
+        raise
 
 
 def discard(path):
@@ -191,11 +214,39 @@ def status(game, game_dir, data=None):
     return Status('original', 'Jogo em inglês (original).', True)
 
 
-def describe(game, data=None):
-    names = ' e '.join(f.rel.split('/')[-1] for f in game.files)
-    folder = os.path.join(data or data_dir(game), 'original')
-    return (f'A instalação troca só: {names}. O original fica guardado em {folder}. '
-            'Este programa não acessa a internet.')
+def describe(game, game_dir='', data=None):
+    """O que a instalação vai fazer, para a pessoa ler antes de clicar."""
+    valid = game_dir and missing(game, game_dir) is None
+    files = []
+    for f in game.files:
+        folder, _, name = f.rel.rpartition('/')
+        if valid:
+            folder, name = os.path.split(os.path.abspath(find_file(game_dir, f.rel)))
+        else:
+            folder = f'pasta do jogo, em {os.path.join(*folder.split("/"))}' if folder else 'pasta do jogo'
+        files.append(f'{name}, na pasta:\n    {folder}')
+    return '\n'.join([
+        'O que "Instalar tradução" faz:',
+        'Troca só este arquivo do jogo:' if len(files) == 1 else 'Troca só estes arquivos do jogo:',
+        *files,
+        'Antes da troca, o original é guardado em:',
+        f'    {os.path.join(data or data_dir(game), "original")}',
+        '',
+        'Nada é instalado no sistema: fora o que está acima, o programa só grava a cópia do original e uma '
+        'anotação do que instalou.',
+        'Este programa não acessa a internet.',
+        'Dá para voltar atrás: o botão "Voltar ao original" devolve os arquivos em inglês.',
+    ])
+
+
+def report(done):
+    """Lista, por tipo, dos arquivos que ficaram gravados."""
+    lines = []
+    for key, label in CHANGE_LABELS.items():
+        paths = [c.path for c in done if (c.kind, c.role) == key]
+        if paths:
+            lines += [f'{label}:'] + [f'    {path}' for path in paths]
+    return '\n'.join(lines)
 
 
 def current_files(game, game_dir, data, running):
@@ -212,21 +263,24 @@ def current_files(game, game_dir, data, running):
         raise InstallError(f'Não consegui ler os arquivos do jogo ({exc.strerror}).') from exc
 
 
-def swap(changes):
+def swap(changes, log):
     """Troca todos os arquivos ou nenhum. changes: [(caminho, bytes atuais, bytes novos)]"""
     tmps, done = [], []
     try:
         for path, _, new in changes:
             tmps.append(write_tmp(path, new))
-        for tmp, (path, old, _) in zip(tmps, changes):
+        for tmp, (path, old, new) in zip(tmps, changes):
             os.replace(tmp, path)
-            done.append((path, old))
+            change = Change('regravado' if new == old else 'trocado', 'jogo', os.path.abspath(path))
+            log.append(change)
+            done.append((path, old, change))
     except OSError as exc:
         for tmp in tmps:
             discard(tmp)
-        for path, old in done:
+        for path, old, change in done:
             try:
                 write_atomic(path, old)
+                log.remove(change)  # devolvido: o arquivo ficou como estava
             except OSError:
                 pass  # a anotação já foi gravada: a janela mostra "Instalação incompleta" e oferece os dois caminhos
         if isinstance(exc, PermissionError):
@@ -238,7 +292,9 @@ def lost_backup(game, game_file):
     return InstallError(f'A cópia guardada do original de {game_file.name} sumiu ou foi alterada. {game.repair}')
 
 
-def install(game, game_dir, data=None, running=game_running):
+def install(game, game_dir, data=None, running=game_running, done=None):
+    """Instala e devolve a mensagem. `done` recebe um Change por arquivo gravado, mesmo se falhar no meio."""
+    done = [] if done is None else done
     data = data or data_dir(game)
     files = current_files(game, game_dir, data, running)
     state = load_state(game, data)
@@ -262,25 +318,31 @@ def install(game, game_dir, data=None, running=game_running):
     for f, content in unsure:
         if content != built[f.name]:
             raise InstallError(unknown_message(game, f, content))
+    def save(role, path, content):
+        kind = 'atualizado' if os.path.exists(path) else 'criado'
+        write_atomic(path, content)
+        done.append(Change(kind, role, os.path.abspath(path)))
+
     try:
         for f, _, _ in files:
             if load_backup(f, origins[f.name], data) is None:
                 path = backup_path(f, origins[f.name], data)
                 os.makedirs(os.path.dirname(path), exist_ok=True)
-                write_atomic(path, originals[f.name])
+                save('copia', path, originals[f.name])
         # anotado antes da troca: se ela parar no meio, o que já foi trocado continua reconhecido
         for name, content in built.items():
             state[name] = sha(content)
             state[ORIGINS][state[name]] = origins[name]
-        write_atomic(os.path.join(data, 'instalado.json'), json.dumps(state, indent=1).encode())
+        save('anotacao', os.path.join(data, 'instalado.json'), json.dumps(state, indent=1).encode())
     except OSError as exc:
         raise InstallError(f'Não consegui guardar a cópia do original em {data} ({exc.strerror}). '
                            'O jogo não foi alterado.') from exc
-    swap([(path, content, built[f.name]) for f, path, content in files])
+    swap([(path, content, built[f.name]) for f, path, content in files], done)
     return message
 
 
-def uninstall(game, game_dir, data=None, running=game_running):
+def uninstall(game, game_dir, data=None, running=game_running, done=None):
+    done = [] if done is None else done
     data = data or data_dir(game)
     files = current_files(game, game_dir, data, running)
     origins, changes = load_state(game, data)[ORIGINS], []
@@ -295,5 +357,5 @@ def uninstall(game, game_dir, data=None, running=game_running):
             changes.append((path, content, original))
     if not changes:
         raise InstallError('Não há tradução instalada nesta pasta.')
-    swap(changes)
+    swap(changes, done)
     return 'Jogo de volta ao original (inglês).'

@@ -1,6 +1,7 @@
 """Autoteste do nucleo.py: python3 -I -B instalador/teste_nucleo.py"""
 import dataclasses
 import os
+import shutil
 import sys
 import tempfile
 
@@ -161,6 +162,68 @@ with tempfile.TemporaryDirectory(prefix='jogo çã ') as root:  # acento e espa�
     assert state(g, a, data) == ('traduzido', True, True)
     nucleo.uninstall(g, a, data, running=off)
 
-    assert 'texto.dat' in nucleo.describe(g, data) and 'não acessa a internet' in nucleo.describe(g, data)
+    # antes do clique: arquivo, pasta, cópia, sem instalar nada, sem internet, com volta
+    text = nucleo.describe(two, e, data)
+    for part in ('um.dat', 'dois.dat', os.path.join(e, 'travada'), os.path.join(data, 'original'),
+                 'Nada é instalado no sistema', 'não acessa a internet', 'voltar atrás'):
+        assert part in text, part
+    assert os.path.join('pasta do jogo, em Dados') in nucleo.describe(g, '', data), 'sem pasta: diz onde fica'
+
+    # a lista do que foi feito é o que mudou no disco (inclusive regravação com o mesmo conteúdo)
+    home = os.path.join(root, 'conta')
+    data, h = os.path.join(home, 'dados'), folder(home, 'Jogo H', rels=('um.dat', 'travada/dois.dat'))
+    um, dois = os.path.join(h, 'um.dat'), os.path.join(h, 'travada', 'dois.dat')
+    note = os.path.join(data, 'instalado.json')
+    copies = [os.path.join(data, 'original', n) for n in ('um.dat', 'dois.dat')]
+
+    def snapshot():
+        return {p: (os.stat(p).st_ino, os.stat(p).st_mtime_ns, nucleo.read(p))
+                for d, _, names in os.walk(home) for p in (os.path.join(d, n) for n in names)}
+
+    def run(action, **kwargs):
+        """(lista, gravados no disco, criados no disco)"""
+        done, before = [], snapshot()
+        action(two, h, data, running=off, done=done, **kwargs)
+        after = snapshot()
+        assert not set(before) - set(after), 'nada é apagado'
+        assert len({c.path for c in done}) == len(done)
+        assert {c.path for c in done} == {p for p in after if after[p] != before.get(p)}
+        assert {c.path for c in done if c.kind == 'criado'} == set(after) - set(before)
+        return {(c.kind, c.role, c.path) for c in done}
+
+    assert run(nucleo.install) == {('trocado', 'jogo', um), ('trocado', 'jogo', dois), ('criado', 'anotacao', note),
+                                   *(('criado', 'copia', c) for c in copies)}
+    assert run(nucleo.install) == {('regravado', 'jogo', um), ('regravado', 'jogo', dois),
+                                   ('atualizado', 'anotacao', note)}, 'reinstalar não cria a cópia de novo'
+    assert run(nucleo.uninstall) == {('trocado', 'jogo', um), ('trocado', 'jogo', dois)}
+
+    # falha no meio: a lista traz só o que ficou gravado
+    def broken_run(fails):
+        """Instala do zero com os.replace falhando conforme `fails(destino, vez)`; confere a lista com o disco."""
+        shutil.rmtree(data, ignore_errors=True)
+        done, before, seen = [], snapshot(), []
+
+        def broken(src, dst):
+            seen.append(dst)
+            if fails(dst, seen.count(dst)):
+                raise PermissionError(13, 'em uso')
+            real_replace(src, dst)
+        os.replace = broken
+        try:
+            assert refused(nucleo.install, two, h, data, running=off, done=done)
+        finally:
+            os.replace = real_replace
+        after = snapshot()
+        changed = {p for p in after if p not in before or after[p][2] != before[p][2]}
+        assert {c.path for c in done} == changed, (done, changed)
+        assert not [p for p in after if p.endswith('.ptbr-tmp')]
+        return changed
+
+    assert broken_run(lambda dst, n: dst == copies[1]) == {copies[0]}, 'parou na segunda cópia'
+    assert broken_run(lambda dst, n: dst == note) == set(copies), 'parou na anotação'
+    assert broken_run(lambda dst, n: dst == dois) == {*copies, note}, 'troca recusada: o jogo voltou ao que era'
+    stuck = broken_run(lambda dst, n: dst == dois or (dst == um and n > 1))
+    assert stuck == {*copies, note, um}, 'não deu para devolver o primeiro: a lista tem que dizer'
+    nucleo.uninstall(two, h, data, running=off)
 
 print('ok: nucleo.py instala, volta, recusa o desconhecido e não deixa nada pela metade')
