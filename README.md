@@ -11,6 +11,8 @@ O que é traduzido é o texto: legendas, menus e descrições. As vozes continua
 
 ## Instalar sem terminal
 
+**Antes de baixar para Windows:** alguns antivírus acusam este programa, inclusive o da Microsoft, que vem no Windows. Achamos que é engano, mas isso não está provado. Veja [É seguro?](#é-seguro).
+
 1. Baixe o programa: **[Windows](https://github.com/mathewsfs/projeto-de-traducoes/releases/latest/download/traducoes-ptbr-windows.exe)** ou **[Linux](https://github.com/mathewsfs/projeto-de-traducoes/releases/latest/download/traducoes-ptbr-linux.tar.gz)**.
 2. Abra. No Linux, antes é preciso extrair o `.tar.gz`; o programa é o arquivo `traducoes-ptbr`.
 3. Escolha o jogo. A pasta dele costuma vir preenchida; se não vier, clique em "Procurar…".
@@ -27,7 +29,8 @@ O Space Marine é conferido com a versão da Steam, e o KOTOR com a da Amazon. N
 - **O que fica no computador:** o programa é um arquivo só (enquanto está aberto, ele se desempacota numa pasta temporária, apagada ao fechar). A cópia dos originais e uma anotação do que foi instalado ficam em `%LOCALAPPDATA%` no Windows e em `~/.local/share` no Linux, nas pastas `kotor1-ptbr` e `spacemarine-ptbr`. Depois de **Voltar ao original**, pode apagar essas pastas e o programa.
 - **Administrador:** só se o jogo estiver numa pasta protegida do Windows, e nesse caso o programa avisa. Se o Windows pedir a senha de outra conta, a cópia dos originais e a anotação ficam no perfil dela.
 - **De onde vem:** o arquivo para baixar é montado pelo GitHub a partir do código desta página, que qualquer pessoa pode ler.
-- **Aviso do Windows:** na primeira vez pode aparecer "O Windows protegeu o computador". Isso costuma acontecer com programa novo e sem assinatura digital paga; não quer dizer que um vírus foi encontrado. Clique em "Mais informações" e depois em "Executar assim mesmo".
+- **Alerta de antivírus:** alguns antivírus já acusaram o programa para Windows, inclusive o da Microsoft. Achamos que é engano, mas isso não está provado. O código é aberto e o relatório do VirusTotal é público: o link fica nas notas de cada versão. O Windows pode bloquear o download, apagar o arquivo ou mostrar o nome de uma ameaça. Se isso acontecer, não rode o programa e espere por uma versão nova.
+- **"O Windows protegeu o computador"** é outro aviso: ele fala de programa pouco conhecido, sem assinatura digital paga, e não dá nome de ameaça. Só nesse caso, clique em "Mais informações" e depois em "Executar assim mesmo".
 - Prefere não rodar o programa pronto? No Linux dá para instalar pelo terminal, com o código aberto na sua frente (abaixo).
 
 ## Pelo terminal
