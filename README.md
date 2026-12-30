@@ -25,7 +25,7 @@ O Space Marine é conferido com a versão da Steam, e o KOTOR com a da Amazon. N
 ### O que o Linux precisa ter
 
 - PC de 64 bits (x86_64) e glibc 2.35 ou mais nova (Ubuntu 22.04 em diante, ou distribuição da mesma época ou mais nova).
-- Uma área de trabalho aberta, em Wayland ou X11, com `libwayland-client` ou `libX11` e `libxkbcommon` (no X11, também `libxkbcommon-x11`). As distribuições de mesa comuns já trazem.
+- Uma área de trabalho aberta, em Wayland ou X11, com `libwayland-client` ou `libX11` e `libxkbcommon` (no X11, também `libxkbcommon-x11`, `libXcursor`, `libXi` e `libX11-xcb`). As distribuições de mesa comuns já trazem.
 - Para o botão "Procurar…": o portal de arquivos da área de trabalho ou o `zenity`. Sem nenhum dos dois, digite ou cole o caminho no campo "Pasta do jogo".
 
 O programa não precisa de Python nem de outra instalação. Se a janela não abrir, ele diz o motivo no terminal.
