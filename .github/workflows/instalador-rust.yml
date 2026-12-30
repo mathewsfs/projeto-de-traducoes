@@ -106,6 +106,44 @@ jobs:
             throw "Autoteste do programa pronto falhou (código $($p.ExitCode))."
           }
 
+      # o autoteste só desenha na memória: aqui o .exe abre a janela de verdade e tem que fechar com saída 0
+      - name: Abrir e fechar a janela (Windows)
+        if: runner.os == 'Windows'
+        timeout-minutes: 3
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath "dist\${{ matrix.asset }}" -PassThru
+          $null = $p.Handle  # sem isto o código de saída se perde
+          $seen = $false
+          foreach ($i in 1..60) {
+            Start-Sleep -Milliseconds 500
+            $p.Refresh()
+            if ($p.HasExited) { break }
+            if ($p.MainWindowTitle -like 'Traduções pt-BR *') { $seen = $true; break }
+          }
+          Start-Sleep -Seconds 2
+          # captura a tela inteira, também quando passa: é onde se vê a cara da janela no Windows
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          $area = [System.Windows.Forms.SystemInformation]::VirtualScreen
+          $image = New-Object System.Drawing.Bitmap $area.Width, $area.Height
+          $drawing = [System.Drawing.Graphics]::FromImage($image)
+          $drawing.CopyFromScreen($area.Location, [System.Drawing.Point]::Empty, $area.Size)
+          $image.Save((Join-Path $env:RUNNER_TEMP 'janela-no-windows.png'))
+          if (-not $seen) {
+            if (-not $p.HasExited) { $p.Kill() }
+            throw "A janela não apareceu (título: '$($p.MainWindowTitle)')."
+          }
+          if (-not $p.CloseMainWindow()) { $p.Kill(); throw 'Não consegui pedir para a janela fechar.' }
+          if (-not $p.WaitForExit(20000)) { $p.Kill(); throw 'A janela não fechou.' }
+          if ($p.ExitCode -ne 0) { throw "A janela fechou com o código $($p.ExitCode)." }
+      - name: Captura da janela no Windows
+        if: always() && runner.os == 'Windows'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: janela-no-windows
+          path: ${{ runner.temp }}/janela-no-windows.png
+          if-no-files-found: ignore
+
       - name: Janela de ponta a ponta na tela virtual (Linux)
         if: runner.os == 'Linux'
         working-directory: instalador-rust
