@@ -4,7 +4,7 @@ Traduções para português do Brasil do Warhammer 40,000: Space Marine (2011) e
 
 ## Antes de baixar para Windows
 
-Alguns antivírus acusam este programa. A Microsoft analisou a versão 1.0.0 e respondeu, em 30/12/2026, que não é malware. A 1.0.1 só troca o ícone, mas é outro arquivo, que ela não analisou, e o antivírus do Windows ainda pode acusar. Se preferir o arquivo analisado, baixe a [1.0.0](https://github.com/mathewsfs/projeto-de-traducoes/releases/tag/v1.0.0): a tradução é a mesma. Bkav, Google e Ikarus acusam as duas. Achamos que é engano, mas, fora essa resposta sobre a 1.0.0, isso não está provado. O código é aberto e o relatório é público (em "Conferência", abaixo).
+Alguns antivírus acusam este programa. É um falso positivo: a Microsoft analisou a versão 1.0.0 em 30/12/2026 e respondeu que não é malware. A 1.0.1 é o mesmo programa com outro ícone, mas como é outro arquivo, que ela não analisou, o antivírus dela, que vem no Windows, ainda pode acusar. Se preferir o arquivo analisado, baixe a [1.0.0](https://github.com/mathewsfs/projeto-de-traducoes/releases/tag/v1.0.0): a tradução é a mesma. Bkav, Google e Ikarus acusam as duas: a resposta é só da Microsoft, e só sobre a 1.0.0. O código é aberto e o relatório é público (em "Conferência", abaixo).
 
 O Windows pode bloquear o download, apagar o arquivo ou mostrar o nome de uma ameaça. Se isso acontecer, não rode o programa e [avise a gente](https://github.com/mathewsfs/projeto-de-traducoes/issues/new?template=problema.yml). No Linux também dá para [instalar pelo terminal](https://github.com/mathewsfs/projeto-de-traducoes#pelo-terminal). O programa ainda não foi usado por ninguém num PC com Windows.
 
