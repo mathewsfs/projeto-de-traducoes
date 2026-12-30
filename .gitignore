@@ -5,3 +5,8 @@ __pycache__/
 # texto original dos jogos: não é publicado (ver "Aviso" no README)
 */traducao/ingles.tsv
 */traducao/lotes/
+
+# saída do empacotamento
+build/
+dist/
+*.spec
