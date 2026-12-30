@@ -11,132 +11,48 @@
                             altura = resolução interna (padrão 1080; 1440 dá imagem mais nítida, com menus e
                             textos menores)
 
-Pasta do jogo: KOTOR1_DIR, ou o padrão do Heroic. A tradução só muda o dialog.tlk; as vozes continuam em inglês.
+Pasta do jogo: KOTOR1_DIR; sem ela, a cópia já traduzida ou a do Heroic, depois a da Steam (o jogar e o resolucao
+usam a do Heroic primeiro). O comando diz qual usou. A tradução só muda o dialog.tlk; as vozes continuam em inglês.
 O jogar aplica o patch do swkotor.exe e grava o HUD ajustado para a resolução em Override/mipc2*.gui.
 """
-import hashlib
-import json
 import os
 import shutil
 import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.realpath(__file__))
-sys.path.insert(0, os.path.join(HERE, 'ferramentas'))
+sys.path.insert(0, os.path.dirname(HERE))
 
+from instalador import deteccao, nucleo  # noqa: E402  (também põe ferramentas/ no sys.path)
+from instalador.jogos import kotor1  # noqa: E402
 import hud  # noqa: E402
 import jogar  # noqa: E402
 import resolucao  # noqa: E402
-import tlk  # noqa: E402
+from instalador.nucleo import read, write_atomic  # noqa: E402
 
-GAME = os.environ.get('KOTOR1_DIR', os.path.expanduser('~/Games/Heroic/Star Wars Knights of the Old Republic'))
+# jogar e resolucao são feitos para a instalação do Heroic: ali não vale a preferência pela cópia traduzida
+PATCHING = next((a for a in sys.argv[1:] if a != '--janela'), '') in ('jogar', 'resolucao')
+GAME = os.environ.get('KOTOR1_DIR') or deteccao.find_for_terminal(kotor1.GAME, translated_first=not PATCHING) or ''
 HEROIC = os.path.expanduser('~/.var/app/com.heroicgameslauncher.hgl')
 PREFIX = os.path.expanduser('~/Games/Heroic/Prefixes/Star Wars Knights of the Old Republic')
 INI = os.path.join(PREFIX, 'pfx/drive_c/users/steamuser/AppData/Roaming/LucasArts/kotor/swkotor.ini')  # o ini que vale
 PROTON = os.path.join(HEROIC, 'config/heroic/tools/proton/Proton-CachyOS-latest')
 UMU = os.path.join(HEROIC, 'config/heroic/tools/runtimes/umu/umu_run.py')
-TLK = os.path.join(GAME, 'dialog.tlk')
 EXE = os.path.join(GAME, 'swkotor.exe')
-DATA = os.path.expanduser('~/.local/share/kotor1-ptbr')
-BACKUP = os.path.join(DATA, 'original', 'dialog.tlk')
+DATA = nucleo.data_dir(kotor1.GAME)
 EXE_BACKUP = os.path.join(DATA, 'original', 'swkotor.exe')
-STATE = os.path.join(DATA, 'instalado.json')
-TRANSLATION = os.path.join(HERE, 'traducao', 'ptbr.tsv')
-ORIGINAL_SHA = '85092f38c3d70592c3d58e6494c1d08b8c3bde436df08a06f927e6bcea094212'  # dialog.tlk em inglês (Amazon/Heroic)
-
-
-def sha(data):
-    return hashlib.sha256(data).hexdigest()
-
-
-def read(path):
-    with open(path, 'rb') as fh:
-        return fh.read()
-
-
-def write_atomic(path, data):
-    tmp = path + '.ptbr-tmp'
-    with open(tmp, 'wb') as fh:
-        fh.write(data)
-    os.replace(tmp, path)
 
 
 def game_running():
-    return subprocess.run(['pgrep', '-f', r'[s]wkotor\.exe'], capture_output=True).returncode == 0
+    return nucleo.game_running(kotor1.GAME.process)
 
 
-def load_state():
+def run(action):
+    """Chama o núcleo (instalar ou desinstalar) e mostra o resultado."""
     try:
-        return json.load(open(STATE))
-    except (OSError, ValueError):
-        return {}
-
-
-def build(original):
-    """Devolve (dialog.tlk traduzido, quantidade de entradas traduzidas)."""
-    lang, rows = tlk.read(original)
-    done = 0
-    with open(TRANSLATION, encoding='utf-8') as fh:
-        for line in fh:
-            line = line.rstrip('\n')
-            if '\t' not in line:
-                continue
-            gid, pt = line.split('\t', 1)
-            row = rows[int(gid)]
-            # as pontas em branco são calculadas no texto com \n escapado (como os lotes): a tradução já traz os \n das pontas
-            en = row['text'].replace('\n', '\\n')
-            lead = en[:len(en) - len(en.lstrip())]
-            trail = en[len(en.rstrip()):]
-            new = (lead + pt.strip() + trail).replace('\\n', '\n')
-            assert new.count('\n') == row['text'].count('\n'), f'quebras de linha diferentes no id {gid}'
-            row['text'] = new
-            done += 1
-    return tlk.build(lang, rows), done
-
-
-def original():
-    """Garante a cópia do dialog.tlk em inglês e devolve os bytes dela."""
-    if os.path.exists(BACKUP) and sha(read(BACKUP)) == ORIGINAL_SHA:
-        return read(BACKUP)
-    current = read(TLK)
-    if sha(current) != ORIGINAL_SHA:
-        sys.exit('ERRO: o dialog.tlk do jogo não é o original conhecido e não há cópia guardada.\n'
-                 'No Heroic: Configurações do jogo > Verificar e reparar; depois rode de novo.')
-    os.makedirs(os.path.dirname(BACKUP), exist_ok=True)
-    shutil.copy2(TLK, BACKUP)
-    return current
-
-
-def instalar():
-    if game_running():
-        sys.exit('Feche o jogo antes de instalar.')
-    orig = original()
-    cur = sha(read(TLK))
-    built, n = build(orig)
-    if cur not in (ORIGINAL_SHA, load_state().get('dialog.tlk'), sha(built)):
-        sys.exit('ERRO: o dialog.tlk mudou (atualização ou outro mod?). Verifique os arquivos no Heroic e rode de novo.')
-    write_atomic(TLK, built)
-    os.makedirs(DATA, exist_ok=True)
-    json.dump({'dialog.tlk': sha(built)}, open(STATE, 'w'), indent=1)
-    print(f'Tradução instalada: {n} textos em português (dialog.tlk).')
-
-
-def desinstalar():
-    if game_running():
-        sys.exit('Feche o jogo antes de desinstalar.')
-    if not os.path.exists(BACKUP) or sha(read(BACKUP)) != ORIGINAL_SHA:
-        sys.exit('ERRO: cópia original do dialog.tlk ausente ou alterada; use "Verificar e reparar" no Heroic.')
-    write_atomic(TLK, read(BACKUP))
-    if os.path.exists(STATE):
-        os.remove(STATE)
-    print('dialog.tlk original (inglês) de volta.')
-
-
-def status():
-    cur = sha(read(TLK))
-    what = ('original (inglês)' if cur == ORIGINAL_SHA
-            else 'TRADUÇÃO' if cur == load_state().get('dialog.tlk') else 'desconhecido')
-    print(f'dialog.tlk: {what}')
+        print(action(kotor1.GAME, GAME))
+    except nucleo.InstallError as exc:
+        sys.exit(f'ERRO: {exc}')
 
 
 def resolution(sub):
@@ -226,10 +142,19 @@ def run_with_window(action):
 if __name__ == '__main__':
     args = [a for a in sys.argv[1:] if a != '--janela']
     cmd = args[0] if args else ''
-    action = {'instalar': instalar, 'desinstalar': desinstalar, 'status': status,
+    action = {'instalar': lambda: run(nucleo.install), 'desinstalar': lambda: run(nucleo.uninstall),
+              'status': lambda: print(f'dialog.tlk: {nucleo.status(kotor1.GAME, GAME).message}'),
               'resolucao': lambda: resolution(args[1] if len(args) > 1 else ''),
               'jogar': lambda: play(args[1] if len(args) > 1 else '1080')}.get(
         cmd, lambda: sys.exit(__doc__))
+    if cmd and not GAME:
+        action = lambda: sys.exit('ERRO: não achei a pasta do jogo; informe com KOTOR1_DIR.')  # noqa: E731
+    if GAME and cmd in ('instalar', 'desinstalar', 'status', 'resolucao', 'jogar'):
+        chosen = action
+
+        def action():
+            print(f'Pasta do jogo: {GAME}', flush=True)  # o jogar termina em exec, que perde o que não saiu
+            chosen()
     if '--janela' in sys.argv:
         run_with_window(action)
     else:

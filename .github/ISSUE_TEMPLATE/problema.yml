@@ -1,0 +1,64 @@
+name: "Achei um problema"
+description: "O programa não funcionou, ou achei um erro no texto traduzido."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Não envie arquivos do jogo.**
+
+        Tudo o que você escrever aqui fica público. Um print e o caminho da pasta podem mostrar o nome do seu usuário no PC: apague o nome antes de enviar.
+  - type: dropdown
+    id: jogo
+    attributes:
+      label: "Qual jogo?"
+      options:
+        - "Warhammer 40,000: Space Marine (2011)"
+        - "Star Wars: Knights of the Old Republic"
+    validations:
+      required: true
+  - type: input
+    id: loja
+    attributes:
+      label: "Onde você comprou o jogo?"
+      placeholder: "Steam, GOG, Amazon, Epic…"
+    validations:
+      required: true
+  - type: dropdown
+    id: sistema
+    attributes:
+      label: "Windows ou Linux?"
+      options:
+        - "Windows"
+        - "Linux"
+    validations:
+      required: true
+  - type: textarea
+    id: relato
+    attributes:
+      label: "O que aconteceu?"
+      description: "Conte o que você fez e o que viu."
+    validations:
+      required: true
+  - type: textarea
+    id: mensagem
+    attributes:
+      label: "Mensagem da janela"
+      description: "Se o programa mostrou uma mensagem, escreva ela inteira, com o código, se tiver. A frase em negrito, acima da caixa branca, não dá para copiar: anote à mão."
+  - type: input
+    id: mods
+    attributes:
+      label: "Você usa mod no jogo? Qual?"
+  - type: textarea
+    id: frase-errada
+    attributes:
+      label: "Erro no texto: como a frase aparece no jogo"
+  - type: textarea
+    id: frase-certa
+    attributes:
+      label: "Erro no texto: como a frase deveria ser"
+  - type: textarea
+    id: print
+    attributes:
+      label: "Print da tela (se quiser)"
+      description: "Arraste a imagem para este campo. Antes, confira se ela não mostra o seu nome."

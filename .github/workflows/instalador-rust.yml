@@ -1,0 +1,259 @@
+name: instalador-rust
+
+# Testa, monta e confere o instalador em Rust para Windows e Linux. Etiqueta v* cria um rascunho de versão.
+on:
+  pull_request:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+env:
+  RUSTUP_TOOLCHAIN: 1.101.0
+  # a prova contra o instalador em Python usa este, com o Pillow instalado abaixo
+  PYTHON: python
+
+jobs:
+  montar:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            asset: traducoes-ptbr-windows.exe
+          - os: ubuntu-22.04  # a mais antiga: o programa roda em distribuições mais velhas
+            asset: traducoes-ptbr-linux.tar.gz
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      # sem trocar o fim de linha no Windows: a tradução vai dentro do programa como está no repositório
+      - run: git config --global core.autocrlf false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - name: Pillow e pefile, travados por hash
+        run: 'python -m pip install --require-hashes --only-binary=:all: -r instalador/requirements.txt'
+      - name: Rust
+        shell: bash
+        run: rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal --component clippy,rustfmt
+      - name: Tela virtual e o que a janela carrega no X11
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb xauth xdotool locales libwayland-client0 libxkbcommon0 libxkbcommon-x11-0 \
+            libx11-6 libx11-xcb1 libxcursor1 libxi6 libxrandr2 libxtst6
+          sudo locale-gen pt_BR.UTF-8
+
+      - name: Baixar as dependências
+        working-directory: instalador-rust
+        shell: bash
+        run: cargo fetch --locked
+      - name: Formato
+        working-directory: instalador-rust
+        shell: bash
+        run: cargo fmt --check
+      - name: Clippy
+        working-directory: instalador-rust
+        shell: bash
+        run: cargo clippy --locked --all-targets -- -D warnings
+      - name: Testes, com a prova contra o instalador em Python
+        working-directory: instalador-rust
+        shell: bash
+        run: cargo test --locked
+
+      - name: Montar
+        working-directory: instalador-rust
+        shell: bash
+        run: bash montar.sh
+      - name: Empacotar (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          mkdir dist pacote
+          cp instalador-rust/target/release/traducoes-ptbr instalador-rust/LICENCAS-DE-TERCEIROS.txt pacote/
+          tar -czf "dist/${{ matrix.asset }}" -C pacote traducoes-ptbr LICENCAS-DE-TERCEIROS.txt
+      - name: Empacotar (Windows)
+        if: runner.os == 'Windows'
+        shell: bash
+        run: |
+          mkdir dist
+          cp instalador-rust/target/release/traducoes-ptbr.exe "dist/${{ matrix.asset }}"
+
+      - name: Conferir o arquivo pronto e rodar o autoteste dele (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          mkdir "$RUNNER_TEMP/pronto"
+          tar -xzf "dist/${{ matrix.asset }}" -C "$RUNNER_TEMP/pronto"
+          test -s "$RUNNER_TEMP/pronto/LICENCAS-DE-TERCEIROS.txt"
+          python instalador-rust/conferir.py "$RUNNER_TEMP/pronto/traducoes-ptbr"
+          "$RUNNER_TEMP/pronto/traducoes-ptbr" --autoteste "$RUNNER_TEMP/autoteste.log" ||
+            { cat "$RUNNER_TEMP/autoteste.log"; exit 1; }
+      - name: Conferir o arquivo pronto (Windows)
+        if: runner.os == 'Windows'
+        shell: bash
+        run: python instalador-rust/conferir.py "dist/${{ matrix.asset }}"
+      - name: Autoteste do arquivo pronto (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $log = Join-Path $env:RUNNER_TEMP 'autoteste.log'
+          $p = Start-Process -FilePath "dist\${{ matrix.asset }}" -ArgumentList '--autoteste', "`"$log`"" -Wait -PassThru
+          if ($p.ExitCode -ne 0) {
+            if (Test-Path $log) { Get-Content $log }
+            throw "Autoteste do programa pronto falhou (código $($p.ExitCode))."
+          }
+
+      # o autoteste só desenha na memória: aqui o .exe abre a janela de verdade e tem que fechar com saída 0
+      - name: Abrir e fechar a janela (Windows)
+        if: runner.os == 'Windows'
+        timeout-minutes: 3
+        shell: pwsh
+        run: |
+          # a janela é procurada pelo título entre as do processo: o MainWindowTitle pega a primeira visível, e o winit
+          # cria uma auxiliar sem título marcada como visível
+          Add-Type -TypeDefinition @'
+          using System;
+          using System.Collections.Generic;
+          using System.Runtime.InteropServices;
+          using System.Text;
+
+          public static class TopWindows {
+              delegate bool Visit(IntPtr window, IntPtr extra);
+              [DllImport("user32.dll")] static extern bool EnumWindows(Visit visit, IntPtr extra);
+              [DllImport("user32.dll")] static extern uint GetWindowThreadProcessId(IntPtr window, out uint process);
+              [DllImport("user32.dll", CharSet = CharSet.Unicode)] static extern int GetWindowText(IntPtr window, StringBuilder text, int size);
+              [DllImport("user32.dll")] static extern bool IsWindowVisible(IntPtr window);
+              [DllImport("user32.dll")] public static extern bool PostMessage(IntPtr window, uint message, IntPtr first, IntPtr second);
+
+              public static Dictionary<IntPtr, string> VisibleOf(int id) {
+                  var found = new Dictionary<IntPtr, string>();
+                  EnumWindows((window, extra) => {
+                      uint owner;
+                      GetWindowThreadProcessId(window, out owner);
+                      if (owner == (uint)id && IsWindowVisible(window)) {
+                          var title = new StringBuilder(256);
+                          GetWindowText(window, title, title.Capacity);
+                          found[window] = title.ToString();
+                      }
+                      return true;
+                  }, IntPtr.Zero);
+                  return found;
+              }
+          }
+          '@
+
+          $p = Start-Process -FilePath "dist\${{ matrix.asset }}" -PassThru
+          $null = $p.Handle  # sem isto o código de saída se perde
+          $window = [IntPtr]::Zero
+          $titles = @{}
+          foreach ($i in 1..60) {
+            Start-Sleep -Milliseconds 500
+            foreach ($entry in [TopWindows]::VisibleOf($p.Id).GetEnumerator()) {
+              $titles[$entry.Value] = $true
+              if ($entry.Value -like 'Traduções pt-BR *') { $window = $entry.Key }
+            }
+            if ($window -ne [IntPtr]::Zero -or $p.HasExited) { break }
+          }
+          Start-Sleep -Seconds 2
+          # captura a tela inteira, também quando passa: é onde se vê a cara da janela no Windows. Se falhar, só avisa
+          try {
+            Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+            $area = [System.Windows.Forms.SystemInformation]::VirtualScreen
+            $image = New-Object System.Drawing.Bitmap $area.Width, $area.Height
+            $drawing = [System.Drawing.Graphics]::FromImage($image)
+            $drawing.CopyFromScreen($area.Location, [System.Drawing.Point]::Empty, $area.Size)
+            $image.Save((Join-Path $env:RUNNER_TEMP 'janela-no-windows.png'))
+          } catch {
+            Write-Warning "Não consegui capturar a tela: $_"
+          }
+          if ($window -eq [IntPtr]::Zero) {
+            $seen = ($titles.Keys | ForEach-Object { "'$_'" }) -join ', '
+            $state = if ($p.HasExited) { "o programa saiu com o código $($p.ExitCode)" } else { 'o programa seguia aberto' }
+            if (-not $p.HasExited) { $p.Kill() }
+            throw "A janela não apareceu ($state). Títulos vistos: $seen"
+          }
+          # 0x10 é o WM_CLOSE, o mesmo que o X da janela manda
+          if (-not [TopWindows]::PostMessage($window, 0x10, [IntPtr]::Zero, [IntPtr]::Zero)) { $p.Kill(); throw 'Não consegui pedir para a janela fechar.' }
+          if (-not $p.WaitForExit(20000)) { $p.Kill(); throw 'A janela não fechou.' }
+          if ($p.ExitCode -ne 0) { throw "A janela fechou com o código $($p.ExitCode)." }
+      - name: Captura da janela no Windows
+        if: always() && runner.os == 'Windows'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: janela-no-windows
+          path: ${{ runner.temp }}/janela-no-windows.png
+          if-no-files-found: ignore
+
+      - name: Janela de ponta a ponta na tela virtual (Linux)
+        if: runner.os == 'Linux'
+        working-directory: instalador-rust
+        run: |
+          bash montar.sh --example jogo_falso
+          mkdir "$RUNNER_TEMP/tela"
+          xvfb-run -a -s '-screen 0 1280x1400x24 -dpi 96' \
+            python -I -B tests/tela.py target/release/examples/jogo_falso "$RUNNER_TEMP/tela"
+      - name: Capturas da tela, se algo falhou
+        if: failure() && runner.os == 'Linux'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: capturas-da-tela
+          path: ${{ runner.temp }}/tela
+          if-no-files-found: ignore
+
+      - name: Conferência do Defender
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $mp = Get-ChildItem "$env:ProgramData\Microsoft\Windows Defender\Platform\*\MpCmdRun.exe" -ErrorAction SilentlyContinue |
+            Sort-Object FullName | Select-Object -Last 1
+          if (-not $mp) { $mp = Get-Item "$env:ProgramFiles\Windows Defender\MpCmdRun.exe" }
+          & $mp.FullName -SignatureUpdate
+          # controle positivo: o arquivo de teste padrão, montado em pedaços para o texto não ficar no repositório
+          $eicar = Join-Path $env:RUNNER_TEMP 'controle.com'
+          Set-Content -NoNewline -Path $eicar -Value ('X5O!P%@AP[4\PZX54(P^)7CC)7}$' + 'EICAR-STANDARD-ANTIVIRUS-' + 'TEST-FILE!$H+H*')
+          if (Test-Path $eicar) {
+            & $mp.FullName -Scan -ScanType 3 -File $eicar -DisableRemediation
+            if ($LASTEXITCODE -ne 2) { throw "Conferência inválida: o Defender não acusou nem o arquivo de teste (código $LASTEXITCODE)." }
+          }  # se o arquivo sumiu, a proteção em tempo real o removeu: o Defender está ativo
+          & $mp.FullName -Scan -ScanType 3 -File (Resolve-Path "dist\${{ matrix.asset }}") -DisableRemediation
+          if ($LASTEXITCODE -eq 2) { throw 'O Defender acusou o instalador: não publicar.' }
+          if ($LASTEXITCODE -ne 0) { throw "O Defender não conseguiu conferir (código $LASTEXITCODE)." }
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ matrix.asset }}
+          path: dist/${{ matrix.asset }}
+          if-no-files-found: error
+
+  rascunho:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: montar
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          path: dist
+          # só os dois programas: as capturas de uma falha não entram na versão
+          pattern: traducoes-ptbr-*
+          merge-multiple: true
+      - name: Rascunho da versão
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          version=$(sed -n 's/^version = "\(.*\)"$/\1/p' instalador-rust/Cargo.toml | head -n 1)
+          test "$TAG" = "v$version" || { echo "A etiqueta $TAG não é v$version."; exit 1; }
+          cp instalador-rust/LICENCAS-DE-TERCEIROS.txt dist/
+          (cd dist && sha256sum traducoes-ptbr-* LICENCAS-DE-TERCEIROS.txt > SHA256SUMS.txt)
+          gh release create "$TAG" --draft --prerelease --title "Traduções pt-BR $TAG" \
+            --notes-file instalador-rust/notas-da-versao.md \
+            dist/traducoes-ptbr-* dist/LICENCAS-DE-TERCEIROS.txt dist/SHA256SUMS.txt

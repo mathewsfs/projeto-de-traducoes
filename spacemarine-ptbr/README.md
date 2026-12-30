@@ -2,6 +2,8 @@
 
 Tradução para português do Brasil do **Warhammer 40,000: Space Marine** (2011, Steam appid 55150). Cobre legendas, falas, menus, descrições, dicas e conquistas.
 
+Para instalar com janela, sem terminal: veja [Instalar sem terminal](../README.md#instalar-sem-terminal).
+
 ## Como usar
 
 ```
@@ -11,12 +13,12 @@ spacemarine-ptbr status        # mostra o que está instalado
 ```
 
 - Também dá para usar os atalhos de dois cliques que ficam em `atalhos/` (`Space Marine pt-BR - Instalar` e `- Desinstalar`). Eles rodam o mesmo comando com `--janela` e mostram o resultado num aviso; o comando precisa estar no `PATH`.
-- A pasta do jogo vem de `SPACEMARINE_DIR`; sem ela, vale o caminho padrão escrito no começo do comando.
+- O comando procura o jogo nas bibliotecas da Steam; para outra pasta, use `SPACEMARINE_DIR`.
 - Para ver as falas, ligue as legendas em **Opções > Áudio**.
 - Depois de uma atualização da Steam, ou de usar "Verificar integridade dos arquivos", rode `instalar` de novo.
 - Se o multiplayer online reclamar de arquivos alterados, rode `desinstalar` antes de jogar online.
 - Os originais ficam guardados em `~/.local/share/spacemarine-ptbr/original/`.
-- O instalador precisa do Python 3 com Pillow (PIL), que já vem no Python do sistema.
+- O comando precisa do Python 3 com Pillow (PIL). O programa com janela não precisa de nenhum dos dois.
 
 ## O que o mod altera
 

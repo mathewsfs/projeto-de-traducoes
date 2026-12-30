@@ -1,0 +1,30 @@
+Traduções para português do Brasil do Warhammer 40,000: Space Marine (2011) e do Star Wars: Knights of the Old Republic. Projeto de fã. Você precisa do jogo original instalado.
+
+## Antes de baixar para Windows
+
+Alguns antivírus acusam este programa, inclusive o da Microsoft, que vem no Windows. Achamos que é engano, mas isso não está provado. Em 30/12/2026 enviamos o arquivo à Microsoft como detecção errada; está em análise, ainda sem resposta. O código é aberto e o relatório é público (em "Conferência", abaixo).
+
+O Windows pode bloquear o download, apagar o arquivo ou mostrar o nome de uma ameaça. Se isso acontecer, não rode o programa e espere a resposta da Microsoft ou uma versão nova. No Linux também dá para [instalar pelo terminal](https://github.com/mathewsfs/projeto-de-traducoes#pelo-terminal). O programa ainda não foi usado por ninguém num PC com Windows.
+
+## Como instalar
+
+1. Baixe `traducoes-ptbr-windows.exe` (Windows) ou `traducoes-ptbr-linux.tar.gz` (Linux; extraia e abra `traducoes-ptbr`). O do Linux pede um PC de 64 bits, glibc 2.35 ou mais nova e uma área de trabalho em Wayland ou X11: [o que o Linux precisa ter](https://github.com/mathewsfs/projeto-de-traducoes#o-que-o-linux-precisa-ter).
+2. Feche o jogo, abra o programa, escolha o jogo e confira a pasta.
+3. Clique em **Instalar tradução**. Para desfazer, **Voltar ao original**.
+
+## É seguro?
+
+- Troca só os arquivos que a janela mostra antes do clique, guarda uma cópia dos originais e lista no fim o que foi trocado e criado.
+- Não acessa a internet, não pede senha e não instala nada no sistema.
+- É um arquivo só, e não se desempacota em lugar nenhum para rodar.
+- "O Windows protegeu o computador" é outro aviso, sobre programa pouco conhecido e sem nome de ameaça. Só nesse caso, clique em "Mais informações" e em "Executar assim mesmo".
+- Onde ficam a cópia e a anotação, e o resto das explicações: [README](https://github.com/mathewsfs/projeto-de-traducoes#é-seguro).
+
+Achou um problema? [Conte aqui](https://github.com/mathewsfs/projeto-de-traducoes/issues/new?template=problema.yml). Quer pedir uma tradução? [Peça aqui](https://github.com/mathewsfs/projeto-de-traducoes/issues/new?template=traducao.yml). É preciso ter uma conta gratuita no GitHub; sem conta, dá para falar nos comentários do guia da Steam.
+
+## Conferência
+
+- Antivírus que acusam o `.exe` desta versão (quantos e quais): PREENCHER ANTES DE PUBLICAR
+- Relatório do VirusTotal desta versão: PREENCHER ANTES DE PUBLICAR
+- Os códigos SHA-256 dos arquivos estão em `SHA256SUMS.txt`.
+- As licenças das bibliotecas e da fonte que vão dentro do programa estão em `LICENCAS-DE-TERCEIROS.txt` (no Linux, também dentro do `.tar.gz`).
