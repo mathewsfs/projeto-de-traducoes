@@ -367,3 +367,144 @@ fn old_notes_and_origin_by_folder() {
         assert_eq!(get(&b.file(0)), other, "{first:?}/{second:?}");
     }
 }
+
+fn act_python(world: &World, action: &str, extra: Value) -> Value {
+    let mut request = json!({
+        "game": world.game.key, "shas": world.shas, "folder": world.folder.to_string_lossy(),
+        "data": text(&world.data), "action": action,
+    });
+    for (key, value) in extra.as_object().expect("objeto") {
+        request[key] = value.clone();
+    }
+    python(&["act", &request.to_string()])
+}
+
+/// Cópia de outra loja (mesmos textos, bytes diferentes) pelos dois: mesma situação e ida e volta cruzada.
+#[test]
+fn other_store_copy_through_python() {
+    for (first, second) in [(Side::Rust, Side::Python), (Side::Python, Side::Rust)] {
+        let root = Temp::new("loja ");
+        let mut world = World::new(0, &root.0);
+        let mut other = get(&world.file(0));
+        other.push(0);
+        put(&world.file(0), &other);
+        let expected = kotor1::text_sha(&other).unwrap();
+        let sha = expected.clone();
+        world.game.accepts = Some(Box::new(move |_, data| kotor1::accepts(data, &sha)));
+        let act = |side, action| match side {
+            Side::Rust => world.act(Side::Rust, action),
+            Side::Python => act_python(&world, action, json!({"text_sha": expected})),
+        };
+        let (ours, theirs) = (act(Side::Rust, "status"), act(Side::Python, "status"));
+        assert_eq!(ours, theirs);
+        assert_eq!(ours["status"][0], "outra_loja");
+        assert!(act(first, "install").get("message").is_some(), "{first:?}");
+        assert!(
+            act(second, "uninstall").get("message").is_some(),
+            "{second:?}"
+        );
+        assert_eq!(get(&world.file(0)), other);
+    }
+}
+
+#[cfg(unix)]
+#[test]
+fn non_utf8_folder_through_python() {
+    use std::os::unix::ffi::{OsStrExt, OsStringExt};
+    for (first, second) in [(Side::Rust, Side::Python), (Side::Python, Side::Rust)] {
+        let root = Temp::new("bytes ");
+        let mut world = World::new(0, &root.0);
+        let renamed = root
+            .0
+            .join(std::ffi::OsString::from_vec(b"jogo \xff".to_vec()));
+        fs::rename(&world.folder, &renamed).unwrap();
+        world.folder = renamed.clone();
+        let hex: String = renamed
+            .as_os_str()
+            .as_bytes()
+            .iter()
+            .map(|b| format!("{b:02x}"))
+            .collect();
+        let original = get(&world.file(0));
+        let act = |side, action| match side {
+            Side::Rust => world.act(Side::Rust, action),
+            Side::Python => act_python(&world, action, json!({"folder_hex": hex})),
+        };
+        assert!(act(first, "install").get("message").is_some(), "{first:?}");
+        assert_eq!(
+            act(second, "status")["status"][0],
+            "traduzido",
+            "{second:?}"
+        );
+        assert!(
+            act(second, "uninstall").get("message").is_some(),
+            "{second:?}"
+        );
+        assert_eq!(get(&world.file(0)), original);
+    }
+}
+
+/// Arquivo estragado: a mesma situação e a mesma recusa.
+#[test]
+fn broken_game_files_through_python() {
+    for index in 0..2 {
+        let root = Temp::new("estragado ");
+        let world = World::new(index, &root.0);
+        let mut cut = get(&world.file(0));
+        cut.truncate(cut.len() / 3);
+        for broken in [
+            cut,
+            b"TLK V3.0\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff".to_vec(),
+            Vec::new(),
+        ] {
+            put(&world.file(0), &broken);
+            for action in ["status", "install", "uninstall"] {
+                assert_eq!(
+                    world.act(Side::Rust, action),
+                    world.act(Side::Python, action),
+                    "{index} {action}"
+                );
+            }
+        }
+    }
+}
+
+/// O mesmo conteúdo compactado com outro esforço, como faria outra biblioteca.
+fn recompress(path: &Path, header: usize) -> Vec<u8> {
+    let data = get(path);
+    let mut out = data[..header].to_vec();
+    let mut packer = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::fast());
+    std::io::Write::write_all(&mut packer, &inflate(&data[header..])).unwrap();
+    out.extend(packer.finish().unwrap());
+    put(path, &out);
+    out
+}
+
+/// Achado 2: anotação perdida e cópia guardada. O Rust reconhece a tradução compactada de outro jeito (a do
+/// Python pode sair assim). O contrário é um limite conhecido: o Python compara os bytes e recusa.
+#[test]
+fn lost_note_with_a_translation_from_the_other() {
+    let root = Temp::new("sem anotação ");
+    let world = World::new(1, &root.0);
+    let note = world.data.join("instalado.json");
+    assert!(world.act(Side::Python, "install").get("message").is_some());
+    fs::remove_file(&note).unwrap();
+    recompress(&world.file(0), 4);
+    recompress(&world.file(1), 4100);
+    let again = world.act(Side::Rust, "install");
+    assert!(again.get("message").is_some(), "{again}");
+    assert_eq!(world.act(Side::Python, "status")["status"][0], "traduzido");
+    assert!(world.act(Side::Rust, "uninstall").get("message").is_some());
+    assert!(world.is_original());
+
+    assert!(world.act(Side::Rust, "install").get("message").is_some());
+    fs::remove_file(&note).unwrap();
+    recompress(&world.file(0), 4);
+    assert!(world.act(Side::Python, "install").get("refused").is_some());
+
+    // conteúdo diferente continua recusado
+    let mut other = get(&world.file(0));
+    other.truncate(other.len() - 1);
+    put(&world.file(0), &other);
+    assert!(world.act(Side::Rust, "install").get("refused").is_some());
+}

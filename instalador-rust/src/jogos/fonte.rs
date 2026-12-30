@@ -18,6 +18,8 @@ const GFX_LEN: usize = 83_950;
 const DDS_OFF: usize = 3_686_528 + 1_404_224;
 const DDS_LEN: usize = 524_416;
 const HEADER: usize = 4100;
+/// Quanto um conteúdo compactado pode virar, no máximo (os do jogo têm poucos MB).
+pub const INFLATE_LIMIT: usize = 256 << 20;
 const AW: usize = 1024;
 const AH: usize = 512;
 const S: f64 = 1.0 / 640.0; // px do atlas por unidade da fonte
@@ -47,6 +49,9 @@ pub fn inflate(data: &[u8]) -> Result<(Vec<u8>, usize), String> {
     loop {
         if out.len() == out.capacity() {
             out.reserve(out.len());
+        }
+        if out.len() > INFLATE_LIMIT {
+            return Err("conteúdo compactado grande demais".into());
         }
         let used = decoder.total_in() as usize;
         let before = (used, out.len());

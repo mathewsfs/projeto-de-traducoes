@@ -144,6 +144,11 @@ def act(request):
     """Uma ação sobre um jogo; devolve a situação, a recusa, a lista e o texto de antes do clique."""
     g = test_game(request['game'], request['shas'])
     folder, data, action = request['folder'], request['data'], request['action']
+    if 'folder_hex' in request:  # nome que não é UTF-8 não cabe no JSON
+        folder = os.fsdecode(bytes.fromhex(request['folder_hex']))
+    if 'text_sha' in request:  # "outra loja" com as entradas inventadas
+        expected = request['text_sha']
+        g = dataclasses.replace(g, accepts=lambda name, content: kotor1.accepts(name, content, expected))
     out = {}
     done = []
     if action in ('install', 'uninstall'):
@@ -181,7 +186,8 @@ def main():
             write(os.path.join(out, name), data)
         print(json.dumps(message))
     elif command == 'act':
-        print(json.dumps(act(json.loads(args[0]))))
+        # um nome que não é UTF-8 vira '?' na resposta: o JSON daqui não leva os substitutos do Python
+        print(json.dumps(act(json.loads(args[0])), ensure_ascii=False).encode('utf-8', 'replace').decode())
     elif command == 'vdf':
         print(json.dumps(deteccao.parse_vdf(args[0])))
     else:

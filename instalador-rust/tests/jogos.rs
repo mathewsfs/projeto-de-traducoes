@@ -127,3 +127,22 @@ fn space_marine_swaps_tilde_and_keeps_the_rest() {
     assert!(fonte::build(b"OBPK").is_err());
     assert!(fonte::build(b"outra coisa").is_err());
 }
+
+/// Achado 1: entradas demais apontando para o mesmo trecho não podem pedir memória sem fim.
+#[test]
+fn tlk_with_absurd_text_total_is_refused() {
+    let (count, size) = (200u32, 1u32 << 20);
+    let off = 20 + count * 40;
+    let mut data = b"TLK V3.0".to_vec();
+    for value in [0, count, off] {
+        data.extend(value.to_le_bytes());
+    }
+    for _ in 0..count {
+        let mut entry = [0u8; 40];
+        entry[32..36].copy_from_slice(&size.to_le_bytes());
+        data.extend(entry);
+    }
+    data.resize(data.len() + size as usize, b'a');
+    assert!(tlk::read(&data).is_err_and(|why| why.contains("grandes demais")));
+    assert!(!kotor1::accepts(&data, "qualquer"));
+}

@@ -37,7 +37,7 @@ pub fn steam_roots() -> Vec<PathBuf> {
         ".var/app/com.valvesoftware.Steam/.local/share/Steam",
     ]
     .iter()
-    .map(|path| nucleo::home_dir().join(path))
+    .filter_map(|path| Some(nucleo::home_dir()?.join(path)))
     .collect()
 }
 
@@ -100,7 +100,10 @@ pub fn steam_libraries(roots: &[PathBuf]) -> Vec<PathBuf> {
 
 fn expand_home(path: &str) -> PathBuf {
     match path.strip_prefix("~/") {
-        Some(rest) => nucleo::home_dir().join(rest),
+        Some(rest) => match nucleo::home_dir() {
+            Some(home) => home.join(rest),
+            None => PathBuf::from(path),
+        },
         None => PathBuf::from(path),
     }
 }

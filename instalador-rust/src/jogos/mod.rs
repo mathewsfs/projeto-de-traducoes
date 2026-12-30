@@ -12,6 +12,24 @@ pub fn all() -> [Game; 2] {
     [kotor1::game(), spacemarine::game()]
 }
 
+/// O mesmo conteúdo, ainda que compactado de outro jeito: o instalador em Python e este não compactam
+/// byte a byte igual. Cabeçalho idêntico e conteúdo descompactado idêntico.
+pub(crate) fn same_content(name: &str, a: &[u8], b: &[u8]) -> bool {
+    let header = match name {
+        "ucs.pc" => 4,
+        "ui_common_pc.oppc" => 4100,
+        _ => return a == b,
+    };
+    let content = |data: &[u8]| {
+        data.get(header..)
+            .and_then(|packed| fonte::inflate(packed).ok())
+            .map(|(found, _)| found)
+    };
+    a == b
+        || a.get(..header) == b.get(..header)
+            && content(a).is_some_and(|found| content(b) == Some(found))
+}
+
 /// Os espaços que o `str.strip()` do Python tira: os do Rust e mais os separadores 0x1C–0x1F.
 fn is_space(c: char) -> bool {
     c.is_whitespace() || ('\u{1c}'..='\u{1f}').contains(&c)

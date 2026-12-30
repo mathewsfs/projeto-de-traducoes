@@ -219,17 +219,44 @@ pub fn write_atomic(setup: &Setup, path: &Path, data: &[u8]) -> io::Result<()> {
     (setup.replace)(&tmp, path).inspect_err(|_| discard(&tmp))
 }
 
-pub fn home_dir() -> PathBuf {
-    let var = if cfg!(windows) { "USERPROFILE" } else { "HOME" };
-    std::env::var_os(var).map_or_else(|| PathBuf::from("~"), PathBuf::from)
+pub const NO_HOME: &str =
+    "Não achei a sua pasta pessoal, então não há onde guardar a cópia do original. \
+                           O jogo não foi alterado.";
+
+/// A pasta pessoal da variável de ambiente ou, sem ela, a que o sistema dá para a conta.
+pub fn home_dir() -> Option<PathBuf> {
+    #[allow(deprecated)] // a ressalva antiga era sobre o Windows, já corrigida
+    let found = std::env::home_dir().filter(|dir| dir.is_absolute());
+    found.or_else(account_home)
+}
+
+/// Com HOME vazio o Rust não pergunta ao sistema: a conta vem do /etc/passwd.
+#[cfg(unix)]
+fn account_home() -> Option<PathBuf> {
+    use std::os::unix::fs::MetadataExt;
+    let uid = fs::metadata("/proc/self").ok()?.uid().to_string();
+    let accounts = fs::read_to_string("/etc/passwd").ok()?;
+    accounts.lines().find_map(|line| {
+        let fields: Vec<&str> = line.split(':').collect();
+        (fields.get(2) == Some(&uid.as_str()))
+            .then(|| fields.get(5).map(PathBuf::from))
+            .flatten()
+            .filter(|dir| dir.is_absolute())
+    })
+}
+
+#[cfg(not(unix))]
+fn account_home() -> Option<PathBuf> {
+    None
 }
 
 pub fn data_dir(game: &Game) -> PathBuf {
     let base = std::env::var_os("LOCALAPPDATA")
         .filter(|value| cfg!(windows) && !value.is_empty())
         .map(PathBuf::from)
-        .unwrap_or_else(|| home_dir().join(".local").join("share"));
-    base.join(game.key)
+        .or_else(|| home_dir().map(|home| home.join(".local").join("share")));
+    // vazio quando não há pasta pessoal: nada é lido nem gravado ali
+    base.map_or_else(PathBuf::new, |base| base.join(game.key))
 }
 
 /// Caminho inteiro e sem `.` nem `..`, como o `os.path.abspath` do Python.
@@ -382,6 +409,9 @@ fn to_python_surrogates(text: String) -> String {
 }
 
 fn parse_state(game: &Game, data: &Path) -> Option<State> {
+    if data.as_os_str().is_empty() {
+        return None;
+    }
     let text = fs::read_to_string(data.join("instalado.json")).ok()?;
     let json: Value = serde_json::from_str(&from_python_surrogates(&text)).ok()?;
     let Value::Object(json) = json else {
@@ -530,6 +560,9 @@ fn backup_path(file: &GameFile, origin: &str, data: &Path) -> PathBuf {
 
 /// Bytes da cópia guardada, ou None se ela sumiu ou não é mais a mesma.
 fn load_backup(file: &GameFile, origin: &str, data: &Path) -> Option<Vec<u8>> {
+    if data.as_os_str().is_empty() {
+        return None;
+    }
     let saved = fs::read(backup_path(file, origin, data)).ok()?;
     (sha(&saved) == origin).then_some(saved)
 }
@@ -807,6 +840,9 @@ pub fn install(
 ) -> Result<String, InstallError> {
     let data = &setup.data;
     let files = current_files(game, game_dir, setup)?;
+    if !data.is_absolute() {
+        return Err(InstallError(NO_HOME.into()));
+    }
     let mut state = load_state(game, data);
     let known = known_origins(&state, game_dir);
     let mut originals = Files::new();
@@ -846,7 +882,8 @@ pub fn install(
             .map_err(|_| incompatible())?;
     let built_of = |file: &GameFile| built.get(file.name).ok_or_else(incompatible);
     for current in unsure {
-        if current.content != *built_of(current.file)? {
+        let new = built_of(current.file)?;
+        if !crate::jogos::same_content(current.file.name, &current.content, new) {
             return Err(InstallError(unknown_message(
                 game,
                 current.file,

@@ -3,6 +3,9 @@
 //! Cada entrada tem flags, som, tamanho de voz e texto (cp1252). Só o texto é trocado na tradução;
 //! todo o resto é gravado como veio.
 
+/// Soma dos textos que um dialog.tlk pode pedir (o de verdade não chega a 10 MB): entradas apontando muitas vezes
+/// para o mesmo trecho pediriam memória sem fim, e falta de memória derruba o programa sem aviso.
+const TEXT_LIMIT: u64 = 64 << 20;
 const ENTRY: usize = 40; // flags, som (16), volume, pitch, deslocamento do texto, tamanho, duração da voz
 
 pub struct Row {
@@ -58,11 +61,16 @@ pub fn read(data: &[u8]) -> Result<(u32, Vec<Row>), String> {
         .get(20..)
         .filter(|table| table.len() / ENTRY >= count as usize)
         .ok_or("arquivo curto demais")?;
-    let rows = table
-        .as_chunks::<ENTRY>()
-        .0
+    let entries = &table.as_chunks::<ENTRY>().0[..count as usize];
+    let mut total = 0u64;
+    for entry in entries {
+        total += u64::from(u32_at(entry, 32)?).min(data.len() as u64);
+    }
+    if total > TEXT_LIMIT {
+        return Err("textos grandes demais".into());
+    }
+    let rows = entries
         .iter()
-        .take(count as usize)
         .map(|entry| {
             let (so, size) = (u32_at(entry, 28)?, u32_at(entry, 32)?);
             let text = if size == 0 {
