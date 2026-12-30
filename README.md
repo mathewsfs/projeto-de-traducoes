@@ -4,7 +4,7 @@ Traduções de jogos para português do Brasil. Há um programa com janela, feit
 
 | Jogo | Pasta | Comando | Estado |
 |---|---|---|---|
-| Warhammer 40,000: Space Marine (2011) | [`spacemarine-ptbr/`](spacemarine-ptbr/README.md) | `spacemarine-ptbr instalar\|desinstalar\|status` | pronto |
+| Warhammer 40,000: Space Marine (2011) | [`spacemarine-ptbr/`](spacemarine-ptbr/README.md) | `spacemarine-ptbr instalar\|desinstalar\|status` | pronto; [guia na Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3866491140) |
 | Star Wars: Knights of the Old Republic (2003) | [`kotor1-ptbr/`](kotor1-ptbr/README.md) | `kotor1-ptbr instalar\|desinstalar\|status\|jogar` | traduzido; em teste jogando |
 
 O que é traduzido é o texto: legendas, menus e descrições. As vozes continuam no idioma original.
@@ -50,7 +50,7 @@ O programa leva dentro bibliotecas de código aberto, as fontes Noto Sans e Cant
 - [Achei um problema](https://github.com/mathewsfs/projeto-de-traducoes/issues/new?template=problema.yml): o programa não funcionou, ou há erro no texto traduzido.
 - [Quero pedir uma tradução](https://github.com/mathewsfs/projeto-de-traducoes/issues/new?template=traducao.yml).
 
-É preciso ter uma conta gratuita no GitHub. Sem conta, dá para falar nos comentários do guia da Steam.
+É preciso ter uma conta gratuita no GitHub. Sem conta, dá para falar nos [comentários do guia do Space Marine na Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3866491140), também sobre o KOTOR.
 
 ## Pelo terminal
 

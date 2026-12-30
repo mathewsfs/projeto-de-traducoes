@@ -22,7 +22,7 @@ O Windows pode bloquear o download, apagar o arquivo ou mostrar o nome de uma am
 - "O Windows protegeu o computador" é outro aviso, sobre programa pouco conhecido e sem nome de ameaça. Só nesse caso, clique em "Mais informações" e em "Executar assim mesmo".
 - Onde ficam a cópia e a anotação, e o resto das explicações: [README](https://github.com/mathewsfs/projeto-de-traducoes#é-seguro).
 
-Achou um problema? [Conte aqui](https://github.com/mathewsfs/projeto-de-traducoes/issues/new?template=problema.yml). Quer pedir uma tradução? [Peça aqui](https://github.com/mathewsfs/projeto-de-traducoes/issues/new?template=traducao.yml). É preciso ter uma conta gratuita no GitHub; sem conta, dá para falar nos comentários do guia da Steam.
+Achou um problema? [Conte aqui](https://github.com/mathewsfs/projeto-de-traducoes/issues/new?template=problema.yml). Quer pedir uma tradução? [Peça aqui](https://github.com/mathewsfs/projeto-de-traducoes/issues/new?template=traducao.yml). É preciso ter uma conta gratuita no GitHub; sem conta, dá para falar nos [comentários do guia do Space Marine na Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3866491140), também sobre o KOTOR.
 
 ## Conferência
 
