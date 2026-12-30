@@ -99,7 +99,13 @@ impl Input {
 
     /// Roda do mouse: linhas (positivo: para cima).
     pub fn wheel(&self, model: &mut Model, layout: &Layout, lines: f32) {
-        let by = -lines * 2.0 * LINE * layout.scale;
+        self.touch(model, layout, lines * 2.0 * LINE * layout.scale);
+    }
+
+    /// O mesmo em pixels, como o touchpad manda (positivo: para cima). Sobre a caixa rola o texto; fora
+    /// dela, numa janela menor que o desenho, desloca o desenho.
+    pub fn touch(&self, model: &mut Model, layout: &Layout, pixels: f32) {
+        let by = -pixels;
         let (x, y) = self.at(model);
         let over_text = layout.scroll_max > 0 && layout.text.contains(x, y);
         if !over_text && layout.pan_max().1 > 0 {

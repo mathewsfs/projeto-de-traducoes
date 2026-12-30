@@ -814,3 +814,26 @@ fn a_window_a_pixel_short_gets_no_scrollbar() {
         }
     }
 }
+
+/// Touchpad manda pixels, a roda manda linhas: a decisão entre deslocar e rolar é a mesma.
+#[test]
+fn a_touchpad_pans_a_small_window_like_the_wheel() {
+    let mut scene = Scene::new(true);
+    scene.model.content = "linha\n".repeat(60);
+    let layout = view::layout(&scene.model, &mut scene.fonts, 1.0, Some((640, 300)), 1400);
+    // fora da caixa: leva até os botões
+    scene.input.touch(&mut scene.model, &layout, -10_000.0);
+    assert_eq!(
+        (scene.model.pan.1, scene.model.scroll),
+        (layout.pan_max().1, 0)
+    );
+    scene.input.touch(&mut scene.model, &layout, 10_000.0);
+    assert_eq!(scene.model.pan.1, 0);
+    // sobre a caixa: rola o texto
+    let (x, y) = (layout.text.x + 5, layout.text.y + 5);
+    scene
+        .input
+        .motion(&mut scene.model, &layout, &mut scene.fonts, x, y);
+    scene.input.touch(&mut scene.model, &layout, -30.0);
+    assert_eq!((scene.model.pan.1, scene.model.scroll), (0, 30));
+}

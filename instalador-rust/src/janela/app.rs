@@ -383,8 +383,7 @@ impl ApplicationHandler<Message> for App {
                         self.input.wheel(&mut self.model, layout, lines)
                     }
                     MouseScrollDelta::PixelDelta(pixels) => {
-                        self.input
-                            .scroll_by(&mut self.model, layout, -pixels.y as f32)
+                        self.input.touch(&mut self.model, layout, pixels.y as f32)
                     }
                 }
             }
