@@ -112,28 +112,71 @@ jobs:
         timeout-minutes: 3
         shell: pwsh
         run: |
+          # a janela é procurada pelo título entre as do processo: o MainWindowTitle pega a primeira visível, e o winit
+          # cria uma auxiliar sem título marcada como visível
+          Add-Type -TypeDefinition @'
+          using System;
+          using System.Collections.Generic;
+          using System.Runtime.InteropServices;
+          using System.Text;
+
+          public static class TopWindows {
+              delegate bool Visit(IntPtr window, IntPtr extra);
+              [DllImport("user32.dll")] static extern bool EnumWindows(Visit visit, IntPtr extra);
+              [DllImport("user32.dll")] static extern uint GetWindowThreadProcessId(IntPtr window, out uint process);
+              [DllImport("user32.dll", CharSet = CharSet.Unicode)] static extern int GetWindowText(IntPtr window, StringBuilder text, int size);
+              [DllImport("user32.dll")] static extern bool IsWindowVisible(IntPtr window);
+              [DllImport("user32.dll")] public static extern bool PostMessage(IntPtr window, uint message, IntPtr first, IntPtr second);
+
+              public static Dictionary<IntPtr, string> VisibleOf(int id) {
+                  var found = new Dictionary<IntPtr, string>();
+                  EnumWindows((window, extra) => {
+                      uint owner;
+                      GetWindowThreadProcessId(window, out owner);
+                      if (owner == (uint)id && IsWindowVisible(window)) {
+                          var title = new StringBuilder(256);
+                          GetWindowText(window, title, title.Capacity);
+                          found[window] = title.ToString();
+                      }
+                      return true;
+                  }, IntPtr.Zero);
+                  return found;
+              }
+          }
+          '@
+
           $p = Start-Process -FilePath "dist\${{ matrix.asset }}" -PassThru
           $null = $p.Handle  # sem isto o código de saída se perde
-          $seen = $false
+          $window = [IntPtr]::Zero
+          $titles = @{}
           foreach ($i in 1..60) {
             Start-Sleep -Milliseconds 500
-            $p.Refresh()
-            if ($p.HasExited) { break }
-            if ($p.MainWindowTitle -like 'Traduções pt-BR *') { $seen = $true; break }
+            foreach ($entry in [TopWindows]::VisibleOf($p.Id).GetEnumerator()) {
+              $titles[$entry.Value] = $true
+              if ($entry.Value -like 'Traduções pt-BR *') { $window = $entry.Key }
+            }
+            if ($window -ne [IntPtr]::Zero -or $p.HasExited) { break }
           }
           Start-Sleep -Seconds 2
-          # captura a tela inteira, também quando passa: é onde se vê a cara da janela no Windows
-          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
-          $area = [System.Windows.Forms.SystemInformation]::VirtualScreen
-          $image = New-Object System.Drawing.Bitmap $area.Width, $area.Height
-          $drawing = [System.Drawing.Graphics]::FromImage($image)
-          $drawing.CopyFromScreen($area.Location, [System.Drawing.Point]::Empty, $area.Size)
-          $image.Save((Join-Path $env:RUNNER_TEMP 'janela-no-windows.png'))
-          if (-not $seen) {
-            if (-not $p.HasExited) { $p.Kill() }
-            throw "A janela não apareceu (título: '$($p.MainWindowTitle)')."
+          # captura a tela inteira, também quando passa: é onde se vê a cara da janela no Windows. Se falhar, só avisa
+          try {
+            Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+            $area = [System.Windows.Forms.SystemInformation]::VirtualScreen
+            $image = New-Object System.Drawing.Bitmap $area.Width, $area.Height
+            $drawing = [System.Drawing.Graphics]::FromImage($image)
+            $drawing.CopyFromScreen($area.Location, [System.Drawing.Point]::Empty, $area.Size)
+            $image.Save((Join-Path $env:RUNNER_TEMP 'janela-no-windows.png'))
+          } catch {
+            Write-Warning "Não consegui capturar a tela: $_"
           }
-          if (-not $p.CloseMainWindow()) { $p.Kill(); throw 'Não consegui pedir para a janela fechar.' }
+          if ($window -eq [IntPtr]::Zero) {
+            $seen = ($titles.Keys | ForEach-Object { "'$_'" }) -join ', '
+            $state = if ($p.HasExited) { "o programa saiu com o código $($p.ExitCode)" } else { 'o programa seguia aberto' }
+            if (-not $p.HasExited) { $p.Kill() }
+            throw "A janela não apareceu ($state). Títulos vistos: $seen"
+          }
+          # 0x10 é o WM_CLOSE, o mesmo que o X da janela manda
+          if (-not [TopWindows]::PostMessage($window, 0x10, [IntPtr]::Zero, [IntPtr]::Zero)) { $p.Kill(); throw 'Não consegui pedir para a janela fechar.' }
           if (-not $p.WaitForExit(20000)) { $p.Kill(); throw 'A janela não fechou.' }
           if ($p.ExitCode -ne 0) { throw "A janela fechou com o código $($p.ExitCode)." }
       - name: Captura da janela no Windows
