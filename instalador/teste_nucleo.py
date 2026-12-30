@@ -2,6 +2,7 @@
 import dataclasses
 import os
 import shutil
+import subprocess
 import sys
 import tempfile
 
@@ -225,5 +226,117 @@ with tempfile.TemporaryDirectory(prefix='jogo çã ') as root:  # acento e espa�
     stuck = broken_run(lambda dst, n: dst == dois or (dst == um and n > 1))
     assert stuck == {*copies, note, um}, 'não deu para devolver o primeiro: a lista tem que dizer'
     nucleo.uninstall(two, h, data, running=off)
+
+def fresh(name, content=ORIG_A, rels=('Dados/texto.dat',)):
+    base = os.path.join(root, name)
+    return folder(base, 'jogo', content, rels), os.path.join(base, 'dados'), os.path.join(base, 'jogo', 'Dados', 'texto.dat')
+
+
+with tempfile.TemporaryDirectory(prefix='revisão ') as root:
+    # E1: duas cópias com o mesmo texto e bytes diferentes geram a mesma tradução; cada uma volta aos seus bytes
+    same = dataclasses.replace(game(), build=lambda o: ({'texto.dat': b'PTBR igual'}, 'ok'))
+    a, data, pa = fresh('A')
+    b, _, pb = fresh('B', ORIG_B)
+    nucleo.install(same, a, data, running=off)
+    nucleo.install(same, b, data, running=off)
+    nucleo.install(same, a, data, running=off)  # reinstalar não pode trocar a origem de ninguém
+    nucleo.uninstall(same, a, data, running=off)
+    nucleo.uninstall(same, b, data, running=off)
+    assert (nucleo.read(pa), nucleo.read(pb)) == (ORIG_A, ORIG_B), 'cada cópia volta ao seu original'
+    nucleo.install(same, b, data, running=off)  # pasta movida: vale a anotação por conteúdo
+    moved = os.path.join(root, 'B', 'movida')
+    os.rename(b, moved)
+    nucleo.uninstall(same, moved, data, running=off)
+    assert nucleo.read(os.path.join(moved, 'Dados', 'texto.dat')) == ORIG_B
+
+    # E6/F4: anotação válida como JSON mas com tipo errado, ou funda demais, vale como vazia
+    for number, bad in enumerate(('{"texto.dat": [1]}', '{"origens": {"a": [1]}}', '{"pastas": [1]}',
+                                  '{"pastas": {"x": [1]}}', '[' * 100000 + ']' * 100000)):
+        g = game()
+        d, data, path = fresh(f'json{number}')
+        os.makedirs(data)
+        open(os.path.join(data, 'instalado.json'), 'w').write(bad)
+        assert state(g, d, data) == ('original', True, False), bad[:30]
+        nucleo.install(g, d, data, running=off)
+        assert state(g, d, data) == ('traduzido', True, True)
+
+    # E7: a cópia vai para o disco (fsync) e é relida antes de o jogo ser tocado
+    g = game()
+    d, data, path = fresh('sync')
+    events, real_fsync, real_replace = [], os.fsync, os.replace
+    os.fsync = lambda fd: (events.append('fsync'), real_fsync(fd))
+    os.replace = lambda src, dst: (events.append(dst), real_replace(src, dst))
+    try:
+        nucleo.install(g, d, data, running=off)
+    finally:
+        os.fsync, os.replace = real_fsync, real_replace
+    assert events[0] == 'fsync' and events.index(path) > 0
+    d, data, path = fresh('estraga')
+    copy = os.path.join(data, 'original', 'texto.dat')
+
+    def spoil(src, dst):
+        real_replace(src, dst)
+        if dst == copy:
+            open(dst, 'wb').write(b'disco ruim')
+    os.replace = spoil
+    try:
+        msg = refused(nucleo.install, g, d, data, running=off)
+    finally:
+        os.replace = real_replace
+    assert msg and 'não confere' in msg and nucleo.read(path) == ORIG_A, 'cópia ruim: o jogo não é tocado'
+
+    if os.name != 'nt':
+        # E8: o modo do arquivo trocado é mantido
+        d, data, path = fresh('modo')
+        os.chmod(path, 0o664)
+        nucleo.install(g, d, data, running=off)
+        assert os.stat(path).st_mode & 0o777 == 0o664
+        # F3: um link plantado no nome do temporário não faz gravar fora
+        d, data, path = fresh('link')
+        outside = os.path.join(root, 'de-fora')
+        open(outside, 'wb').write(b'intocado')
+        os.symlink(outside, path + '.ptbr-tmp')
+        nucleo.install(g, d, data, running=off)
+        assert nucleo.read(outside) == b'intocado' and nucleo.read(path) == b'PTBR one'
+        assert not os.path.islink(path)
+
+    # E3: recusa por permissão sugere primeiro o que é simples; administrador por último
+    text = nucleo.NO_PERMISSION
+    order = [text.index(part) for part in ('Feche o jogo', 'antivírus', 'somente leitura', 'administrador')]
+    assert order == sorted(order), text
+
+# E5a: a busca pelo jogo aberto acha um processo que existe (o próprio Python) e não herda a entrada
+assert nucleo.game_running(os.path.basename(sys.executable))
+assert not nucleo.game_running('nao-existe-7f3a.exe')
+calls, real_run, real_name = [], subprocess.run, os.name
+
+
+def spy(args, **kwargs):
+    calls.append((args, kwargs))
+    return subprocess.CompletedProcess(args, 1, stdout=b'')
+
+
+subprocess.run = spy
+had_flag = hasattr(subprocess, 'CREATE_NO_WINDOW')
+if not had_flag:
+    subprocess.CREATE_NO_WINDOW = 0
+root_var = os.environ.pop('SystemRoot', None)
+try:
+    nucleo.game_running('jogo.exe')
+    os.name = 'nt'
+    nucleo.game_running('jogo.exe')  # sem SystemRoot
+    os.environ['SystemRoot'] = r'D:\Win'
+    nucleo.game_running('jogo.exe')
+finally:
+    subprocess.run, os.name = real_run, real_name
+    os.environ.pop('SystemRoot', None)
+    if root_var is not None:
+        os.environ['SystemRoot'] = root_var
+    if not had_flag:
+        del subprocess.CREATE_NO_WINDOW
+assert all(kwargs.get('stdin') == subprocess.DEVNULL for _, kwargs in calls)
+# F1: o tasklist é o do Windows, nunca um solto na pasta do programa
+assert [args[0] for args, _ in calls[1:]] == [os.path.join(base, 'System32', 'tasklist.exe')
+                                              for base in (r'C:\Windows', r'D:\Win')]
 
 print('ok: nucleo.py instala, volta, recusa o desconhecido e não deixa nada pela metade')
